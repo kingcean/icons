@@ -1,0 +1,9 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M64 96C160-8 360 8 448 160M448 88V160H376"/>
+<path d="M448 416C352 520 152 504 64 352M64 424V352H136"/>
+<circle cx="160" cy="184" r="88"/>
+<path d="M188 142Q174 134 158 136Q118 140 118 188Q118 240 158 240Q176 240 188 230M100 174H168M100 202H160"/>
+<circle cx="352" cy="328" r="88"/>
+<path d="M326 288L352 324L378 288M326 334H378M326 368H378M352 324V388"/>
+</svg>

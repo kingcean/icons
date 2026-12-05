@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="rim" x1="80" y1="64" x2="432" y2="464" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D2AB69"/>
+<stop offset="0.48" stop-color="#9E713B"/>
+<stop offset="1" stop-color="#674725"/>
+</linearGradient>
+<linearGradient id="bronze" x1="112" y1="88" x2="416" y2="440" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B68D4D"/>
+<stop offset="0.5" stop-color="#93713F"/>
+<stop offset="1" stop-color="#527367"/>
+</linearGradient>
+</defs>
+<path fill="url(#rim)" fill-rule="evenodd" d="M488 256A232 232 0 1 1 24 256A232 232 0 1 1 488 256ZM204 200Q200 200 200 204V308Q200 312 204 312H308Q312 312 312 308V204Q312 200 308 200Z"/>
+<path fill="url(#bronze)" stroke="#79562E" stroke-width="8" fill-rule="evenodd" d="M464 256A208 208 0 1 1 48 256A208 208 0 1 1 464 256ZM188 180Q180 180 180 188V324Q180 332 188 332H324Q332 332 332 324V188Q332 180 324 180Z"/>
+<path fill="#C39A56" fill-rule="evenodd" d="M188 180H324Q332 180 332 188V324Q332 332 324 332H188Q180 332 180 324V188Q180 180 188 180ZM204 200Q200 200 200 204V308Q200 312 204 312H308Q312 312 312 308V204Q312 200 308 200Z"/>
+</svg>

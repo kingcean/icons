@@ -1,0 +1,19 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="repayment" x1="456" y1="304" x2="232" y2="436" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#0D9488"/>
+<stop offset="1" stop-color="#7C3AED"/>
+</linearGradient>
+</defs>
+<g>
+<rect x="24" y="40" width="464" height="224" rx="28" fill="#2563EB"/>
+<path d="M294 105C272 79 227 91 219 128H210Q200 128 200 138Q200 148 210 148H218V156H210Q200 156 200 166Q200 176 210 176H219C227 213 272 225 294 199Q301 191 293 184Q285 177 278 185C266 199 245 192 240 176H264Q274 176 274 166Q274 156 264 156H240V148H270Q280 148 280 138Q280 128 270 128H240C245 112 266 105 278 119Q285 127 293 120Q301 113 294 105Z" fill="#FFFFFF"/>
+<rect x="78" y="102" width="20" height="100" rx="10" fill="#5EEAD4"/>
+<rect x="414" y="102" width="20" height="100" rx="10" fill="#5EEAD4"/>
+</g>
+<path d="M444 304A12 12 0 0 1 468 304V368Q468 412 424 412H261L276 427Q285 436 276 445Q267 454 258 445L223 410Q213 400 223 390L258 355Q267 346 276 355Q285 364 276 373L261 388H424Q444 388 444 368Z" fill="url(#repayment)"/>
+<g>
+<circle cx="112" cy="400" r="88" fill="#F59E0B"/>
+<path d="M65 393Q72 386 79 393L100 414L145 369Q152 362 159 369Q166 376 159 383L107 435Q100 442 93 435L65 407Q58 400 65 393Z" fill="#14532D"/>
+</g>
+</svg>

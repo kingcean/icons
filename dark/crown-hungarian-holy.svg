@@ -1,0 +1,26 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path d="M54 329L43 436M76 401L67 466M458 329L469 436M436 401L445 466" fill="none" stroke="#E7BC65" stroke-width="9" stroke-linecap="round"/>
+<path d="M43 433L55 450L40 472L29 451ZM67 461L79 477L65 493L54 477ZM469 433L483 451L472 472L457 450ZM445 461L458 477L447 493L433 477Z" fill="#42B3B3" stroke="#F3CB74" stroke-width="5" stroke-linejoin="round"/>
+<path d="M247 113V75H222V57H247V29H265V57H290V75H265V113Z" transform="rotate(-18 256 113)" fill="#F2C96C"/>
+<path d="M73 282C76 191 149 126 256 126C363 126 436 191 439 282L415 277C410 201 346 150 256 150C166 150 102 201 97 277Z" fill="#DDB052"/>
+<path d="M238 161L253 172C233 199 231 229 236 270L218 273C211 227 217 192 238 161ZM274 161C295 192 301 227 294 273L276 270C281 229 279 199 259 172Z" fill="#F8D483"/>
+<path d="M122 283V250A27 27 0 0 1 176 250V278ZM336 278V250A27 27 0 0 1 390 250V283Z" fill="#4497A7" stroke="#EBC573" stroke-width="8"/>
+<path d="M222 282V234A34 34 0 0 1 290 234V282Z" fill="#3B85AC" stroke="#F4D185" stroke-width="8"/>
+<path d="M132 278V267Q149 256 166 267V278ZM346 278V267Q363 256 380 267V278Z" fill="#D4596D"/>
+<path d="M239 273V254Q256 243 273 254V273Z" fill="#E59B54"/>
+<g fill="#FFE3B4">
+<circle cx="256" cy="233" r="11"/>
+<circle cx="149" cy="249" r="9"/>
+<circle cx="363" cy="249" r="9"/>
+</g>
+<path d="M62 299Q256 259 450 299V387Q256 433 62 387Z" fill="#E6BA62"/>
+<path d="M77 316Q256 282 435 316M77 374Q256 413 435 374" fill="none" stroke="#FFF5D6" stroke-width="9" stroke-linecap="round"/>
+<rect x="225" y="307" width="62" height="75" rx="9" fill="#3C89A2"/>
+<circle cx="256" cy="328" r="11" fill="#FFE3B4"/>
+<path d="M238 367V352Q256 340 274 352V367Z" fill="#F1BD7B"/>
+<rect x="103" y="322" width="48" height="51" rx="8" fill="#D64465"/>
+<rect x="361" y="322" width="48" height="51" rx="8" fill="#D64465"/>
+<path d="M187 318L202 338L187 358L172 338ZM325 318L340 338L325 358L310 338Z" fill="#28A98A"/>
+<path d="M112 331H140L131 341H112ZM370 331H398L389 341H370Z" fill="#FF9BAE"/>
+<path d="M111 220C143 165 201 137 256 138C311 137 369 165 401 220" fill="none" stroke="#FFFAE9" stroke-width="8" stroke-dasharray="1 19" stroke-linecap="round"/>
+</svg>

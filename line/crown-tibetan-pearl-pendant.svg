@@ -1,0 +1,13 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<defs>
+<g id="pearls"><circle cy="0" r="7"/><circle cy="22" r="7"/><circle cy="44" r="7"/><circle cy="66" r="7"/><circle cy="88" r="7"/><circle cy="110" r="7"/></g>
+<path id="lion" d="M0 20L10 4L26 0L36 10L30 22L44 30L62 28L72 14L80 18L74 40L58 46L60 58H46L38 44H26L20 58H6L12 38L0 32ZM16 16H22"/>
+</defs>
+<path d="M44 102L350 70L478 118V158L168 196L44 142ZM44 102L168 152L478 118M168 152V196"/>
+<g><use href="#pearls" x="82" y="158"/><use href="#pearls" x="126" y="176"/><use href="#pearls" x="186" y="212"/><use href="#pearls" x="240" y="206"/><use href="#pearls" x="294" y="200"/><use href="#pearls" x="348" y="194"/><use href="#pearls" x="402" y="188"/><use href="#pearls" x="456" y="182"/></g>
+<path d="M32 308L158 358L478 316V402Q478 414 466 416L168 454Q160 456 150 452L44 410Q32 406 32 394ZM32 308L350 274L478 316M158 358V452"/>
+<path d="M288 374L309 360Q315 356 321 360L342 374V400L321 416Q315 420 309 416L288 400ZM64 346L86 355V383L64 374ZM410 353L434 350V378L410 381Z"/>
+<use href="#lion" transform="translate(190 378) scale(.85)"/><use href="#lion" transform="translate(395 351) scale(-.58 .85)"/>
+<path d="M190 174L206 159L224 164L240 151L256 156L270 143L281 147M209 160L205 150L219 151M242 151L245 141M251 161L262 165M324 161Q343 139 357 145L371 136L385 141L374 151L395 150M347 147L333 137M352 151L338 164M358 152L363 162" stroke-linecap="round"/>
+</svg>
