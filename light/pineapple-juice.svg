@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path fill="#E8F3F6" stroke="#789BAA" stroke-width="12" stroke-linejoin="round" d="M32 32H280L258 458Q257 480 236 480H76Q55 480 54 458Z"/>
+<path fill="#EDBB35" d="M44 138Q82 128 120 138T196 138T268 138L251 454Q250 472 234 472H78Q62 472 61 454Z"/>
+<path fill="#DDA42B" d="M238 155H267L251 454Q250 472 234 472H78Q68 472 64 462H219Q235 462 236 446Z"/>
+<path fill="#FFF0B4" d="M44 138Q82 128 120 138T196 138T268 138L267 157Q230 167 192 157T116 157T45 157Z"/>
+<path fill="none" stroke="#FFF6CB" stroke-width="14" stroke-linecap="round" d="M78 190L87 354"/>
+<path fill="#A17D2D" d="M322 248L490 422Q430 488 322 488Z"/>
+<path fill="#F5CD45" d="M322 248L484 400Q422 464 322 464Z"/>
+<path fill="#FFE58A" d="M322 248L484 400L468 414L339 285V462L322 464Z"/>
+<path fill="none" stroke="#D4A42D" stroke-width="9" stroke-linecap="round" d="M342 301L352 318M351 355L361 372M389 363L399 380"/>
+<path fill="none" stroke="#6F7130" stroke-width="9" stroke-linecap="round" d="M342 466L356 482M382 458L398 475M420 442L437 457M453 420L470 435"/>
+</svg>

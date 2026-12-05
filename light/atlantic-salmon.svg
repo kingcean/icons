@@ -1,0 +1,19 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path d="M184 200L214 110Q218 98 228 110L292 202ZM344 230Q348 184 366 184Q384 184 384 240Z" fill="#526E83"/>
+<path d="M388 248L476 194Q490 184 486 202L470 256L486 310Q490 328 476 318L388 264Z" fill="#526E83"/>
+<path d="M28 246C62 210 116 192 184 192C270 192 334 224 400 244V268C334 288 270 320 184 320C116 320 62 302 28 270Q20 258 28 246Z" fill="#A3B7C1"/>
+<path d="M28 246C62 210 116 192 184 192C270 192 334 224 400 244V254C306 238 230 218 160 220Q82 220 28 246Z" fill="#58788F"/>
+<path d="M28 270Q172 302 400 260V268C334 288 270 320 184 320C116 320 62 302 28 270Z" fill="#DCE5E7"/>
+<path d="M146 264Q260 270 382 256" fill="none" stroke="#829DAA" stroke-width="6" stroke-linecap="round"/>
+<path d="M156 288Q188 278 212 298L190 310Q174 314 156 288Z" fill="#718B9D"/>
+<path d="M112 224Q132 254 112 288" fill="none" stroke="#526E83" stroke-width="8" stroke-linecap="round"/>
+<g fill="#2C4354">
+<circle cx="72" cy="246" r="12"/>
+<circle cx="156" cy="222" r="6"/>
+<circle cx="200" cy="214" r="6"/>
+<circle cx="244" cy="224" r="6"/>
+<circle cx="288" cy="236" r="6"/>
+<circle cx="184" cy="244" r="6"/>
+<circle cx="230" cy="246" r="6"/>
+</g>
+</svg>

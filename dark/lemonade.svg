@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path fill="#B5D5DF" stroke="#C8E9F2" stroke-width="12" stroke-linejoin="round" d="M40 106H292L270 460Q269 480 248 480H84Q63 480 62 460Z"/>
+<path fill="#F9E79B" d="M53 218H279L263 456Q262 472 246 472H86Q70 472 69 456Z"/>
+<path fill="#FFF2BC" d="M53 218H279L278 238H54Z"/>
+<rect x="88" y="174" width="68" height="68" rx="12" transform="rotate(-12 122 208)" fill="#BCE7F2"/>
+<rect x="184" y="209" width="68" height="68" rx="12" transform="rotate(12 218 243)" fill="#DDF3F8"/>
+<path fill="none" stroke="#F5FCFD" stroke-width="10" stroke-linecap="round" d="M102 193L132 187M199 222L228 228"/>
+<path fill="none" stroke="#FFFCEF" stroke-width="14" stroke-linecap="round" d="M92 290L100 402"/>
+<circle cx="286" cy="106" r="78" fill="#F6D34A"/>
+<circle cx="286" cy="106" r="64" fill="#FFF9E0"/>
+<circle cx="286" cy="106" r="54" fill="#FFE26B"/>
+<path fill="none" stroke="#FFF9E0" stroke-width="8" d="M286 47V165M235 76L337 136M235 136L337 76"/>
+<path fill="#E9C33B" d="M290 374C286 432 326 482 390 482C454 482 494 432 490 374Z"/>
+<ellipse cx="390" cy="374" rx="100" ry="86" fill="#F9D64E"/>
+<ellipse cx="390" cy="374" rx="84" ry="70" fill="#FFF9E0"/>
+<ellipse cx="390" cy="374" rx="73" ry="60" fill="#FFE16A"/>
+<path fill="none" stroke="#FFF9E0" stroke-width="9" d="M390 306V442M320 340L460 408M320 408L460 340"/>
+</svg>

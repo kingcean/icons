@@ -1,0 +1,4 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<path d="M64 176H432Q456 176 456 200V360Q456 384 432 384Q408 384 408 360V224H64Q40 224 40 200Q40 176 64 176Z"/>
+</svg>

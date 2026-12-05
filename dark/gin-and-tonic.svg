@@ -1,0 +1,27 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path fill="#B5D5DF" fill-opacity="0.10" stroke="#C8E9F2" stroke-width="10" stroke-linejoin="round" d="M108 54C102 112 68 155 78 216C89 282 163 332 256 332C349 332 423 282 434 216C444 155 410 112 404 54Z"/>
+<path fill="#DCECF0" fill-opacity="0.16" d="M93 196H419C421 266 347 319 256 319C165 319 91 266 93 196Z"/>
+<ellipse cx="256" cy="196" rx="163" ry="20" fill="#EAF5F7" fill-opacity="0.20"/>
+<g transform="rotate(15 334 185)">
+<ellipse cx="334" cy="185" rx="45" ry="56" fill="#8BC366"/>
+<ellipse cx="334" cy="185" rx="38" ry="49" fill="#FFF7D4"/>
+<ellipse cx="334" cy="185" rx="32" ry="42" fill="#CEE895"/>
+<path fill="none" stroke="#FFFCDF" stroke-width="5" stroke-linecap="round" d="M334 145V225M307 161L361 209M307 209L361 161"/>
+</g>
+<g fill="#F2FAFD" fill-opacity="0.20" stroke="#D0E8EF" stroke-width="6" stroke-linejoin="round">
+<path d="M150 156L199 145Q211 142 214 154L226 204Q229 216 217 219L168 230Q156 233 153 221L141 171Q138 159 150 156Z"/>
+<path d="M251 244L296 254Q308 257 305 269L296 310Q293 322 281 319L237 309Q225 306 228 294L237 253Q240 241 251 244Z"/>
+<path d="M158 249L190 242Q200 240 202 250L211 286Q213 296 203 298L171 305Q161 307 159 297L150 261Q148 251 158 249Z"/>
+</g>
+<path fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" d="M160 170L199 161M252 260L287 268M165 262L171 288M109 247Q129 281 167 296"/>
+<g fill="#F5FCFF" stroke="#C1E0EA" stroke-width="3">
+<circle cx="255" cy="213" r="5"/>
+<circle cx="225" cy="268" r="4"/>
+<circle cx="337" cy="278" r="5"/>
+<circle cx="359" cy="252" r="4"/>
+</g>
+<ellipse cx="256" cy="54" rx="148" ry="30" fill="none" stroke="#C8E9F2" stroke-width="9"/>
+<path fill="none" stroke="#C8E9F2" stroke-width="12" stroke-linecap="round" d="M256 334V478"/>
+<ellipse cx="256" cy="480" rx="88" ry="18" fill="#9BBEC9" fill-opacity="0.65" stroke="#C8E9F2" stroke-width="8"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" d="M193 477Q222 469 253 470"/>
+</svg>

@@ -1,0 +1,5 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs><linearGradient id="approximatelyEqualLight" x1="56" y1="174" x2="456" y2="338" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2563EB"/><stop offset="0.5" stop-color="#7C3AED"/><stop offset="1" stop-color="#DB2777"/></linearGradient></defs>
+<path d="M56 174C104 134 152 134 200 174C248 214 296 214 344 174C392 134 424 134 456 174V206C424 166 392 166 344 206C296 246 248 246 200 206C152 166 104 166 56 206Z" fill="url(#approximatelyEqualLight)"/>
+<path d="M56 306C104 266 152 266 200 306C248 346 296 346 344 306C392 266 424 266 456 306V338C424 298 392 298 344 338C296 378 248 378 200 338C152 298 104 298 56 338Z" fill="url(#approximatelyEqualLight)"/>
+</svg>

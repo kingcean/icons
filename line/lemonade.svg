@@ -1,0 +1,15 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M40 106H196M286 196L270 460Q269 480 248 480H84Q63 480 62 460L40 106Z"/>
+<path d="M47 218H82M166 218H180M259 218H284" stroke-linecap="round"/>
+<rect x="88" y="174" width="68" height="68" rx="12" transform="rotate(-12 122 208)"/>
+<rect x="184" y="209" width="68" height="68" rx="12" transform="rotate(12 218 243)"/>
+<path d="M92 290L100 402" stroke-linecap="round"/>
+<circle cx="286" cy="106" r="78"/>
+<circle cx="286" cy="106" r="59"/>
+<path d="M286 47V165M235 76L337 136M235 136L337 76"/>
+<path d="M290 374C286 432 326 482 390 482C454 482 494 432 490 374"/>
+<ellipse cx="390" cy="374" rx="100" ry="86"/>
+<ellipse cx="390" cy="374" rx="81" ry="68"/>
+<path d="M390 306V442M320 340L460 408M320 408L460 340"/>
+</svg>

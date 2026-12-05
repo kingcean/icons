@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path fill="#B5D5DF" fill-opacity="0.12" stroke="#C8E9F2" stroke-width="10" stroke-linejoin="round" d="M132 96H380V460Q380 488 352 488H160Q132 488 132 460Z"/>
+<path fill="#F0B5C1" d="M138 138H374V452H138Z"/>
+<path fill="#F8CED5" d="M138 138Q256 128 374 138V151Q256 141 138 151Z"/>
+<g fill="#F4FBFD" fill-opacity="0.3" stroke="#DBEBF0" stroke-width="6" stroke-linejoin="round">
+<path d="M177 169L221 160Q233 158 235 170L245 214Q247 226 235 228L191 238Q179 240 177 228L167 185Q164 172 177 169Z"/>
+<path d="M280 254L325 264Q337 267 334 279L324 323Q321 335 309 332L266 322Q254 319 257 307L267 266Q270 252 280 254Z"/>
+<path d="M181 343L224 334Q236 332 239 344L249 389Q252 401 240 404L196 414Q184 417 181 405L171 360Q168 347 181 343Z"/>
+</g>
+<path fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" d="M182 185L190 217M282 272L317 280M186 360L194 393M155 272V315M163 473H348"/>
+<g fill="#FFFFFF" stroke="#CC94A5" stroke-width="3">
+<circle cx="291" cy="191" r="5"/>
+<circle cx="211" cy="285" r="5"/>
+<circle cx="326" cy="381" r="5"/>
+<circle cx="282" cy="429" r="5"/>
+</g>
+<path fill="none" stroke="#C8E9F2" stroke-width="6" d="M138 452H374"/>
+<path fill="none" stroke="#C1D0D3" stroke-width="15" stroke-linecap="round" d="M132 96H256"/>
+<path fill="#FFFFFF" stroke="#D8E5E5" stroke-width="2" stroke-linejoin="round" d="M126 86L131 76L142 81L138 93ZM150 89L148 77L160 74L164 86ZM174 85L179 75L190 80L186 92ZM198 88L197 76L209 73L213 85ZM222 86L227 76L238 81L234 93ZM246 88L244 76L256 73L260 85ZM128 101L139 103L137 115L125 112ZM151 102L163 100L166 112L154 116ZM176 102L187 104L184 116L173 112ZM200 102L212 100L215 112L203 116ZM224 102L235 104L232 116L221 112ZM248 102L260 100L263 112L251 116Z"/>
+<path fill="#EAD38A" d="M300 40H484A92 92 0 0 1 300 40Z"/>
+<path fill="#FFF6DA" d="M309 47H475A84 84 0 0 1 309 47Z"/>
+<path fill="#F7A3B2" d="M320 55H464A74 74 0 0 1 320 55Z"/>
+<path fill="none" stroke="#FFF0E7" stroke-width="6" stroke-linecap="round" d="M392 58V115M382 56L345 88M402 56L439 88"/>
+</svg>

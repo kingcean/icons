@@ -1,0 +1,19 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path fill="#B5D5DF" fill-opacity="0.12" stroke="#C8E9F2" stroke-width="10" stroke-linejoin="round" d="M64 188H448V452Q448 488 412 488H100Q64 488 64 452Z"/>
+<path fill="#F3E2AE" d="M70 266H442V450H70Z"/>
+<ellipse cx="256" cy="266" rx="186" ry="13" fill="#FBECC6"/>
+<path fill="#83B9C9" d="M100 86Q99 80 105 79L112 78Q118 77 119 84L151 261Q153 269 145 271Q137 273 135 265Z"/>
+<path fill="#F0F7F3" fill-opacity="0.55" stroke="#D9ECF0" stroke-width="6" stroke-linejoin="round" d="M109 220L157 207Q169 204 172 216L183 259Q186 271 174 274L127 286Q115 289 112 277L100 235Q97 223 109 220ZM216 211L258 220Q270 223 267 235L258 275Q255 287 243 284L202 275Q190 272 193 260L202 222Q205 209 216 211ZM304 233L350 219Q362 215 366 227L380 270Q384 282 372 286L327 300Q315 304 311 292L297 248Q293 237 304 233Z"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" d="M115 241L122 265M215 225L247 232M313 249L342 239"/>
+<path fill="none" stroke="#97633F" stroke-width="5" stroke-linecap="round" d="M115 239L123 237M145 253L153 251M216 237L224 239M238 258L246 260M317 255L325 252M347 267L355 264M190 303L198 305M281 316L289 314M389 309L397 311M275 291L281 294M92 272L98 274M395 259L402 257M173 289L179 286M287 248L291 251"/>
+<path fill="none" stroke="#C8E9F2" stroke-width="7" d="M70 450H442"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" d="M96 316V408M105 472H407"/>
+<path fill="#F2A044" d="M299 65H475A88 88 0 0 1 299 65Z"/>
+<path fill="#FFF0CD" d="M307 72H467A81 81 0 0 1 307 72Z"/>
+<path fill="#FFC16D" d="M317 81H457A71 71 0 0 1 317 81Z"/>
+<path fill="none" stroke="#FFF7E0" stroke-width="5" stroke-linecap="round" d="M387 85V137M375 84L345 112M399 84L429 112"/>
+<path fill="#F9DF93" d="M282 113L427 166L316 217Z"/>
+<path fill="#FFF1BB" d="M282 113L407 159L313 198Z"/>
+<path fill="#BA9B50" d="M313 198L407 159L427 166L316 217Z"/>
+<path fill="none" stroke="#EAD18A" stroke-width="5" stroke-linecap="round" d="M331 190L340 204M355 179L364 193M379 168L388 182"/>
+</svg>

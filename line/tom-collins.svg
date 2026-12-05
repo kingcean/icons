@@ -1,0 +1,15 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M251 112H146V460Q146 488 174 488H334Q362 488 362 460V173M160 454H348M160 150H309" stroke-linecap="round"/>
+<path d="M181 187L220 178Q231 176 234 187L244 229Q246 240 235 243L195 252Q184 254 181 243L171 202Q168 190 181 187ZM279 258L318 266Q329 268 327 279L318 320Q316 331 305 329L266 321Q255 319 257 308L266 270Q268 256 279 258ZM190 346L230 337Q241 335 244 346L254 389Q256 400 245 403L205 412Q194 414 191 403L181 361Q178 349 190 346Z"/>
+<path d="M185 202L194 233M280 274L311 281M195 361L204 392" stroke-linecap="round"/>
+<circle cx="289" cy="204" r="5"/>
+<circle cx="206" cy="291" r="5"/>
+<circle cx="300" cy="371" r="5"/>
+<circle cx="278" cy="427" r="5"/>
+<circle cx="371" cy="94" r="65"/>
+<circle cx="371" cy="94" r="50"/>
+<path d="M371 50V84M409 72L380 89M409 116L380 99M371 138V104M333 116L362 99M333 72L362 89M250 46L263 64M300 117L314 137" stroke-linecap="round"/>
+<circle cx="281" cy="90" r="24"/>
+<path d="M270 80Q275 75 282 77" stroke-linecap="round"/>
+</svg>

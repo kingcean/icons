@@ -1,0 +1,8 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M58 186C58 117 128 64 223 64C318 64 388 117 388 186Q223 232 58 186Z"/>
+<path d="M48 204Q223 254 398 204L380 292Q366 370 284 370H162Q80 370 66 292Z"/>
+<path d="M414 218H434Q488 218 488 260Q488 310 401 318M94 266L104 302" stroke-linecap="round"/>
+<path d="M82 382C46 391 24 405 24 420C24 444 128 464 256 464C384 464 488 444 488 420C488 402 454 387 402 377M112 420Q246 452 400 420" stroke-linecap="round"/>
+<path d="M151 150L160 145M196 119L204 122M233 155L242 151M275 124L283 128M300 167L308 162" stroke-linecap="round"/>
+</svg>

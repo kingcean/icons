@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="lessThanOrEqualLight" x1="88" y1="64" x2="432" y2="464" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2563EB"/><stop offset="0.5" stop-color="#7C3AED"/><stop offset="1" stop-color="#DB2777"/></linearGradient>
+</defs>
+<path d="M400 64L432 120L176 256L432 392L400 448L88 256Z" fill="url(#lessThanOrEqualLight)"/>
+<rect x="88" y="408" width="336" height="56" rx="28" fill="url(#lessThanOrEqualLight)"/>
+</svg>

@@ -1,0 +1,7 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M48 64H464L256 318ZM256 332V460" stroke-linecap="round"/>
+<path d="M96 112H416L256 298Z"/>
+<path d="M128 133L181 195" stroke-linecap="round"/>
+<ellipse cx="256" cy="480" rx="86" ry="16"/>
+</svg>

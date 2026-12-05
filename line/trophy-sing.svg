@@ -1,0 +1,9 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<g transform="translate(56.32 0) scale(.78 1)">
+<ellipse cx="148" cy="130" rx="108" ry="74" transform="rotate(-45 148 130)"/>
+<path d="M220 55C276 111 320 158 368 188C436 230 480 264 480 312C480 352 450 376 408 376H392V344H408C432 344 448 332 448 312C448 286 423 273 394 270C292 260 206 216 76 205"/>
+<rect x="120" y="320" width="256" height="68" rx="14"/>
+<path d="M78 404H434Q444 404 450 416L486 472Q494 488 476 488H36Q18 488 26 472L62 416Q68 404 78 404ZM96 420L154 446L68 474M416 420L358 446L444 474"/>
+</g>
+</svg>

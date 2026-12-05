@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs><linearGradient id="implicationLight" x1="40" y1="96" x2="476" y2="416" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/></linearGradient></defs>
+<rect x="40" y="152" width="344" height="48" rx="24" fill="url(#implicationLight)"/>
+<rect x="40" y="312" width="344" height="48" rx="24" fill="url(#implicationLight)"/>
+<path d="M324 96L476 256L324 416L292 384L412 256L292 128Z" fill="url(#implicationLight)"/>
+</svg>

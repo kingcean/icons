@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="body" x1="250" y1="195" x2="270" y2="396" gradientUnits="userSpaceOnUse">
+<stop stop-color="#414B54"/>
+<stop offset="1" stop-color="#768184"/>
+</linearGradient>
+</defs>
+<path fill="#B3855B" d="M442 253C365 257 302 249 253 280C207 310 191 368 145 386C103 403 59 389 30 364C89 423 147 430 188 404C233 376 243 329 278 310C322 287 381 301 428 291Q446 285 442 253Z"/>
+<path fill="url(#body)" d="M30 364C126 393 127 252 237 220C296 203 373 191 438 194C469 195 489 209 487 231C485 252 467 261 442 261C368 262 301 249 253 280C207 310 191 368 145 386C103 403 59 389 30 364Z"/>
+<path fill="#283943" d="M399 207Q381 230 394 251Q398 257 403 253Q408 250 405 244Q396 230 409 215Q413 210 408 206Q403 202 399 207ZM378 239L352 237Q346 237 343 243L333 266Q328 279 341 273L381 251Q394 242 378 239ZM464 239L484 235L482 243L466 247Q459 247 459 243Q459 240 464 239Z"/>
+<circle cx="451" cy="220" r="10" fill="#14232C"/>
+<circle cx="454" cy="217" r="3" fill="#F5F9FA"/>
+<path d="M286 73L259 116H292L271 153" fill="none" stroke="#D89712" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,10 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M274 104H56L80 456Q82 480 106 480H282Q306 480 308 456L324 226"/>
+<path d="M64 216H94M174 216H202M282 216H304M104 326L112 418" stroke-linecap="round"/>
+<rect x="98" y="176" width="70" height="70" rx="12" transform="rotate(-12 133 211)"/>
+<rect x="206" y="204" width="70" height="70" rx="12" transform="rotate(12 241 239)"/>
+<rect x="151" y="286" width="70" height="70" rx="12" transform="rotate(-8 186 321)"/>
+<path d="M286 40L480 136C427 240 313 195 286 40Z"/>
+<path d="M311 72L456 144C415 210 335 174 311 72ZM311 72L368 177M383 108L414 177"/>
+</svg>

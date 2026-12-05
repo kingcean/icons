@@ -1,0 +1,4 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M56 190C104 150 152 150 200 190C248 230 296 230 344 190C392 150 424 150 456 190M56 322C104 282 152 282 200 322C248 362 296 362 344 322C392 282 424 282 456 322" fill="none" stroke-linecap="round"/>
+</svg>

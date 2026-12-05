@@ -1,0 +1,14 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M316 112H132V460Q132 488 160 488H344Q372 488 372 460V176M146 460H358M146 150H319" stroke-linecap="round"/>
+<path d="M161 188L209 177Q220 175 223 186L234 233Q236 244 225 247L178 258Q167 260 164 249L153 202Q150 191 161 188ZM278 249L327 259Q338 261 336 272L326 320Q324 331 313 329L265 319Q254 317 256 306L266 260Q268 247 278 249ZM180 345L227 334Q238 332 241 343L252 390Q254 401 243 404L196 415Q185 417 182 406L171 359Q168 348 180 345Z"/>
+<circle cx="287" cy="202" r="5"/>
+<circle cx="185" cy="294" r="5"/>
+<circle cx="303" cy="371" r="5"/>
+<circle cx="281" cy="427" r="5"/>
+<circle cx="392" cy="100" r="64"/>
+<circle cx="392" cy="100" r="49"/>
+<path d="M392 57V90M429 79L401 95M429 121L401 105M392 143V110M355 121L383 105M355 79L383 95M267 57L275 69M310 119L324 140" stroke-linecap="round"/>
+<circle cx="292" cy="94" r="24"/>
+<path d="M281 84Q286 79 293 81" stroke-linecap="round"/>
+</svg>

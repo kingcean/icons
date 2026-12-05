@@ -1,0 +1,12 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M32 32H264L242 460Q241 480 221 480H75Q55 480 54 460Z"/>
+<path d="M37 132H259M74 184L83 352" stroke-linecap="round"/>
+<path d="M386 274Q375 242 392 214M398 264Q413 224 454 230Q448 269 398 264Z" stroke-linecap="round"/>
+<circle cx="310" cy="320" r="34"/>
+<circle cx="386" cy="320" r="34"/>
+<circle cx="462" cy="320" r="34"/>
+<circle cx="348" cy="390" r="34"/>
+<circle cx="424" cy="390" r="34"/>
+<circle cx="386" cy="460" r="30"/>
+</svg>

@@ -1,0 +1,25 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M32 32H276L254 458Q253 480 232 480H76Q55 480 54 458Z"/>
+<path d="M38 138H270M76 184L85 352" stroke-linecap="round"/>
+<path d="M359 253L351 226Q350 221 355 224L373 237L381 219Q383 214 386 219L394 237L412 224Q417 221 416 226L408 253"/>
+<circle cx="382" cy="364" r="100"/>
+<circle cx="382" cy="364" r="84"/>
+<g>
+<ellipse cx="350" cy="310" rx="11" ry="13"/>
+<ellipse cx="382" cy="310" rx="11" ry="13"/>
+<ellipse cx="414" cy="310" rx="11" ry="13"/>
+<ellipse cx="334" cy="344" rx="11" ry="13"/>
+<ellipse cx="366" cy="344" rx="11" ry="13"/>
+<ellipse cx="398" cy="344" rx="11" ry="13"/>
+<ellipse cx="430" cy="344" rx="11" ry="13"/>
+<ellipse cx="334" cy="378" rx="11" ry="13"/>
+<ellipse cx="366" cy="378" rx="11" ry="13"/>
+<ellipse cx="398" cy="378" rx="11" ry="13"/>
+<ellipse cx="430" cy="378" rx="11" ry="13"/>
+<ellipse cx="350" cy="412" rx="11" ry="13"/>
+<ellipse cx="382" cy="412" rx="11" ry="13"/>
+<ellipse cx="414" cy="412" rx="11" ry="13"/>
+</g>
+<path d="M299 476C309 471 321 477 321 484C321 492 307 496 301 490Q296 484 299 476ZM351 481C360 477 371 483 370 490C369 498 355 499 350 493Q346 488 351 481Z"/>
+</svg>

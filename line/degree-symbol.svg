@@ -1,0 +1,7 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<ellipse cx="122" cy="202" rx="72" ry="76"/>
+<path d="M194 202V286C194 352 158 392 94 392H80" stroke-linecap="round"/>
+<ellipse cx="326" cy="259" rx="64" ry="133"/>
+<circle cx="456" cy="112" r="26"/>
+</svg>

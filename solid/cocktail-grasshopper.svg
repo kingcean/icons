@@ -1,0 +1,6 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<path fill-rule="evenodd" d="M48 64H464L264 315V460H248V315ZM82 80L256 295L430 80Z"/>
+<path fill-rule="evenodd" d="M113 112H399L256 277ZM140 129Q134 134 139 140L179 187Q184 193 190 188Q196 183 191 177L151 130Q146 124 140 129Z"/>
+<ellipse cx="256" cy="480" rx="86" ry="16"/>
+</svg>

@@ -1,0 +1,10 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<path d="M56 104H274V120H74L96 455Q97 464 107 464H281Q291 464 292 455L308 226H324L308 456Q306 480 282 480H106Q82 480 80 456Z"/>
+<rect x="98" y="176" width="70" height="70" rx="12" transform="rotate(-12 133 211)"/>
+<rect x="206" y="204" width="70" height="70" rx="12" transform="rotate(12 241 239)"/>
+<rect x="151" y="286" width="70" height="70" rx="12" transform="rotate(-8 186 321)"/>
+<path fill-rule="evenodd" d="M108 372H280L275 440Q274 450 264 450H124Q114 450 113 440ZM132 388Q125 388 126 396L128 423Q129 431 136 430Q143 429 142 422L140 395Q139 388 132 388Z"/>
+<path fill-rule="evenodd" d="M286 40L480 136C427 240 313 195 286 40ZM310 70C339 179 413 212 458 143Z"/>
+<path d="M325 91L370 113L393 175Q366 177 348 150ZM387 122L441 149Q429 167 408 173Z"/>
+</svg>

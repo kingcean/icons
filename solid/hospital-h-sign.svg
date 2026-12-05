@@ -1,0 +1,4 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<path fill-rule="evenodd" d="M36 24H476Q488 24 488 36V476Q488 488 476 488H36Q24 488 24 476V36Q24 24 36 24ZM140 112H196V228H316V112H372V400H316V284H196V400H140Z"/>
+</svg>

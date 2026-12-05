@@ -1,0 +1,29 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path fill="#E8F3F6" stroke="#789BAA" stroke-width="12" stroke-linejoin="round" d="M32 32H276L254 458Q253 480 232 480H76Q55 480 54 458Z"/>
+<path fill="#9E2044" d="M44 138H264L247 454Q246 472 230 472H78Q62 472 61 454Z"/>
+<path fill="#C53B5D" d="M44 138Q154 126 264 138L263 158Q154 147 45 158Z"/>
+<path fill="#7E1738" d="M233 159H263L247 454Q246 472 230 472H78Q65 472 62 459H216Q231 459 232 443Z"/>
+<path fill="#F3A0B0" d="M77 177Q84 177 85 184L94 353Q95 361 88 361Q81 362 80 354L71 185Q70 177 77 177Z"/>
+<path fill="#A43640" d="M359 274L351 226Q350 221 355 224L373 237L381 219Q383 214 386 219L394 237L412 224Q417 221 416 226L408 274Z"/>
+<circle cx="382" cy="364" r="100" fill="#BC3547"/>
+<circle cx="382" cy="364" r="89" fill="#F0B78B"/>
+<circle cx="382" cy="364" r="82" fill="#FFF0CD"/>
+<g fill="#B51D49">
+<ellipse cx="350" cy="310" rx="13" ry="15"/>
+<ellipse cx="382" cy="310" rx="13" ry="15"/>
+<ellipse cx="414" cy="310" rx="13" ry="15"/>
+<ellipse cx="334" cy="344" rx="13" ry="15"/>
+<ellipse cx="366" cy="344" rx="13" ry="15"/>
+<ellipse cx="398" cy="344" rx="13" ry="15"/>
+<ellipse cx="430" cy="344" rx="13" ry="15"/>
+<ellipse cx="334" cy="378" rx="13" ry="15"/>
+<ellipse cx="366" cy="378" rx="13" ry="15"/>
+<ellipse cx="398" cy="378" rx="13" ry="15"/>
+<ellipse cx="430" cy="378" rx="13" ry="15"/>
+<ellipse cx="350" cy="412" rx="13" ry="15"/>
+<ellipse cx="382" cy="412" rx="13" ry="15"/>
+<ellipse cx="414" cy="412" rx="13" ry="15"/>
+<path d="M299 476C309 471 321 477 321 484C321 492 307 496 301 490Q296 484 299 476ZM351 481C360 477 371 483 370 490C369 498 355 499 350 493Q346 488 351 481Z"/>
+</g>
+<path fill="none" stroke="#F67B91" stroke-width="6" stroke-linecap="round" d="M346 305L347 310M378 305L379 310M410 305L411 310M330 339L331 344M362 339L363 344M394 339L395 344M426 339L427 344M330 373L331 378M362 373L363 378M394 373L395 378M426 373L427 378M346 407L347 412M378 407L379 412M410 407L411 412M304 480L309 481M355 485L359 486"/>
+</svg>

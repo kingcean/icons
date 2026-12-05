@@ -1,0 +1,10 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M40 36H284L262 458Q261 480 240 480H84Q63 480 62 458Z"/>
+<path d="M46 140H278M84 184L93 354" stroke-linecap="round"/>
+<path d="M383 325C353 303 304 316 291 354C274 401 307 473 344 480Q366 484 383 474Q400 484 422 480C459 473 492 401 475 354C462 316 413 303 383 325Z"/>
+<path d="M383 310Q380 287 395 272M398 304Q422 268 454 281Q442 313 398 304Z" stroke-linecap="round"/>
+<path d="M322 145Q316 139 324 137L476 104Q485 102 484 111C479 178 435 224 376 223Z"/>
+<path d="M337 151L384 208C432 207 464 173 470 121Z"/>
+<path d="M376 158L383 169M404 152L410 163" stroke-linecap="round"/>
+</svg>

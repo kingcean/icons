@@ -1,0 +1,9 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<circle cx="256" cy="46" r="20"/>
+<path d="M248 82H264V478Q264 488 256 488Q248 488 248 478Z"/>
+<path id="wing" d="M232 116C168 110 102 77 40 38Q26 30 30 48Q49 98 85 125L61 114Q48 109 56 124Q77 157 117 170L98 168Q83 166 96 180Q144 215 226 194Q236 191 236 180V128Q236 118 232 116Z"/>
+<use href="#wing" transform="translate(512 0) scale(-1 1)"/>
+<path id="serpent" d="M190 222Q166 233 162 253C154 291 224 299 224 326C224 344 176 352 176 384C176 417 220 429 228 453Q232 465 240 462Q246 459 240 447C229 416 194 410 194 384C194 364 242 357 242 326C242 288 174 282 180 256Q182 245 196 239Q214 246 230 230Q237 222 228 218L211 210Q197 204 190 222Z"/>
+<use href="#serpent" transform="translate(512 0) scale(-1 1)"/>
+</svg>
