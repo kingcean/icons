@@ -1,0 +1,23 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="frond">
+<path d="M0 0V-158"/>
+<path d="M-8-28C-33-26-49-44-48-68C-23-65-9-49-8-28ZM8-28C33-26 49-44 48-68C23-65 9-49 8-28ZM-8-70C-31-69-45-86-44-109C-21-105-8-90-8-70ZM8-70C31-69 45-86 44-109C21-105 8-90 8-70ZM-8-112C-28-111-40-126-39-146C-19-143-8-130-8-112ZM8-112C28-111 40-126 39-146C19-143 8-130 8-112ZM0-158C-17-167-16-185 0-200C16-185 17-167 0-158Z"/>
+</g>
+<g id="walnuts">
+<path d="M0 0L-22 23M0 0L24 23M0 0V66"/>
+<circle cx="-26" cy="47" r="23"/>
+<circle cx="27" cy="47" r="23"/>
+<circle cy="95" r="23"/>
+</g>
+</defs>
+<path d="M222 488L238 367L231 284L184 252M238 367L175 328M235 315L251 234M290 488L274 367L281 284L328 252M274 367L337 328M222 488H290M244 465L250 411M266 443L262 386M248 350L245 324"/>
+<use href="#frond" transform="translate(256 224)"/>
+<use href="#frond" transform="translate(180 245) rotate(-35)"/>
+<use href="#frond" transform="translate(332 245) rotate(35)"/>
+<use href="#frond" transform="translate(174 321) rotate(-65) scale(.82)"/>
+<use href="#frond" transform="translate(338 321) rotate(65) scale(.82)"/>
+<use href="#walnuts" transform="translate(121 326)"/>
+<use href="#walnuts" transform="translate(391 326)"/>
+</svg>

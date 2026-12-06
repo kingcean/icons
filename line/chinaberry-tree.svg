@@ -1,0 +1,35 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="pinna">
+<path d="M0 0V-72M-5-14Q-24-15-27-35L-17-31L-18-40Q-4-32-5-14ZM5-14Q24-15 27-35L17-31L18-40Q4-32 5-14ZM-5-43Q-21-44-23-62L-14-58L-15-67Q-3-59-5-43ZM5-43Q21-44 23-62L14-58L15-67Q3-59 5-43ZM0-73Q-15-85 0-101Q15-85 0-73Z"/>
+</g>
+<g id="leaf">
+<path d="M0 0V-122"/>
+<use href="#pinna" transform="translate(-7 -22) rotate(-53) scale(.68)"/>
+<use href="#pinna" transform="translate(7 -22) rotate(53) scale(.68)"/>
+<use href="#pinna" transform="translate(-7 -76) rotate(-40) scale(.6)"/>
+<use href="#pinna" transform="translate(7 -76) rotate(40) scale(.6)"/>
+<use href="#pinna" transform="translate(0 -119) scale(.53)"/>
+</g>
+<g id="flower">
+<path d="M-7-9C-29-30-9-45 0-19C9-45 29-30 7-9C34-16 39 8 12 6C27 28 7 40 0 14C-7 40-27 28-12 6C-39 8-34-16-7-9Z"/>
+<circle r="6"/>
+</g>
+</defs>
+<path d="M226 488L239 356L225 274L178 239M239 356L167 321M233 308L252 226M286 488L273 356L287 274L334 239M273 356L345 321M226 488H286"/>
+<use href="#leaf" transform="translate(256 202)"/>
+<use href="#leaf" transform="translate(180 238) rotate(-39)"/>
+<use href="#leaf" transform="translate(332 238) rotate(39)"/>
+<use href="#leaf" transform="translate(168 312) rotate(-67) scale(.85)"/>
+<use href="#leaf" transform="translate(344 312) rotate(67) scale(.85)"/>
+<path d="M190 246L171 267L145 279M171 267L197 291M322 246L341 267L367 279M341 267L315 291"/>
+<use href="#flower" transform="translate(140 289) scale(.65)"/>
+<use href="#flower" transform="translate(199 304) scale(.65)"/>
+<use href="#flower" transform="translate(372 289) scale(.65)"/>
+<use href="#flower" transform="translate(313 304) scale(.65)"/>
+<path d="M119 327L109 353M151 336L158 374M379 330L393 364"/>
+<circle cx="106" cy="373" r="19"/>
+<circle cx="160" cy="395" r="19"/>
+<circle cx="399" cy="385" r="19"/>
+</svg>

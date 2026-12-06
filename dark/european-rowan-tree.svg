@@ -1,0 +1,31 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="leaf">
+<path fill="#B8C482" d="M-4 0H4V-155H-4Z"/>
+<path fill="#6DB67B" d="M-7-28Q-35-28-42-59L-32-55L-34-66L-23-61L-24-72Q-7-60-7-28ZM-7-72Q-32-73-38-102L-28-98L-30-109L-19-104L-20-115Q-6-103-7-72ZM-7-115Q-29-116-34-142L-24-138L-26-149L-15-144Q-5-136-7-115Z"/>
+<path fill="#A8D477" d="M7-28Q35-28 42-59L32-55L34-66L23-61L24-72Q7-60 7-28ZM7-72Q32-73 38-102L28-98L30-109L19-104L20-115Q6-103 7-72ZM7-115Q29-116 34-142L24-138L26-149L15-144Q5-136 7-115ZM0-150Q-20-168 0-192Q20-168 0-150Z"/>
+</g>
+<g id="berries">
+<path fill="none" stroke="#CFAC7A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M0 0L-32 44L-15 80M0 0L42 27L26 84M0 0L9 48"/>
+<g fill="#FF8057">
+<circle cx="-32" cy="44" r="19"/>
+<circle cx="42" cy="27" r="19"/>
+<circle cx="26" cy="84" r="19"/>
+</g>
+<g fill="#FFA34F">
+<circle cx="9" cy="48" r="19"/>
+<circle cx="-15" cy="80" r="19"/>
+</g>
+<path fill="none" stroke="#FFD5A3" stroke-width="4" stroke-linecap="round" d="M-40 41L-37 37M1 45L4 41M34 24L37 20M-23 77L-20 73M18 81L21 77"/>
+</g>
+</defs>
+<path fill="#BDA792" d="M236 488Q228 488 229 480L239 366L177 326L184 316L238 350L227 279L179 244L186 234L238 271L242 288L249 208H262L250 351H262L273 271L326 234L333 244L285 279L274 350L328 316L335 326L273 366L283 480Q284 488 276 488Z"/>
+<path fill="#DECCAF" d="M251 376H261L270 476H242Z"/>
+<use href="#leaf" transform="translate(256 216)"/>
+<use href="#leaf" transform="translate(183 233) rotate(-29) scale(.9)"/>
+<use href="#leaf" transform="translate(329 233) rotate(29) scale(.9)"/>
+<use href="#leaf" transform="translate(176 311) rotate(-58) scale(.8)"/>
+<use href="#leaf" transform="translate(336 311) rotate(58) scale(.8)"/>
+<use href="#berries" transform="translate(118 310)"/>
+<use href="#berries" transform="translate(384 310)"/>
+</svg>

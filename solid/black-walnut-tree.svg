@@ -1,0 +1,22 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="frond">
+<path d="M-4 0H4V-150H-4ZM-8-28C-33-26-49-44-48-68C-23-65-9-49-8-28ZM8-28C33-26 49-44 48-68C23-65 9-49 8-28ZM-8-70C-31-69-45-86-44-109C-21-105-8-90-8-70ZM8-70C31-69 45-86 44-109C21-105 8-90 8-70ZM-8-112C-28-111-40-126-39-146C-19-143-8-130-8-112ZM8-112C28-111 40-126 39-146C19-143 8-130 8-112ZM0-158C-17-167-16-185 0-200C16-185 17-167 0-158Z"/>
+</g>
+<g id="walnuts">
+<path d="M-3-2Q0-5 3-2L25 18L20 24L4 10V64H-4V10L-18 24L-24 19Z"/>
+<circle cx="-26" cy="48" r="23"/>
+<circle cx="27" cy="48" r="23"/>
+<circle cy="97" r="23"/>
+</g>
+</defs>
+<path fill-rule="evenodd" d="M225 488Q216 488 218 479L234 370L171 333Q165 329 169 324Q172 319 178 323L232 354L225 288L180 257Q174 253 178 248Q182 243 188 247L237 280L241 296L245 235Q246 228 252 229Q258 230 257 237L249 355H263L275 280L324 247Q330 243 334 248Q338 253 332 257L287 288L280 354L334 323Q340 319 343 324Q347 329 341 333L278 370L294 479Q296 488 287 488ZM240 466H248L254 410H246ZM262 444H270L266 385H258ZM244 352H252L249 323H241Z"/>
+<use href="#frond" transform="translate(256 224)"/>
+<use href="#frond" transform="translate(180 245) rotate(-35)"/>
+<use href="#frond" transform="translate(332 245) rotate(35)"/>
+<use href="#frond" transform="translate(174 321) rotate(-65) scale(.82)"/>
+<use href="#frond" transform="translate(338 321) rotate(65) scale(.82)"/>
+<use href="#walnuts" transform="translate(121 326)"/>
+<use href="#walnuts" transform="translate(391 326)"/>
+</svg>

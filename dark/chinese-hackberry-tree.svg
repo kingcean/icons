@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="leaf">
+<path fill="#B5D780" d="M0 0C-27-4-40-26-30-49C-24-64-10-75 6-80L5-69L16-72L14-61L25-62L22-51L32-49C38-26 26-7 12-6Q3-5 0 0Z"/>
+<path fill="none" stroke="#E4EDB6" stroke-width="5" stroke-linecap="round" d="M3-12L7-57"/>
+</g>
+</defs>
+<path fill="#BCAF9E" d="M221 488Q212 488 214 479L228 409L230 354L177 311L184 300L233 337L222 286L177 250L185 240L224 270L225 228H237L238 282L243 301L261 263L296 237L303 247L271 272L249 318L250 342H272L278 286L323 240L332 249L290 291L282 354L284 409L298 479Q300 488 291 488Z"/>
+<path fill="#DED0B9" d="M250 366H264L275 476H237Z"/>
+<path fill="#6AB47A" d="M104 305C65 318 30 294 25 262C21 240 31 218 50 205C33 174 48 141 79 130C76 99 104 75 136 80C148 48 182 35 211 48C235 18 279 18 303 48C334 35 368 48 380 80C412 75 440 99 437 130C468 141 483 174 466 205C485 218 495 240 487 264C478 297 445 316 408 305C383 329 350 326 324 311C303 326 278 326 256 314C234 326 209 326 188 311C162 326 129 329 104 305Z"/>
+<use href="#leaf" transform="translate(114 211) rotate(24)"/>
+<use href="#leaf" transform="translate(214 153) rotate(-17)"/>
+<use href="#leaf" transform="translate(331 184) rotate(48)"/>
+<path fill="none" stroke="#D4B98A" stroke-width="6" stroke-linecap="round" d="M113 300L103 369M159 311L168 391M396 300L411 373"/>
+<circle cx="103" cy="369" r="18" fill="#FFA064"/>
+<circle cx="168" cy="391" r="18" fill="#F38169"/>
+<circle cx="411" cy="373" r="18" fill="#FFB45F"/>
+</svg>

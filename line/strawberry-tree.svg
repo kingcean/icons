@@ -1,0 +1,29 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="leaf">
+<path d="M0 0C-25-8-35-30-28-50L-32-57L-22-59L-24-68L-14-68L0-86L14-68L24-68L22-59L32-57L28-50C35-30 25-8 0 0Z"/>
+<path d="M0-12V-64"/>
+</g>
+<g id="fruit">
+<path d="M-10-24L0-32L10-24"/>
+<circle r="29"/>
+<path d="M-14-10L-11-13M8-13L11-16M-3 1L0-2M-16 11L-13 8M10 13L13 10"/>
+</g>
+<g id="flower">
+<path d="M-9-17L-14-7C-20 5-18 19-9 22H9C18 19 20 5 14-7L9-17ZM-9 22L-5 28H5L9 22"/>
+<path d="M-8-19L0-25L8-19"/>
+</g>
+</defs>
+<path d="M98 283C61 290 29 265 28 233C27 212 38 193 56 183C44 154 60 123 89 115C88 85 116 63 146 69C161 39 194 27 224 39C246 19 280 20 301 42C332 31 364 47 375 75C407 71 434 94 433 124C463 135 479 166 466 194C486 210 490 236 476 257C459 285 428 292 401 281C379 305 347 306 322 290C302 307 277 307 256 295C235 307 210 307 190 290C163 308 126 306 98 283Z"/>
+<path d="M223 488L237 400L236 357L194 321M236 357L226 315M237 400L198 374M289 488L275 400L276 357L318 321M276 357L286 315M275 400L314 374M223 488H289M249 463L254 419"/>
+<use href="#leaf" transform="translate(124 212) rotate(30)"/>
+<use href="#leaf" transform="translate(247 145) rotate(-12)"/>
+<use href="#leaf" transform="translate(352 212) rotate(35)"/>
+<path d="M121 303L108 329M168 315L171 357M389 301L404 330M216 309L209 329M305 309L314 329"/>
+<use href="#fruit" transform="translate(103 363)"/>
+<use href="#fruit" transform="translate(173 391)"/>
+<use href="#fruit" transform="translate(409 364)"/>
+<use href="#flower" transform="translate(207 356)"/>
+<use href="#flower" transform="translate(317 356)"/>
+</svg>

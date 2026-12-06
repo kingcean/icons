@@ -1,0 +1,24 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="leaf">
+<path d="M-4 0H4V-142H-4ZM-7-28Q-35-28-42-59L-32-55L-34-66L-23-61L-24-72Q-7-60-7-28ZM7-28Q35-28 42-59L32-55L34-66L23-61L24-72Q7-60 7-28ZM-7-72Q-32-73-38-102L-28-98L-30-109L-19-104L-20-115Q-6-103-7-72ZM7-72Q32-73 38-102L28-98L30-109L19-104L20-115Q6-103 7-72ZM-7-115Q-29-116-34-142L-24-138L-26-149L-15-144Q-5-136-7-115ZM7-115Q29-116 34-142L24-138L26-149L15-144Q5-136 7-115ZM0-150Q-20-168 0-192Q20-168 0-150Z"/>
+</g>
+<g id="berries">
+<path d="M-3-2Q0-5 3-2L28 19L23 25L4 9V26H-4V10L-22 26L-27 20Z"/>
+<circle cx="-32" cy="44" r="17"/>
+<circle cx="9" cy="48" r="17"/>
+<circle cx="42" cy="27" r="17"/>
+<circle cx="-15" cy="80" r="17"/>
+<circle cx="26" cy="84" r="17"/>
+</g>
+</defs>
+<path d="M236 488Q228 488 229 480L239 366L177 326Q172 322 175 317Q179 312 184 316L238 350L227 279L182 246Q177 242 181 237Q185 232 190 236L238 271L242 288L247 233Q248 226 254 227Q260 228 259 235L250 351H262L273 271L322 236Q327 232 331 237Q335 242 330 246L285 279L274 350L328 316Q333 312 337 317Q340 322 335 326L273 366L283 480Q284 488 276 488Z"/>
+<use href="#leaf" transform="translate(256 216)"/>
+<use href="#leaf" transform="translate(183 233) rotate(-29) scale(.9)"/>
+<use href="#leaf" transform="translate(329 233) rotate(29) scale(.9)"/>
+<use href="#leaf" transform="translate(176 311) rotate(-58) scale(.8)"/>
+<use href="#leaf" transform="translate(336 311) rotate(58) scale(.8)"/>
+<use href="#berries" transform="translate(118 310)"/>
+<use href="#berries" transform="translate(384 310)"/>
+</svg>

@@ -1,6 +1,24 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-<path d="M168 104V48Q168 8 208 8H304Q344 8 344 48V104H312V48Q312 40 304 40H208Q200 40 200 48V104Z" fill="#FDA4AF"/>
-<rect x="32" y="104" width="448" height="32" rx="16" fill="#FDBA74"/>
-<path d="M92 156H420L390 464Q388 488 364 488H148Q124 488 122 464Z" fill="#F87171"/>
-<path d="M178 266Q166 254 178 242Q190 230 202 242L256 296L310 242Q322 230 334 242Q346 254 334 266L280 320L334 374Q346 386 334 398Q322 410 310 398L256 344L202 398Q190 410 178 398Q166 386 178 374L232 320Z" fill="#7F1D1D"/>
+<defs>
+<linearGradient id="handle" x1="168" y1="8" x2="344" y2="104" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FECDD3"/>
+<stop offset="1" stop-color="#FDA4AF"/>
+</linearGradient>
+<linearGradient id="lid" x1="32" y1="104" x2="480" y2="136" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FED7AA"/>
+<stop offset="1" stop-color="#FB923C"/>
+</linearGradient>
+<linearGradient id="body" x1="92" y1="156" x2="420" y2="488" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FCA5A5"/>
+<stop offset="1" stop-color="#FB7185"/>
+</linearGradient>
+<linearGradient id="cross" x1="174" y1="238" x2="338" y2="402" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9F1239"/>
+<stop offset="1" stop-color="#7F1D1D"/>
+</linearGradient>
+</defs>
+<path d="M168 104V48Q168 8 208 8H304Q344 8 344 48V104H312V48Q312 40 304 40H208Q200 40 200 48V104Z" fill="url(#handle)"/>
+<rect x="32" y="104" width="448" height="32" rx="16" fill="url(#lid)"/>
+<path d="M92 156H420L390 464Q388 488 364 488H148Q124 488 122 464Z" fill="url(#body)"/>
+<path d="M178 266Q166 254 178 242Q190 230 202 242L256 296L310 242Q322 230 334 242Q346 254 334 266L280 320L334 374Q346 386 334 398Q322 410 310 398L256 344L202 398Q190 410 178 398Q166 386 178 374L232 320Z" fill="url(#cross)"/>
 </svg>

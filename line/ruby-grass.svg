@@ -1,0 +1,24 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="fluff" d="M0 19C-17 15-23 5-19-4Q-28-16-17-23Q-18-36-7-35Q0-49 7-35Q19-37 18-24Q30-19 22-7C28 5 17 16 0 19Z"/>
+</defs>
+<path d="M239 478C225 350 194 245 148 137M258 478C258 337 264 189 263 77M277 478C293 359 327 268 372 178"/>
+<path d="M145 128L108 104M158 157L185 123M172 190L125 171M181 214L208 188M263 89L230 65M263 120L299 91M263 153L228 132M263 182L300 155M374 175L349 147M359 206L403 185M344 238L320 211M330 269L372 249"/>
+<use href="#fluff" transform="translate(143 91) rotate(-20)"/>
+<use href="#fluff" transform="translate(99 91) rotate(-44)"/>
+<use href="#fluff" transform="translate(189 108) rotate(26)"/>
+<use href="#fluff" transform="translate(117 157) rotate(-45)"/>
+<use href="#fluff" transform="translate(214 173) rotate(30)"/>
+<use href="#fluff" transform="translate(263 59)"/>
+<use href="#fluff" transform="translate(224 51) rotate(-28)"/>
+<use href="#fluff" transform="translate(304 76) rotate(30)"/>
+<use href="#fluff" transform="translate(221 118) rotate(-32)"/>
+<use href="#fluff" transform="translate(306 140) rotate(32)"/>
+<use href="#fluff" transform="translate(380 137) rotate(22)"/>
+<use href="#fluff" transform="translate(344 131) rotate(-20)"/>
+<use href="#fluff" transform="translate(411 171) rotate(38)"/>
+<use href="#fluff" transform="translate(313 195) rotate(-25)"/>
+<use href="#fluff" transform="translate(380 235) rotate(38)"/>
+<path d="M218 484C180 395 126 336 55 319C137 316 198 381 234 484ZM241 484C213 369 178 298 135 267C193 282 233 369 255 484ZM263 484C250 372 234 307 213 278C247 299 271 381 277 484ZM286 484C296 370 321 303 354 274C331 321 315 397 301 484ZM309 484C344 394 393 344 458 333C399 363 355 420 325 484ZM199 484C169 448 132 427 91 427C139 413 184 436 215 484Z"/>
+</svg>

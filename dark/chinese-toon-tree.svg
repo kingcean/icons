@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="frond">
+<path fill="#C6B780" d="M-4 0H4V-161H-4Z"/>
+<path fill="#6BBA7E" d="M-7-30C-29-28-47-44-49-66L-38-62L-39-71L-28-66L-29-75C-13-67-7-49-7-30ZM-7-73C-28-72-44-88-46-109L-35-105L-36-114L-25-109L-26-118C-12-110-7-92-7-73Z"/>
+<path fill="#A1D27D" d="M7-30C29-28 47-44 49-66L38-62L39-71L28-66L29-75C13-67 7-49 7-30ZM7-73C28-72 44-88 46-109L35-105L36-114L25-109L26-118C12-110 7-92 7-73Z"/>
+<path fill="#E28B6B" d="M-7-116C-25-115-39-130-41-149L-30-145L-31-154L-20-149C-10-141-7-129-7-116ZM7-116C25-115 39-130 41-149L30-145L31-154L20-149C10-141 7-129 7-116Z"/>
+<path fill="#FFB186" d="M0-158C-17-167-16-187 0-202C16-187 17-167 0-158Z"/>
+</g>
+</defs>
+<path fill="#BDA591" d="M231 488Q223 488 224 480L235 363L172 337L177 325L234 349L227 285L172 250L179 239L232 273L250 216H264L241 284L248 349H264L274 278L333 239L340 250L286 285L278 349L335 325L340 337L277 363L288 480Q289 488 281 488Z"/>
+<path fill="none" stroke="#7A6859" stroke-width="7" stroke-linecap="round" d="M251 455L255 403"/>
+<use href="#frond" transform="translate(256 226)"/>
+<use href="#frond" transform="translate(181 245) rotate(-38)"/>
+<use href="#frond" transform="translate(331 245) rotate(38)"/>
+<use href="#frond" transform="translate(181 330) rotate(-64) scale(.84)"/>
+<use href="#frond" transform="translate(331 330) rotate(64) scale(.84)"/>
+</svg>

@@ -1,5 +1,15 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-<rect x="152" y="24" width="336" height="336" rx="24" fill="#0891B2"/>
-<rect x="24" y="136" width="336" height="352" rx="24" fill="#2563EB"/>
+<defs>
+<linearGradient id="back" x1="152" y1="24" x2="488" y2="360" gradientUnits="userSpaceOnUse">
+<stop stop-color="#22D3EE"/>
+<stop offset="1" stop-color="#0891B2"/>
+</linearGradient>
+<linearGradient id="front" x1="24" y1="136" x2="360" y2="488" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3B82F6"/>
+<stop offset="1" stop-color="#4F46E5"/>
+</linearGradient>
+</defs>
+<rect x="152" y="24" width="336" height="336" rx="24" fill="url(#back)"/>
+<rect x="24" y="136" width="336" height="352" rx="24" fill="url(#front)"/>
 <path transform="rotate(-45 192 312)" fill="#E0F2FE" fill-rule="evenodd" d="M96 280H144A32 32 0 0 1 173.665 300H210.335A32 32 0 0 1 240 280H288A32 32 0 0 1 288 344H240A32 32 0 0 1 210.335 324H173.665A32 32 0 0 1 144 344H96A32 32 0 0 1 96 280ZM96 300H128A12 12 0 0 1 128 324H96A12 12 0 0 1 96 300ZM256 300H288A12 12 0 0 1 288 324H256A12 12 0 0 1 256 300Z"/>
 </svg>

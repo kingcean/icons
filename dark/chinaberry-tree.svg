@@ -1,0 +1,39 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="pinna">
+<path fill="#B4C383" d="M-3 0H3V-75H-3Z"/>
+<path fill="#72BD83" d="M-5-14Q-24-15-27-35L-17-31L-18-40Q-4-32-5-14ZM-5-43Q-21-44-23-62L-14-58L-15-67Q-3-59-5-43Z"/>
+<path fill="#ACD47B" d="M5-14Q24-15 27-35L17-31L18-40Q4-32 5-14ZM5-43Q21-44 23-62L14-58L15-67Q3-59 5-43ZM0-73Q-15-85 0-101Q15-85 0-73Z"/>
+</g>
+<g id="leaf">
+<path fill="#B4C383" d="M-4 0H4V-123H-4Z"/>
+<use href="#pinna" transform="translate(-7 -22) rotate(-53) scale(.68)"/>
+<use href="#pinna" transform="translate(7 -22) rotate(53) scale(.68)"/>
+<use href="#pinna" transform="translate(-7 -76) rotate(-40) scale(.6)"/>
+<use href="#pinna" transform="translate(7 -76) rotate(40) scale(.6)"/>
+<use href="#pinna" transform="translate(0 -119) scale(.53)"/>
+</g>
+<g id="flower">
+<path fill="#D9B9F5" d="M-7-9C-29-30-9-45 0-19C9-45 29-30 7-9C34-16 39 8 12 6C27 28 7 40 0 14C-7 40-27 28-12 6C-39 8-34-16-7-9Z"/>
+<circle r="7" fill="#763B97"/>
+</g>
+</defs>
+<path fill="#BFA58B" d="M229 488Q221 488 222 480L235 359L164 327L170 316L233 344L219 278L175 245L183 235L231 270L238 289L251 195H263L244 345H268L281 270L329 235L337 245L293 278L279 344L342 316L348 327L277 359L290 480Q291 488 283 488Z"/>
+<path fill="#DFCAA6" d="M250 375H261L270 476H240Z"/>
+<use href="#leaf" transform="translate(256 202)"/>
+<use href="#leaf" transform="translate(180 238) rotate(-39)"/>
+<use href="#leaf" transform="translate(332 238) rotate(39)"/>
+<use href="#leaf" transform="translate(168 312) rotate(-67) scale(.85)"/>
+<use href="#leaf" transform="translate(344 312) rotate(67) scale(.85)"/>
+<path fill="none" stroke="#CBB897" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M190 246L171 267L140 289M171 267L199 304M322 246L341 267L372 289M341 267L313 304M119 322L106 373M151 331L160 395M379 325L399 385"/>
+<use href="#flower" transform="translate(140 289) scale(.65)"/>
+<use href="#flower" transform="translate(199 304) scale(.65)"/>
+<use href="#flower" transform="translate(372 289) scale(.65)"/>
+<use href="#flower" transform="translate(313 304) scale(.65)"/>
+<g fill="#F4D16B">
+<circle cx="106" cy="373" r="20"/>
+<circle cx="160" cy="395" r="20"/>
+<circle cx="399" cy="385" r="20"/>
+</g>
+<path fill="none" stroke="#FFF0B7" stroke-width="5" stroke-linecap="round" d="M97 371Q97 363 104 362M151 393Q151 385 158 384M390 383Q390 375 397 374"/>
+</svg>

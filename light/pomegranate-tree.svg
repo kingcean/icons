@@ -1,0 +1,33 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="sprig">
+<path fill="#89904A" d="M-4 0H4V-145H-4Z"/>
+<path fill="#287B49" d="M-7-25C-34-30-48-52-47-79C-21-69-7-50-7-25ZM-7-80C-30-86-40-105-38-129C-16-119-6-102-7-80Z"/>
+<path fill="#6AA34E" d="M7-25C34-30 48-52 47-79C21-69 7-50 7-25ZM7-80C30-86 40-105 38-129C16-119 6-102 7-80ZM0-140C-17-158-15-180 0-200C15-180 17-158 0-140Z"/>
+</g>
+<g id="fruit">
+<path fill="#AD343B" d="M-17-30L-23-53L-7-43L0-59L7-43L23-53L17-30Z"/>
+<path fill="#D94448" d="M-17-30C-37-23-45-6-42 14C-39 37-23 51 0 51C23 51 39 37 42 14C45-6 37-23 17-30Q0-22-17-30Z"/>
+<path fill="#BB303C" d="M17-30C37-23 45-6 42 14C39 37 23 51 0 51Q29 27 22 1Q20-17 17-30Z"/>
+<path fill="none" stroke="#F79C85" stroke-width="6" stroke-linecap="round" d="M-27 9Q-29-5-18-12"/>
+</g>
+<g id="flower">
+<path fill="#F06C2D" d="M-10 20L-24-2Q-34-20-15-21Q-9-40 3-26Q23-36 25-17Q42-7 23 5L11 20Z"/>
+<path fill="#C63D2C" d="M-10 20L0 29L11 20L17 7L3 12L-15 8Z"/>
+<path fill="none" stroke="#FFC46E" stroke-width="5" stroke-linecap="round" d="M-4 4L6-7"/>
+</g>
+</defs>
+<path fill="#8B654A" d="M232 488Q224 488 225 480L235 392L160 340L168 329L233 375L220 289L173 250L181 240L231 281L237 299L250 211H263L243 322L249 379H263L280 281L331 240L339 250L292 289L279 375L344 329L352 340L277 392L287 480Q288 488 280 488Z"/>
+<path fill="#B48C62" d="M250 403H261L274 477H239Z"/>
+<use href="#sprig" transform="translate(256 224)"/>
+<use href="#sprig" transform="translate(180 244) rotate(-36) scale(.9)"/>
+<use href="#sprig" transform="translate(332 244) rotate(36) scale(.9)"/>
+<use href="#sprig" transform="translate(166 332) rotate(-67) scale(.76)"/>
+<use href="#sprig" transform="translate(346 332) rotate(67) scale(.76)"/>
+<path fill="none" stroke="#947744" stroke-width="6" stroke-linecap="round" d="M123 302L110 329M190 329L177 370M389 302L402 329M160 228L113 238M352 228L399 238"/>
+<use href="#fruit" transform="translate(110 382)"/>
+<use href="#fruit" transform="translate(177 415) scale(.8)"/>
+<use href="#fruit" transform="translate(402 382)"/>
+<use href="#flower" transform="translate(103 231) rotate(-30)"/>
+<use href="#flower" transform="translate(409 231) rotate(30)"/>
+</svg>

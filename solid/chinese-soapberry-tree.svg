@@ -1,0 +1,22 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="frond">
+<path d="M-4 0H4V-137H-4ZM-8-27C-34-27-51-47-49-73C-23-70-7-52-8-27ZM8-27C34-27 51-47 49-73C23-70 7-52 8-27ZM-8-69C-32-70-46-89-44-113C-21-110-7-92-8-69ZM8-69C32-70 46-89 44-113C21-110 7-92 8-69ZM-8-111C-29-112-41-129-39-150C-18-147-7-131-8-111ZM8-111C29-112 41-129 39-150C18-147 7-131 8-111ZM0-145C-19-157-17-181 0-199C17-181 19-157 0-145Z"/>
+</g>
+<g id="fruit">
+<path d="M-3 0Q0-5 3 0L21 20L16 24L4 11V58H-4V11L-16 24L-21 20Z"/>
+<circle cx="-24" cy="46" r="19"/>
+<circle cx="24" cy="46" r="19"/>
+<circle cy="85" r="19"/>
+</g>
+</defs>
+<path d="M229 488Q221 488 222 480L235 361L175 325Q169 321 173 316Q176 311 182 315L234 346L223 279L179 250Q173 246 177 241Q180 236 186 240L235 270L241 289L245 235Q246 228 252 229Q258 230 257 237L249 347H263L277 272L326 240Q332 236 335 241Q339 246 333 250L289 279L278 346L330 315Q336 311 339 316Q343 321 337 325L277 361L290 480Q291 488 283 488Z"/>
+<use href="#frond" transform="translate(256 223)"/>
+<use href="#frond" transform="translate(178 239) rotate(-35)"/>
+<use href="#frond" transform="translate(334 239) rotate(35)"/>
+<use href="#frond" transform="translate(176 313) rotate(-67) scale(.83)"/>
+<use href="#frond" transform="translate(336 313) rotate(67) scale(.83)"/>
+<use href="#fruit" transform="translate(117 325)"/>
+<use href="#fruit" transform="translate(395 325)"/>
+</svg>

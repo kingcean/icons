@@ -1,7 +1,17 @@
 ﻿<?xml-stylesheet type="text/css" href="style.css"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-<path d="M48 24H376Q386 24 394 32L480 118Q488 126 488 138V212L212 488H48Q24 488 24 464V48Q24 24 48 24Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="lineIcon">
+<defs>
+<clipPath id="diskClip">
+<path clip-rule="evenodd" d="M0 0H512V512H0ZM76 76L226 132L499 405L523 523L405 499L132 226Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#diskClip)">
+<path d="M48 24H376Q386 24 394 32L480 118Q488 126 488 138V464Q488 488 464 488H48Q24 488 24 464V48Q24 24 48 24Z"/>
 <rect x="132" y="52" width="216" height="132" rx="12"/>
-<path d="M120 260H340Q356 260 356 276V312L208 460H120Q104 460 104 444V276Q104 260 120 260Z"/>
-<path d="M290 490L306 426L450 282Q462 270 474 282L490 298Q502 310 490 322L346 466Z M306 426L346 466M434 298L474 338"/>
+<path d="M300 76V160" stroke-linecap="round"/>
+<rect x="104" y="260" width="304" height="200" rx="16"/>
+</g>
+<g transform="matrix(1.25 .25 .25 1.25 -245 -245)">
+<path d="M238 238L318 258L484 424Q504 444 484 464L464 484Q444 504 424 484L258 318Z M258 318L318 258M400 460L460 400" stroke-linecap="round"/>
+</g>
 </svg>

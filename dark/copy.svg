@@ -1,5 +1,19 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-<rect x="152" y="24" width="336" height="336" rx="24" fill="#22D3EE"/>
-<rect x="24" y="136" width="336" height="352" rx="24" fill="#60A5FA"/>
-<path d="M104 244Q88 244 88 260Q88 276 104 276H280Q296 276 296 260Q296 244 280 244ZM104 324Q88 324 88 340Q88 356 104 356H280Q296 356 296 340Q296 324 280 324Z" fill="#EFF6FF"/>
+<defs>
+<linearGradient id="back" x1="152" y1="24" x2="488" y2="360" gradientUnits="userSpaceOnUse">
+<stop stop-color="#67E8F9"/>
+<stop offset="1" stop-color="#06B6D4"/>
+</linearGradient>
+<linearGradient id="front" x1="24" y1="136" x2="360" y2="488" gradientUnits="userSpaceOnUse">
+<stop stop-color="#60A5FA"/>
+<stop offset="1" stop-color="#818CF8"/>
+</linearGradient>
+<linearGradient id="text" x1="88" y1="244" x2="296" y2="356" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFFFFF"/>
+<stop offset="1" stop-color="#E0F2FE"/>
+</linearGradient>
+</defs>
+<rect x="152" y="24" width="336" height="336" rx="24" fill="url(#back)"/>
+<rect x="24" y="136" width="336" height="352" rx="24" fill="url(#front)"/>
+<path d="M104 244Q88 244 88 260Q88 276 104 276H280Q296 276 296 260Q296 244 280 244ZM104 324Q88 324 88 340Q88 356 104 356H280Q296 356 296 340Q296 324 280 324Z" fill="url(#text)"/>
 </svg>

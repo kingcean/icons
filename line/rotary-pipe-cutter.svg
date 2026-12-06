@@ -1,0 +1,10 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="lineIcon">
+<path d="M352 136H136Q80 136 80 192V432Q80 488 136 488H368Q384 488 384 472V424Q384 408 368 408H160V208H352Q368 208 368 192V152Q368 136 352 136Z"/>
+<path d="M96 152L120 128Q136 112 160 112H376Q392 112 392 128V168L380 180M396 408L408 420V448Q408 464 396 476"/>
+<rect x="228" y="24" width="144" height="56" rx="16"/>
+<path d="M284 96H316V120M284 108H316M284 224V220H316V224M260 40V64M300 40V64M340 40V64"/>
+<circle cx="300" cy="264" r="32"/>
+<circle cx="266" cy="368" r="24"/>
+<circle cx="338" cy="368" r="24"/>
+</svg>

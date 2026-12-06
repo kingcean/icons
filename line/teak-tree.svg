@@ -1,0 +1,25 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="leaf">
+<path d="M0 0C-60-14-66-83-8-126Q0-132 8-126C66-83 60-14 0 0Z"/>
+<path d="M0-12V-110M0-43L-27-64M0-69L-25-89M0-43L27-64M0-69L25-89"/>
+</g>
+<g id="bloom">
+<path d="M0 0V-58M0-18L-28-38M0-34L25-56"/>
+<circle cx="0" cy="-72" r="10"/>
+<circle cx="-39" cy="-47" r="10"/>
+<circle cx="36" cy="-65" r="10"/>
+</g>
+</defs>
+<path d="M229 488L240 326L232 233L206 180M240 330L184 295M237 275L183 231M235 248L254 180M283 488L272 326L280 233L306 180M272 330L328 295M275 275L329 231M277 248L258 180M229 488H283M251 460L255 396M264 369L261 344"/>
+<use href="#leaf" transform="translate(191 220) rotate(-32)"/>
+<use href="#leaf" transform="translate(321 220) rotate(32)"/>
+<use href="#leaf" transform="translate(174 270) rotate(-72)"/>
+<use href="#leaf" transform="translate(338 270) rotate(72)"/>
+<use href="#leaf" transform="translate(191 336) rotate(-52) scale(.86)"/>
+<use href="#leaf" transform="translate(321 336) rotate(52) scale(.86)"/>
+<use href="#bloom" transform="translate(256 168)"/>
+<use href="#bloom" transform="translate(125 111) rotate(-18) scale(.8)"/>
+<use href="#bloom" transform="translate(387 111) rotate(18) scale(.8)"/>
+</svg>

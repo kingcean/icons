@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="leaf">
+<path fill="#38834D" d="M0 0C-60-14-66-83-8-126Q0-132 8-126C66-83 60-14 0 0Z"/>
+<path fill="#70A44E" d="M0 0V-130C61-90 64-17 0 0Z"/>
+<path fill="none" stroke="#C1CD81" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M0-13V-110M0-43L-27-64M0-69L-25-89M0-43L27-64M0-69L25-89"/>
+</g>
+<g id="bloom">
+<path fill="none" stroke="#9B985C" stroke-width="6" stroke-linecap="round" d="M0 0V-72M0-30L-43-61M0-56L39-89"/>
+<path fill="#FFFCED" stroke="#B9AC8B" stroke-width="4" d="M11-85A11 11 0 1 1-11-85A11 11 0 1 1 11-85ZM-32-61A11 11 0 1 1-54-61A11 11 0 1 1-32-61ZM50-89A11 11 0 1 1 28-89A11 11 0 1 1 50-89Z"/>
+</g>
+</defs>
+<path fill="#887465" d="M232 488Q224 488 225 480L236 329L178 298Q172 295 175 289Q178 284 184 287L235 314L231 279L178 237Q173 233 177 228Q181 223 186 227L229 261L225 235L200 184Q197 178 203 175Q209 172 212 178L238 231L242 244L250 181Q251 174 257 175Q263 176 262 183L255 244L267 254L274 231L300 178Q303 172 309 175Q315 178 312 184L287 235L283 261L326 227Q331 223 335 228Q339 233 334 237L281 279L277 314L328 287Q334 284 337 289Q340 295 334 298L276 329L287 480Q288 488 280 488Z"/>
+<path fill="none" stroke="#5D5149" stroke-width="7" stroke-linecap="round" d="M251 460L255 396M264 369L261 344"/>
+<use href="#leaf" transform="translate(191 220) rotate(-32)"/>
+<use href="#leaf" transform="translate(321 220) rotate(32)"/>
+<use href="#leaf" transform="translate(174 270) rotate(-72)"/>
+<use href="#leaf" transform="translate(338 270) rotate(72)"/>
+<use href="#leaf" transform="translate(191 336) rotate(-52) scale(.86)"/>
+<use href="#leaf" transform="translate(321 336) rotate(52) scale(.86)"/>
+<use href="#bloom" transform="translate(256 168)"/>
+<use href="#bloom" transform="translate(125 111) rotate(-18) scale(.8)"/>
+<use href="#bloom" transform="translate(387 111) rotate(18) scale(.8)"/>
+</svg>

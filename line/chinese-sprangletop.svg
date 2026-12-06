@@ -1,0 +1,18 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="branch" d="M0 0L20-6Q24-17 29-9L39-11Q44-23 49-14L59-17Q64-29 69-20L79-23Q84-35 89-26L99-29Q104-41 109-32L119-35Q124-47 129-38L139-41Q144-53 149-44L159-47Q165-59 170-50L194-57L176-44Q174-34 167-40L156-37Q154-27 147-33L136-30Q134-20 127-26L116-23Q114-13 107-19L96-16Q94-6 87-12L76-9Q74 1 67-5L56-2Q54 8 47 2L36 5Q34 15 27 9L8 7Z"/>
+</defs>
+<path d="M256 490V24"/>
+<use href="#branch" transform="translate(267 86) scale(.37 .7)"/>
+<use href="#branch" transform="translate(245 86) scale(-.37 .7)"/>
+<use href="#branch" transform="translate(267 131) scale(.61 .8)"/>
+<use href="#branch" transform="translate(245 131) scale(-.61 .8)"/>
+<use href="#branch" transform="translate(267 177) scale(.83 .9)"/>
+<use href="#branch" transform="translate(245 177) scale(-.83 .9)"/>
+<use href="#branch" transform="translate(267 224)"/>
+<use href="#branch" transform="translate(245 224) scale(-1 1)"/>
+<use href="#branch" transform="translate(267 272) scale(1.12 1)"/>
+<use href="#branch" transform="translate(245 272) scale(-1.12 1)"/>
+<path d="M245 347C213 302 177 282 144 284C186 303 214 331 245 368ZM267 393C303 329 347 299 398 301C340 321 305 358 267 415ZM245 432C203 363 148 334 88 342C157 356 202 398 245 455ZM267 464C295 423 326 402 360 404C324 421 296 447 267 485Z"/>
+</svg>

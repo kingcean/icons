@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="panicle">
+<path d="M0 144C-29 130-58 101-66 73Q-69 61-61 65L-47 78Q-65 44-57 34Q-53 30-45 45L-28 71Q-42 23-33 15Q-28 12-22 32L-10 67Q-15 13-5 0Q0-6 4 11L10 65Q20 24 29 23Q38 24 29 56L21 84Q43 52 52 56Q61 62 43 87L30 106Q52 88 59 93Q65 102 41 120Z" fill="#E1E7E5" stroke="#8C9D9A" stroke-width="4" stroke-linejoin="round"/>
+<path d="M0 132L-46 83M0 132L-24 52M0 132L-2 29M0 132L20 62M0 132L39 94" fill="none" stroke="#A9B7B1" stroke-width="4" stroke-linecap="round"/>
+</g>
+</defs>
+<path d="M171 451L160 193M256 448V154M341 449L353 204" fill="none" stroke="#65854C" stroke-width="12" stroke-linecap="round"/>
+<path d="M151 278H169M151 354H172M246 258H266M246 350H266M339 296H359M335 374H355" fill="none" stroke="#406C43" stroke-width="9" stroke-linecap="round"/>
+<use href="#panicle" transform="translate(128 54) rotate(-13)"/>
+<use href="#panicle" transform="translate(256 20)"/>
+<use href="#panicle" transform="translate(389 65) rotate(14)"/>
+<path d="M156 268C123 223 76 211 28 225C85 226 121 245 157 284ZM256 245C224 198 190 180 161 184C203 201 231 228 256 264ZM345 368C321 325 300 307 282 307C310 330 327 357 344 387Z" fill="#36894C"/>
+<path d="M163 337C177 283 205 247 231 236C198 269 180 308 164 355ZM256 329C278 273 308 246 336 241C300 266 278 301 256 347ZM349 286C380 237 428 222 483 238C420 237 384 262 348 304Z" fill="#73A94C"/>
+<path d="M152 475L145 495M253 472L259 495M354 466L347 490" fill="none" stroke="#A47B4E" stroke-width="7" stroke-linecap="round"/>
+<path d="M54 452Q51 444 62 442C121 432 139 454 191 450L292 440C342 433 388 441 449 429Q460 427 461 437L463 449Q464 456 455 458C397 472 347 460 295 468L194 477C139 484 116 459 65 473Q57 475 56 467Z" fill="#B78B55"/>
+<path d="M117 446L113 468M203 450L205 475M292 444L295 466M381 444L383 462" fill="none" stroke="#805D3F" stroke-width="7" stroke-linecap="round"/>
+</svg>

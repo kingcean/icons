@@ -1,0 +1,24 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="leaf">
+<path d="M0 0V-150M-7-28Q-35-28-42-59L-32-55L-34-66L-23-61L-24-72Q-7-60-7-28ZM7-28Q35-28 42-59L32-55L34-66L23-61L24-72Q7-60 7-28ZM-7-72Q-32-73-38-102L-28-98L-30-109L-19-104L-20-115Q-6-103-7-72ZM7-72Q32-73 38-102L28-98L30-109L19-104L20-115Q6-103 7-72ZM-7-115Q-29-116-34-142L-24-138L-26-149L-15-144Q-5-136-7-115ZM7-115Q29-116 34-142L24-138L26-149L15-144Q5-136 7-115ZM0-150Q-20-168 0-192Q20-168 0-150Z"/>
+</g>
+<g id="berries">
+<path d="M0 0L-27 26M0 0L27 26M0 0V37"/>
+<circle cx="-32" cy="44" r="17"/>
+<circle cx="9" cy="48" r="17"/>
+<circle cx="42" cy="27" r="17"/>
+<circle cx="-15" cy="80" r="17"/>
+<circle cx="26" cy="84" r="17"/>
+</g>
+</defs>
+<path d="M233 488L243 363L233 275L186 241M243 363L181 321M239 312L253 232M279 488L269 363L279 275L326 241M269 363L331 321M233 488H279"/>
+<use href="#leaf" transform="translate(256 216)"/>
+<use href="#leaf" transform="translate(183 233) rotate(-29) scale(.9)"/>
+<use href="#leaf" transform="translate(329 233) rotate(29) scale(.9)"/>
+<use href="#leaf" transform="translate(176 311) rotate(-58) scale(.8)"/>
+<use href="#leaf" transform="translate(336 311) rotate(58) scale(.8)"/>
+<use href="#berries" transform="translate(118 310)"/>
+<use href="#berries" transform="translate(384 310)"/>
+</svg>

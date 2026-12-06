@@ -1,0 +1,6 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="lineIcon">
+<path d="M238 48L438 192C490 230 414 334 362 296L162 152C110 114 186 10 238 48Z"/>
+<path d="M438 192C386 154 310 258 362 296"/>
+<path d="M234 242L44 448Q32 462 46 474L64 488Q78 498 90 484L278 274Z"/>
+</svg>

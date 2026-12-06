@@ -1,0 +1,25 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="frond">
+<path fill="#BCC784" d="M-4 0H4V-162H-4Z"/>
+<path fill="#70B77A" d="M-8-28C-33-26-49-44-48-68C-23-65-9-49-8-28ZM-8-70C-31-69-45-86-44-109C-21-105-8-90-8-70ZM-8-112C-28-111-40-126-39-146C-19-143-8-130-8-112Z"/>
+<path fill="#ACD17C" d="M8-28C33-26 49-44 48-68C23-65 9-49 8-28ZM8-70C31-69 45-86 44-109C21-105 8-90 8-70ZM8-112C28-111 40-126 39-146C19-143 8-130 8-112ZM0-158C-17-167-16-185 0-200C16-185 17-167 0-158Z"/>
+</g>
+<g id="walnuts">
+<path fill="none" stroke="#CDB582" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M0 0L-26 47M0 0L27 47M0 0V95"/>
+<circle cx="-26" cy="47" r="24" fill="#AFCA70"/>
+<circle cx="27" cy="47" r="24" fill="#CCD985"/>
+<circle cy="95" r="24" fill="#BDD374"/>
+<path fill="none" stroke="#EAF0B7" stroke-width="5" stroke-linecap="round" d="M-38 44Q-38 34-29 32M15 44Q15 34 24 32M-12 92Q-12 82-3 80"/>
+</g>
+</defs>
+<path fill="#A28A77" d="M225 488Q216 488 218 479L234 370L167 330L174 319L232 354L225 288L175 253L182 242L237 280L241 296L246 215H260L249 355H263L275 280L330 242L337 253L287 288L280 354L338 319L345 330L278 370L294 479Q296 488 287 488Z"/>
+<path fill="none" stroke="#5D4C41" stroke-width="8" stroke-linecap="round" d="M244 465L250 411M266 443L262 386M248 350L245 324"/>
+<use href="#frond" transform="translate(256 224)"/>
+<use href="#frond" transform="translate(180 245) rotate(-35)"/>
+<use href="#frond" transform="translate(332 245) rotate(35)"/>
+<use href="#frond" transform="translate(174 321) rotate(-65) scale(.82)"/>
+<use href="#frond" transform="translate(338 321) rotate(65) scale(.82)"/>
+<use href="#walnuts" transform="translate(121 326)"/>
+<use href="#walnuts" transform="translate(391 326)"/>
+</svg>

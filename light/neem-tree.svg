@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="frond">
+<path fill="#548B40" d="M-4 0H4V-153H-4Z"/>
+<path fill="#38864B" d="M0-36C-25-34-42-51-44-76L-32-70L-34-80L-22-72L-23-82C-7-73 1-55 0-36ZM0-82C-23-81-39-98-40-121L-29-115L-30-125L-19-117L-20-127C-6-117 1-101 0-82ZM0-128C-19-126-32-140-34-158L-24-153L-25-162L-15-156C-4-150 0-139 0-128Z"/>
+<path fill="#65A545" d="M0-36C25-34 42-51 44-76L32-70L34-80L22-72L23-82C7-73-1-55 0-36ZM0-82C23-81 39-98 40-121L29-115L30-125L19-117L20-127C6-117-1-101 0-82ZM0-128C19-126 32-140 34-158L24-153L25-162L15-156C4-150 0-139 0-128ZM0-150C-17-159-16-180 0-196C16-180 17-159 0-150Z"/>
+</g>
+<g id="flower">
+<path fill="#FFFDF0" stroke="#B7AA88" stroke-width="3" stroke-linejoin="round" d="M0-10C-22-27-14-40 0-29C14-40 22-27 8-16C29-20 31-4 12-3C23 13 9 23 0 7C-9 23-23 13-12-3C-31-4-29-20-8-16Z"/>
+<circle cy="-9" r="5" fill="#D9AE32"/>
+</g>
+</defs>
+<path fill="#827263" d="M228 488Q220 488 221 479L235 356L173 314L176 303L232 340L224 267L170 233L176 222L230 256L250 208H261L241 265L249 345H264L275 260L333 223L340 233L289 267L279 340L336 303L342 314L277 356L291 479Q292 488 284 488Z"/>
+<use href="#frond" transform="translate(256 220)"/>
+<use href="#frond" transform="translate(176 226) rotate(-30)"/>
+<use href="#frond" transform="translate(336 226) rotate(30)"/>
+<use href="#frond" transform="translate(177 308) rotate(-58) scale(.86)"/>
+<use href="#frond" transform="translate(335 308) rotate(58) scale(.86)"/>
+<use href="#flower" transform="translate(203 282) scale(.8)"/>
+<use href="#flower" transform="translate(308 281) scale(.8)"/>
+<use href="#flower" transform="translate(255 164) scale(.65)"/>
+<path fill="none" stroke="#827263" stroke-width="6" stroke-linecap="round" d="M119 322L115 337M388 315L394 341"/>
+<path fill="#EAC23C" d="M137 357C132 374 119 382 109 377C99 372 99 357 104 344C109 331 122 326 131 332C140 338 140 347 137 357ZM408 354C413 370 409 384 398 387C387 390 377 379 374 363C371 347 376 336 386 334C396 332 404 340 408 354Z"/>
+</svg>

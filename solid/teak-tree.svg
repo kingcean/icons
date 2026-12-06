@@ -1,0 +1,22 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="leaf" fill-rule="evenodd" d="M0 0C-60-14-66-83-8-126Q0-132 8-126C66-83 60-14 0 0ZM-4-15H4V-44L30-64L25-70L4-54V-107H-4V-80L-23-95L-28-89L-4-70Z"/>
+<g id="bloom">
+<path d="M-4 0H4V-55L28-74L23-80L4-64V-70H-4V-35L-29-54L-34-48L-4-25Z"/>
+<circle cy="-85" r="11"/>
+<circle cx="-43" cy="-61" r="11"/>
+<circle cx="39" cy="-89" r="11"/>
+</g>
+</defs>
+<path fill-rule="evenodd" d="M232 488Q224 488 225 480L236 329L178 298Q172 295 175 289Q178 284 184 287L235 314L231 279L178 237Q173 233 177 228Q181 223 186 227L229 261L225 235L200 184Q197 178 203 175Q209 172 212 178L238 231L242 244L250 181Q251 174 257 175Q263 176 262 183L255 244L267 254L274 231L300 178Q303 172 309 175Q315 178 312 184L287 235L283 261L326 227Q331 223 335 228Q339 233 334 237L281 279L277 314L328 287Q334 284 337 289Q340 295 334 298L276 329L287 480Q288 488 280 488ZM247 461H255L260 394H252ZM261 375H269L265 343H257Z"/>
+<use href="#leaf" transform="translate(191 220) rotate(-32)"/>
+<use href="#leaf" transform="translate(321 220) rotate(32)"/>
+<use href="#leaf" transform="translate(174 270) rotate(-72)"/>
+<use href="#leaf" transform="translate(338 270) rotate(72)"/>
+<use href="#leaf" transform="translate(191 336) rotate(-52) scale(.86)"/>
+<use href="#leaf" transform="translate(321 336) rotate(52) scale(.86)"/>
+<use href="#bloom" transform="translate(256 168)"/>
+<use href="#bloom" transform="translate(125 111) rotate(-18) scale(.8)"/>
+<use href="#bloom" transform="translate(387 111) rotate(18) scale(.8)"/>
+</svg>

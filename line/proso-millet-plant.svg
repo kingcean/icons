@@ -1,0 +1,27 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="panicle">
+<path d="M0 185V20M0 48C-29 29-47 38-49 66M0 78C31 53 51 62 54 88M0 112C-43 82-69 96-71 125M0 146C43 112 69 125 71 153M-49 51L-31 64M54 74L34 89M-71 109L-51 126M71 137L49 154"/>
+<circle cx="0" cy="9" r="10"/>
+<circle cx="-49" cy="78" r="10"/>
+<circle cx="-29" cy="76" r="10"/>
+<circle cx="-32" cy="39" r="9"/>
+<circle cx="54" cy="100" r="10"/>
+<circle cx="32" cy="101" r="10"/>
+<circle cx="35" cy="64" r="9"/>
+<circle cx="-71" cy="137" r="10"/>
+<circle cx="-49" cy="138" r="10"/>
+<circle cx="-47" cy="99" r="9"/>
+<circle cx="71" cy="165" r="10"/>
+<circle cx="47" cy="166" r="10"/>
+<circle cx="46" cy="127" r="9"/>
+</g>
+</defs>
+<path d="M232 486L163 250M256 486V216M280 486L353 264M184 335H202M246 307H266M315 373H333"/>
+<use href="#panicle" transform="translate(132 75) rotate(-10)"/>
+<use href="#panicle" transform="translate(256 27)"/>
+<use href="#panicle" transform="translate(389 91) rotate(12)"/>
+<path d="M181 319C139 259 87 241 28 255C92 261 139 294 189 345ZM245 281C215 218 179 187 143 189C185 214 216 257 245 306ZM267 369C307 300 354 273 408 284C347 298 305 339 267 397ZM320 378C366 319 421 303 484 322C416 324 366 356 312 405ZM218 474C179 417 133 391 82 401C139 411 180 447 202 486ZM286 486C308 432 338 403 378 398C341 425 318 455 305 486Z"/>
+<path d="M86 249L83 239M119 257L120 247M170 196L169 186M195 215L198 205M365 282L367 272M430 314L433 304"/>
+</svg>
