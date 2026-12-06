@@ -1,0 +1,12 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<path fill-rule="evenodd" d="M40 32H284L262 458Q261 480 240 480H84Q63 480 62 458ZM57 48L78 456Q79 464 87 464H237Q245 464 246 456L267 48Z"/>
+<path fill-rule="evenodd" d="M74 140H250L234 442Q234 450 226 450H98Q90 450 90 442ZM85 177Q78 177 79 185L88 354Q89 362 96 361Q103 361 102 353L93 184Q93 177 85 177Z"/>
+<defs>
+<g id="blackberry-solid">
+<path fill-rule="evenodd" d="M0-58C-16-66-31-55-30-42C-48-44-58-27-49-13C-65-4-64 17-49 25C-55 42-41 58-26 55C-22 76 5 82 16 66C34 72 49 57 44 42C63 38 68 18 55 6C65-9 56-27 42-29C43-48 26-59 13-53Q6-61 0-58ZM-9-44A6 6 0 1 0-21-44A6 6 0 1 0-9-44ZM27-37A6 6 0 1 0 15-37A6 6 0 1 0 27-37ZM-26-20A6 6 0 1 0-38-20A6 6 0 1 0-26-20ZM8-17A6 6 0 1 0-4-17A6 6 0 1 0 8-17ZM43-9A6 6 0 1 0 31-9A6 6 0 1 0 43-9ZM-35 9A6 6 0 1 0-47 9A6 6 0 1 0-35 9ZM-8 11A6 6 0 1 0-20 11A6 6 0 1 0-8 11ZM22 16A6 6 0 1 0 10 16A6 6 0 1 0 22 16ZM-20 39A6 6 0 1 0-32 39A6 6 0 1 0-20 39ZM14 43A6 6 0 1 0 2 43A6 6 0 1 0 14 43Z"/>
+</g>
+</defs>
+<use href="#blackberry-solid" transform="translate(348 302) rotate(12)"/>
+<use href="#blackberry-solid" transform="translate(429 404) rotate(-14)"/>
+</svg>

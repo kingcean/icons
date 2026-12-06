@@ -1,0 +1,6 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<ellipse cx="280" cy="102" rx="108" ry="64" transform="rotate(-25 280 102)"/>
+<path d="M178 130V480" stroke-linecap="round"/>
+<path d="M436 102h0.01" stroke-linecap="round"/>
+</svg>

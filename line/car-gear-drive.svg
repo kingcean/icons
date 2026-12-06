@@ -1,0 +1,5 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect x="24" y="24" width="464" height="464" rx="72"/>
+<path fill-rule="evenodd" d="M176 376V136H248C376 136 376 376 248 376ZM228 184V328H248C308 328 308 184 248 184Z"/>
+</svg>

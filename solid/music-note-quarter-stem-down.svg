@@ -1,0 +1,5 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path d="M214 476Q214 488 202 488Q190 488 190 476V130Q190 118 202 118H214Z"/>
+<ellipse cx="304" cy="102" rx="108" ry="64" transform="rotate(-25 304 102)"/>
+</svg>

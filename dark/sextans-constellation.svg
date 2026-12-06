@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path d="M54 126L216 64L363 119L458 65" fill="none" stroke="#91AED5" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M216 24Q220 24 223 33L231 52L250 60Q259 64 250 68L231 76L223 95Q216 109 209 95L201 76L182 68Q173 64 182 60L201 52L209 33Q212 24 216 24Z" fill="#FFD174"/>
+<g fill="#A3C9FF">
+<circle cx="54" cy="126" r="16"/>
+<circle cx="363" cy="119" r="16"/>
+<circle cx="458" cy="65" r="16"/>
+</g>
+<path fill-rule="evenodd" d="M136 398Q256 467 376 398L412 443Q416 451 408 455Q256 543 104 455Q96 451 100 443ZM149 420L125 444Q256 515 387 444L363 420Q256 478 149 420Z" fill="#E9BB70"/>
+<path d="M233 215L100 443Q95 452 104 457Q113 462 119 452L251 226ZM261 226L393 452Q399 462 408 457Q417 452 412 443L279 215Z" fill="#86D3DE"/>
+<path d="M157 444L151 455M205 462L202 474M256 468V481M307 462L310 474M355 444L361 455" fill="none" stroke="#986C3C" stroke-width="8" stroke-linecap="round"/>
+<circle cx="256" cy="190" r="24" fill="#82AEE4"/>
+<circle cx="256" cy="190" r="10" fill="#FFE0A0"/>
+</svg>

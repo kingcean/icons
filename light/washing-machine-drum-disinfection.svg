@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="heat" d="M149 308C111 275 170 249 149 230C111 197 170 171 149 152Q141 145 148 137Q155 129 163 136C201 169 142 195 163 214C201 247 142 273 163 292Q171 299 164 307Q157 315 149 308Z"/>
+</defs>
+<path d="M282 458A222 222 0 1 1 458 282Q456 292 446 290Q436 288 438 278A202 202 0 1 0 278 438Q288 436 290 446Q292 456 282 458Z" fill="#397BA7"/>
+<use href="#heat" fill="#E99732"/>
+<use href="#heat" transform="translate(80 0)" fill="#D76A38"/>
+<use href="#heat" transform="translate(160 0)" fill="#E99732"/>
+<path d="M338 326Q373 338 408 316Q443 338 478 326V390Q478 444 408 484Q338 444 338 390Z" fill="#279C9A"/>
+<path d="M374 396L398 420L444 370" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

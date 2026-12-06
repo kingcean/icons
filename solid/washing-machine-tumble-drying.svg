@@ -1,0 +1,11 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="heat" d="M191 232C154 201 211 183 177 172C140 141 197 123 177 112Q169 105 176 98Q183 91 191 96C228 127 171 145 191 156C228 187 171 205 191 216Q199 223 192 230Q188 234 191 232Z"/>
+</defs>
+<path fill-rule="evenodd" d="M498 256A242 242 0 1 0 14 256A242 242 0 1 0 498 256ZM476 256A220 220 0 1 1 36 256A220 220 0 1 1 476 256Z"/>
+<use href="#heat"/>
+<use href="#heat" transform="translate(72 0)"/>
+<use href="#heat" transform="translate(144 0)"/>
+<path d="M234 274Q256 296 278 274L308 284Q315 286 319 293L354 342Q359 349 352 354L330 370Q323 375 318 368L306 352V408Q306 418 296 418H216Q206 418 206 408V352L194 368Q189 375 182 370L160 354Q153 349 158 342L193 293Q197 286 204 284Z"/>
+</svg>

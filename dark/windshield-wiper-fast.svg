@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="sweep" x1="134" y1="118" x2="398" y2="224" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFD17A"/>
+<stop offset="1" stop-color="#FFAB83"/>
+</linearGradient>
+</defs>
+<path d="M124 84Q256 52 396 84Q414 88 420 108L484 378Q490 404 464 404H48Q22 404 28 378L88 108Q94 88 124 84Z" fill="none" stroke="#8BC9EE" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M256 376L324 268" fill="none" stroke="#79DDD0" stroke-width="20" stroke-linecap="round"/>
+<path d="M170 216L380 312" fill="none" stroke="#B3D5E5" stroke-width="24" stroke-linecap="round"/>
+<path d="M126 148C198 57 324 67 385 155L388 144Q390 134 400 136Q410 138 408 148L400 186Q398 198 387 194L351 182Q341 179 344 169Q347 159 357 162L370 166C309 89 202 84 142 160Q136 168 128 162Q120 156 126 148Z" fill="url(#sweep)"/>
+<path d="M151 181C207 121 291 130 333 195L336 184Q338 174 348 176Q358 178 356 188L348 226Q346 238 335 234L299 222Q289 219 292 209Q295 199 305 202L318 206C276 148 209 147 165 195Q158 202 151 195Q144 188 151 181Z" fill="url(#sweep)"/>
+</svg>

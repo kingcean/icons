@@ -1,0 +1,13 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M40 32H284L262 458Q261 480 240 480H84Q63 480 62 458Z"/>
+<path d="M46 140H278M84 184L93 354" stroke-linecap="round"/>
+<defs>
+<g id="blackberry-line">
+<path d="M0-58C-16-66-31-55-30-42C-48-44-58-27-49-13C-65-4-64 17-49 25C-55 42-41 58-26 55C-22 76 5 82 16 66C34 72 49 57 44 42C63 38 68 18 55 6C65-9 56-27 42-29C43-48 26-59 13-53Q6-61 0-58Z"/>
+<path d="M-30-39Q-15-43-10-29Q-5-45 12-42M-47-10Q-30-18-23-3Q-18-21 0-18Q17-21 23-6Q30-20 44-12M-45 23Q-30 14-20 28Q-12 10 5 15Q23 11 29 28Q40 17 53 25M-25 53Q-30 38-16 34Q-2 31 3 45Q8 30 23 37Q37 43 29 57M-7 65Q-8 52 3 45" stroke-linecap="round"/>
+</g>
+</defs>
+<use href="#blackberry-line" transform="translate(348 302) rotate(12)"/>
+<use href="#blackberry-line" transform="translate(429 404) rotate(-14)"/>
+</svg>

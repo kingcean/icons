@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="recovery" x1="126" y1="180" x2="424" y2="122" gradientUnits="userSpaceOnUse">
+<stop stop-color="#397BC5"/>
+<stop offset="1" stop-color="#279C9A"/>
+</linearGradient>
+</defs>
+<path fill="#345166" fill-rule="evenodd" d="M214 322A94 94 0 1 1 26 322A94 94 0 1 1 214 322ZM176 322A56 56 0 1 0 64 322A56 56 0 1 0 176 322Z"/>
+<path fill="url(#recovery)" d="M116 174C174 48 345 50 406 139L413 119Q416 109 426 112Q436 115 433 125L419 171Q417 182 406 179L362 165Q352 162 355 152Q358 142 368 145L389 151C326 76 189 79 136 184Q131 194 121 189Q111 184 116 174Z"/>
+<rect x="382" y="180" width="48" height="22" rx="6" fill="#397BA7"/>
+<path fill="#279C9A" fill-rule="evenodd" d="M350 218H462Q486 218 486 242V396Q486 420 462 420H350Q326 420 326 396V242Q326 218 350 218ZM350 238Q346 238 346 242V396Q346 400 350 400H462Q466 400 466 396V242Q466 238 462 238Z"/>
+<path fill="#D98B24" d="M402 254L360 326H394L382 382L452 302H414L430 254Z"/>
+</svg>

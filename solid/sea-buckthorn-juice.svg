@@ -1,0 +1,17 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<path fill-rule="evenodd" d="M40 32H284L262 458Q261 480 240 480H84Q63 480 62 458ZM57 48L78 456Q79 464 87 464H237Q245 464 246 456L267 48Z"/>
+<path fill-rule="evenodd" d="M74 140H250L234 442Q234 450 226 450H98Q90 450 90 442ZM85 177Q78 177 79 185L88 354Q89 362 96 361Q103 361 102 353L93 184Q93 177 85 177Z"/>
+<path d="M359 476Q416 389 405 289Q404 282 411 281Q418 280 419 287Q431 392 371 484Q367 490 361 486Q355 482 359 476Z"/>
+<path d="M405 227Q369 215 368 176Q404 186 405 227ZM447 225Q446 188 480 168Q485 207 447 225ZM456 434Q456 400 490 385Q491 420 456 434Z"/>
+<circle cx="350" cy="425" r="17"/>
+<circle cx="400" cy="439" r="17"/>
+<circle cx="369" cy="382" r="17"/>
+<circle cx="436" cy="400" r="17"/>
+<circle cx="382" cy="338" r="17"/>
+<circle cx="447" cy="355" r="17"/>
+<circle cx="379" cy="293" r="17"/>
+<circle cx="443" cy="310" r="17"/>
+<circle cx="400" cy="251" r="17"/>
+<circle cx="446" cy="267" r="17"/>
+</svg>

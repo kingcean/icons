@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="water" x1="92" y1="100" x2="270" y2="456" gradientUnits="userSpaceOnUse">
+<stop stop-color="#39BDE5"/>
+<stop offset="1" stop-color="#326BC5"/>
+</linearGradient>
+<linearGradient id="smallWater" x1="378" y1="210" x2="460" y2="390" gradientUnits="userSpaceOnUse">
+<stop stop-color="#50CEC9"/>
+<stop offset="1" stop-color="#2099B8"/>
+</linearGradient>
+</defs>
+<path d="M180 24C168 24 160 48 137 82C94 147 32 235 32 324C32 415 96 488 180 488C264 488 328 415 328 324C328 235 266 147 223 82C200 48 192 24 180 24Z" fill="url(#water)"/>
+<path d="M416 180C409 180 402 196 390 216C371 248 348 281 348 322C348 370 378 408 416 408C454 408 484 370 484 322C484 281 461 248 442 216C430 196 423 180 416 180Z" fill="url(#smallWater)"/>
+</svg>

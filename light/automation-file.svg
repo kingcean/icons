@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="workflow-arrow-light" x1="160" y1="240" x2="352" y2="416" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3568C0"/>
+<stop offset="1" stop-color="#16877D"/>
+</linearGradient>
+</defs>
+<path d="M112 24H292L424 156V464Q424 488 400 488H112Q88 488 88 464V48Q88 24 112 24Z" fill="#F6F6F6" stroke="#AAA" stroke-width="8" stroke-linejoin="round"/>
+<path d="M292 24L424 156H324Q292 156 292 124Z" fill="#CCC"/>
+<path d="M354 354A104 104 0 1 1 337 263L350 250Q360 240 360 254V296Q360 304 352 304H310Q296 304 306 294L320 280A80 80 0 1 0 331 348Q334 337 345 340Q357 343 354 354Z" fill="url(#workflow-arrow-light)"/>
+<path d="M264 280L224 332Q220 338 228 338H248L240 376L286 320Q290 314 282 314H262L272 280Z" fill="#D99520"/>
+</svg>

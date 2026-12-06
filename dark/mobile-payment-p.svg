@@ -1,6 +1,22 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-<rect x="104" y="24" width="304" height="464" rx="40" fill="#729DF2"/>
-<circle cx="256" cy="244" r="88" fill="#FFD477"/>
-<path fill="#25364F" transform="translate(80 108)" d="M148 122V116C148 73 194 65 211 100Q215 109 206 113Q197 117 193 108C186 93 168 96 168 116V122H192Q202 122 202 132Q202 142 192 142H168V158H208Q218 158 218 168Q218 178 208 178H144Q134 178 134 168Q134 158 144 158H148V142H144Q134 142 134 132Q134 122 144 122Z"/>
-<path fill="#25364F" d="M224 60H288Q300 60 300 72Q300 84 288 84H224Q212 84 212 72Q212 60 224 60ZM224 428H288Q300 428 300 440Q300 452 288 452H224Q212 452 212 440Q212 428 224 428Z"/>
+<defs>
+<linearGradient id="phone" x1="104" y1="24" x2="408" y2="488" gradientUnits="userSpaceOnUse">
+<stop stop-color="#96D5FF"/>
+<stop offset="0.5" stop-color="#729DF2"/>
+<stop offset="1" stop-color="#476BD1"/>
+</linearGradient>
+<linearGradient id="shine" x1="128" y1="40" x2="300" y2="292" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFFFFF" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="coin" x1="192" y1="168" x2="320" y2="320" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFEBAC"/>
+<stop offset="1" stop-color="#FFC45C"/>
+</linearGradient>
+</defs>
+<rect x="104" y="24" width="304" height="464" rx="40" fill="url(#phone)"/>
+<path d="M144 40H342L120 342V64Q120 40 144 40Z" fill="url(#shine)"/>
+<circle cx="256" cy="244" r="88" fill="url(#coin)"/>
+<path fill="#25364F" d="M299 200C287 181 267 175 249 183C225 193 223 215 230 236H212Q204 236 204 244Q204 252 212 252H232C232 265 226 274 215 281Q208 285 212 292Q214 296 220 296H292Q300 296 300 288Q300 280 292 280H240C246 272 248 263 248 252H272Q280 252 280 244Q280 236 272 236H246C240 218 239 204 255 197C266 192 277 196 285 208Q289 215 296 211Q303 207 299 200Z"/>
+<rect x="212" y="60" width="88" height="24" rx="12" fill="#25364F"/>
 </svg>

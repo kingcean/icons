@@ -1,0 +1,9 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<defs>
+<clipPath id="workflow-cutouts">
+<path clip-rule="evenodd" d="M0 0H512V512H0ZM284 24H300V124Q300 148 324 148H424V164H324Q284 164 284 124ZM354 354A104 104 0 1 1 337 263L350 250Q360 240 360 254V296Q360 304 352 304H310Q296 304 306 294L320 280A80 80 0 1 0 331 348Q334 337 345 340Q357 343 354 354ZM264 280L224 332Q220 338 228 338H248L240 376L286 320Q290 314 282 314H262L272 280Z"/>
+</clipPath>
+</defs>
+<path d="M112 24H292L424 156V464Q424 488 400 488H112Q88 488 88 464V48Q88 24 112 24Z" clip-path="url(#workflow-cutouts)"/>
+</svg>

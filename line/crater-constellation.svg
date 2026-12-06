@@ -1,0 +1,11 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path d="M99 75L145 158M179 180H333M367 158L413 75"/>
+<circle cx="88" cy="54" r="16"/>
+<circle cx="156" cy="180" r="16"/>
+<circle cx="356" cy="180" r="16"/>
+<path d="M424 20Q428 20 431 29L439 48L458 56Q467 60 458 64L439 72L431 91Q424 105 417 91L409 72L390 64Q381 60 390 56L409 48L417 29Q420 20 424 20Z"/>
+<path d="M118 254H394Q385 370 278 394H234Q127 370 118 254Z"/>
+<path d="M97 268H66Q42 268 42 292Q42 341 112 352M415 268H446Q470 268 470 292Q470 341 400 352M246 412V442M266 412V442"/>
+<ellipse cx="256" cy="470" rx="100" ry="18"/>
+</svg>

@@ -1,0 +1,7 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect x="40" y="420" width="248" height="64" rx="24"/>
+<path d="M136 368L402 102Q414 90 426 102L452 128Q464 140 452 152L220 384Q214 390 204 390H146Q124 390 136 368Z"/>
+<path d="M438 82L450 70Q458 62 466 70L484 88Q492 96 484 104L472 116"/>
+<path d="M88 298C72 180 142 90 272 72M232 40L272 72L240 112"/>
+</svg>

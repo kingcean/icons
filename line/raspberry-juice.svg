@@ -1,0 +1,15 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M40 32H284L262 458Q261 480 240 480H84Q63 480 62 458Z"/>
+<path d="M46 140H278M84 184L93 354M145 228L151 230M207 310L213 312M151 400L157 402" stroke-linecap="round"/>
+<defs>
+<g id="raspberry-line">
+<path d="M-31-36C-46-38-53-23-46-13C-60-5-57 12-45 17C-51 31-39 44-26 42C-24 56-8 62 2 53C14 62 29 54 29 42C44 43 53 29 46 18C60 11 60-6 47-13C55-26 45-39 32-36C21-48-19-48-31-36Z"/>
+<ellipse cx="1" cy="-29" rx="25" ry="14"/>
+<path d="M-42-9Q-27-17-19-4Q-9-15 3-6Q16-16 27-5Q36-16 45-9M-43 17Q-30 9-21 21Q-10 8 3 19Q17 8 28 21Q38 12 46 18M-25 40Q-23 28-10 29Q2 28 3 41Q8 28 21 32Q30 35 28 42" stroke-linecap="round"/>
+</g>
+</defs>
+<use href="#raspberry-line" transform="translate(345 293) rotate(-18)"/>
+<use href="#raspberry-line" transform="translate(437 366) rotate(15)"/>
+<use href="#raspberry-line" transform="translate(345 425) rotate(-8)"/>
+</svg>

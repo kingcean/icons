@@ -2,6 +2,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
 <rect x="104" y="24" width="304" height="464" rx="40"/>
 <circle cx="256" cy="244" r="88"/>
-<path d="M202 104C190 79 158 84 158 116V168M144 132H192M144 168H208" transform="translate(80 108)" stroke-linecap="round"/>
-<path d="M224 72H288M224 440H288" stroke-linecap="round"/>
+<path stroke-linecap="round" d="M292 204C282 188 266 184 252 190C232 198 232 216 238 236C244 258 238 276 220 288H292M212 244H272"/>
+<path stroke-linecap="round" d="M224 72H288"/>
 </svg>

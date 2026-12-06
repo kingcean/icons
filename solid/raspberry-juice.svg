@@ -1,0 +1,13 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<path fill-rule="evenodd" d="M40 32H284L262 458Q261 480 240 480H84Q63 480 62 458ZM57 48L78 456Q79 464 87 464H237Q245 464 246 456L267 48Z"/>
+<path fill-rule="evenodd" d="M74 140H250L234 442Q234 450 226 450H98Q90 450 90 442ZM85 177Q78 177 79 185L88 354Q89 362 96 361Q103 361 102 353L93 184Q93 177 85 177ZM155 229A7 7 0 1 0 141 229A7 7 0 1 0 155 229ZM217 311A7 7 0 1 0 203 311A7 7 0 1 0 217 311ZM161 401A7 7 0 1 0 147 401A7 7 0 1 0 161 401Z"/>
+<defs>
+<g id="raspberry-solid">
+<path fill-rule="evenodd" d="M-31-36C-46-38-53-23-46-13C-60-5-57 12-45 17C-51 31-39 44-26 42C-24 56-8 62 2 53C14 62 29 54 29 42C44 43 53 29 46 18C60 11 60-6 47-13C55-26 45-39 32-36C21-48-19-48-31-36ZM22-28A21 11 0 1 0-20-28A21 11 0 1 0 22-28ZM-26-1A6 6 0 1 0-38-1A6 6 0 1 0-26-1ZM7 0A6 6 0 1 0-5 0A6 6 0 1 0 7 0ZM39 0A6 6 0 1 0 27 0A6 6 0 1 0 39 0ZM-26 25A6 6 0 1 0-38 25A6 6 0 1 0-26 25ZM7 25A6 6 0 1 0-5 25A6 6 0 1 0 7 25ZM39 25A6 6 0 1 0 27 25A6 6 0 1 0 39 25ZM-8 45A6 6 0 1 0-20 45A6 6 0 1 0-8 45ZM20 45A6 6 0 1 0 8 45A6 6 0 1 0 20 45Z"/>
+</g>
+</defs>
+<use href="#raspberry-solid" transform="translate(345 293) rotate(-18)"/>
+<use href="#raspberry-solid" transform="translate(437 366) rotate(15)"/>
+<use href="#raspberry-solid" transform="translate(345 425) rotate(-8)"/>
+</svg>

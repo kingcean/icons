@@ -1,0 +1,6 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path d="M24 216H488" stroke-linecap="round"/>
+<rect x="176" y="216" width="160" height="80" rx="3"/>
+<path d="M392 264h0.01" stroke-linecap="round"/>
+</svg>

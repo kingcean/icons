@@ -1,0 +1,26 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="flower">
+<path d="M18-27C34-39 54-48 72-40Q87-32 78-15Q74-9 69-14Q75-28 62-27L39-9C61 4 58 27 39 30C43 54 17 67 1 46C-16 64-45 52-42 31C-72 25-71-6-47-14C-57-38-30-56-12-37Q4-49 18-27Z"/>
+<path fill="#B94482" d="M-24-4Q-29 3-22 8Q-18 11-13 6Q-1-5 9 4Q17 11 9 19Q4 25 10 30Q16 35 22 29C39 11 27-11 10-15Q-9-20-24-4Z"/>
+<ellipse cx="-2" cy="1" rx="9" ry="6" fill="#FFF0C1"/>
+</g>
+<path id="leaf" d="M0 0C-50 4-110-22-150-62Q-155-69-146-67L-122-63L-119-54L-102-55L-98-44L-80-45L-75-33L-57-33L-50-21L-32-20Q-12-11 0 0Z"/>
+<g id="capsule">
+<path fill="#B5CF70" d="M0-42C-12-22-25-3-22 14Q-19 35 0 40Q19 35 22 14C25-3 12-22 0-42Z"/>
+<path d="M0-20V26" fill="none" stroke="#EDF2B4" stroke-width="8" stroke-linecap="round"/>
+</g>
+</defs>
+<path fill="#80BD78" d="M244 92H268V478Q268 490 256 490Q244 490 244 478ZM256 113L337 58L347 73L267 128ZM255 255L208 228L198 242L255 277ZM256 351L311 323L319 339L256 371Z"/>
+<use href="#capsule" transform="translate(256 66)"/>
+<use href="#capsule" transform="translate(344 65) rotate(32) scale(.72)"/>
+<use href="#leaf" transform="translate(250 139)" fill="#70BD83"/>
+<use href="#leaf" transform="translate(262 212) scale(-1 1)" fill="#9AD580"/>
+<use href="#leaf" transform="translate(250 297)" fill="#70BD83"/>
+<use href="#leaf" transform="translate(262 427) scale(-1 1)" fill="#9AD580"/>
+<use href="#leaf" transform="translate(250 485) scale(.9 1.15)" fill="#70BD83"/>
+<path d="M126 85L226 127M386 160L286 200M126 243L226 285M386 375L286 415M138 421L228 469" fill="none" stroke="#D5EDAE" stroke-width="7" stroke-linecap="round"/>
+<use href="#flower" transform="translate(185 195) scale(.92)" fill="#FF9BCD"/>
+<use href="#flower" transform="translate(330 289) scale(-.92 .92)" fill="#F580BD"/>
+<use href="#flower" transform="translate(185 378) scale(.86)" fill="#FFB5DB"/>
+</svg>

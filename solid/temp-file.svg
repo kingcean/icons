@@ -1,0 +1,16 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<defs>
+<clipPath id="temp-timeout-cutouts">
+<path clip-rule="evenodd" d="M0 0H512V512H0ZM284 24H300V124Q300 148 324 148H424V164H324Q284 164 284 124ZM344.32 311.36A99.84 99.84 0 1 0 144.64 311.36A99.84 99.84 0 1 0 344.32 311.36ZM367.36 386.24A48 48 0 1 0 271.36 386.24A48 48 0 1 0 367.36 386.24Z"/>
+</clipPath>
+<clipPath id="temp-timeout-gap">
+<path clip-rule="evenodd" d="M0 0H512V512H0ZM504 388A116 116 0 1 0 272 388A116 116 0 1 0 504 388Z"/>
+</clipPath>
+</defs>
+<path d="M112 24H292L424 156V464Q424 488 400 488H112Q88 488 88 464V48Q88 24 112 24Z" clip-path="url(#temp-timeout-cutouts)"/>
+<g transform="translate(133.12 200) scale(.48)">
+<path clip-path="url(#temp-timeout-gap)" d="M212 112Q212 92 232 92Q252 92 252 112V232Q252 242 244 248L164 304Q148 315 136 299Q125 283 140 272L212 222Z"/>
+<path d="M388 318Q374 318 374 332V392Q374 406 388 406Q402 406 402 392V332Q402 318 388 318ZM404 434A16 16 0 1 1 372 434A16 16 0 1 1 404 434Z"/>
+</g>
+</svg>

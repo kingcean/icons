@@ -1,0 +1,14 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="bell">
+<path d="M-12-60C-37-51-50-20-56 20Q-59 39-45 44Q-35 46-36 34Q-27 53-18 34Q-9 53 0 34Q9 53 18 34Q27 53 36 34Q35 46 45 44Q59 39 56 20C50-20 37-51 12-60Z"/>
+<path d="M-43 26L-42 29M-27 28V31M-9 28V31M9 28V31M27 28V31M43 26L42 29"/>
+</g>
+</defs>
+<path d="M244 484V129C244 60 290 25 338 31C383 36 402 92 402 162M231 140C185 96 116 114 116 174M257 94Q270 75 270 100"/>
+<path d="M228 488C142 449 82 340 70 260Q68 248 78 255C158 313 214 413 228 488ZM273 488C292 380 351 292 428 247Q440 240 436 254C413 353 351 449 273 488ZM244 488C206 439 182 365 184 309Q185 297 192 307C230 357 249 431 244 488Z"/>
+<use href="#bell" transform="translate(116 234) rotate(8)"/>
+<use href="#bell" transform="translate(270 160)"/>
+<use href="#bell" transform="translate(402 222) rotate(-8)"/>
+</svg>

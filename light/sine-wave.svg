@@ -1,10 +1,11 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
 <defs>
-<linearGradient id="sine" x1="64" y1="256" x2="480" y2="256" gradientUnits="userSpaceOnUse">
+<linearGradient id="sineLight" x1="64" y1="256" x2="480" y2="256" gradientUnits="userSpaceOnUse">
 <stop offset="0" stop-color="#2563EB"/>
-<stop offset="1" stop-color="#7C3AED"/>
+<stop offset="0.5" stop-color="#7C3AED"/>
+<stop offset="1" stop-color="#DB2777"/>
 </linearGradient>
 </defs>
-<path d="M20 40A12 12 0 0 1 44 40V460H480A12 12 0 0 1 480 484H32Q20 484 20 472Z" fill="#0D9488"/>
-<path d="M64 242C112 50 160 50 256 242S400 434 480 242Q494 242 494 256Q494 270 480 270C400 462 352 462 256 270S112 78 64 270Q50 270 50 256Q50 242 64 242Z" fill="url(#sine)"/>
+<path d="M20 40A12 12 0 0 1 44 40V244H480A12 12 0 0 1 480 268H44V472A12 12 0 0 1 20 472Z" fill="#0D9488"/>
+<path d="M51 251C89 159 122 82 168 82C214 82 247 159 285 251C323 343 351 402 376 402C401 402 429 343 467 251A14 14 0 0 1 493 261C455 353 422 430 376 430C330 430 297 353 259 261C221 169 193 110 168 110C143 110 115 169 77 261A14 14 0 0 1 51 251Z" fill="url(#sineLight)"/>
 </svg>

@@ -1,0 +1,23 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="tepal" d="M-7-17C-22-29-8-36-19-47C-30-58-14-64-22-77Q-27-88-17-85C-3-80-13-69-2-60C10-50-3-41 7-30Q14-20 7-17Q0-13-7-17Z"/>
+<g id="flower">
+<use href="#tepal"/>
+<use href="#tepal" transform="rotate(60)"/>
+<use href="#tepal" transform="rotate(120)"/>
+<use href="#tepal" transform="rotate(180)"/>
+<use href="#tepal" transform="rotate(240)"/>
+<use href="#tepal" transform="rotate(300)"/>
+<circle r="13" fill="#B73576"/>
+<path d="M-3 5Q15-29 49-36M1 9Q35-6 65 4M-4 12Q14 34 48 33" fill="none" stroke="#A52C65" stroke-width="6" stroke-linecap="round"/>
+<path d="M44-42L53-32M62-2L68 9M45 27L50 39" fill="none" stroke="#D99229" stroke-width="8" stroke-linecap="round"/>
+</g>
+</defs>
+<path fill="#51854F" d="M247 480V290Q247 258 134 193L143 180Q223 225 247 252V105H265V251Q294 214 371 168L380 182Q265 250 265 290V480Q265 489 256 489Q247 489 247 480Z"/>
+<path fill="#40874E" d="M232 488C153 456 91 376 73 306Q71 294 81 301C161 349 212 422 232 488Z"/>
+<path fill="#6AA458" d="M280 488C302 397 359 323 425 285Q437 278 432 292C410 376 350 454 280 488Z"/>
+<path fill="#89B56B" d="M244 488C212 452 191 395 190 352Q190 340 198 350C231 392 246 443 244 488Z"/>
+<use href="#flower" transform="translate(137 187) scale(.9)" fill="#DF609C"/>
+<use href="#flower" transform="translate(375 175) rotate(15) scale(.9)" fill="#ED82B5"/>
+<use href="#flower" transform="translate(256 98) rotate(-10) scale(.85)" fill="#D84C91"/>
+</svg>

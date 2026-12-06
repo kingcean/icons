@@ -1,0 +1,5 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path d="M298 36Q298 24 310 24Q322 24 322 36V382Q322 394 310 394H298Z"/>
+<path fill-rule="evenodd" transform="rotate(-25 208 410)" d="M316 410A108 64 0 1 1 100 410A108 64 0 1 1 316 410ZM280 410A72 30 0 1 0 136 410A72 30 0 1 0 280 410Z"/>
+</svg>

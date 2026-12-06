@@ -1,0 +1,8 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<ellipse cx="208" cy="410" rx="108" ry="64" transform="rotate(-25 208 410)"/>
+<path d="M310 32V382" stroke-linecap="round"/>
+<path d="M310 32C326 72 402 84 402 140C402 174 380 200 350 218C374 190 381 162 362 140C345 122 325 116 310 106" stroke-linecap="round"/>
+<path d="M310 122C326 162 402 174 402 230C402 264 380 290 350 308C374 280 381 252 362 230C345 212 325 206 310 196" stroke-linecap="round"/>
+<path d="M310 212C326 252 402 264 402 320C402 354 380 380 350 398C374 370 381 342 362 320C345 302 325 296 310 286" stroke-linecap="round"/>
+</svg>

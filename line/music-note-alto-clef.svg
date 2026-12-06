@@ -1,0 +1,6 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path d="M32 112H64M324 112H480M32 184H64M324 184H480M32 256H64M324 256H480M32 328H64M324 328H480M32 400H64M324 400H480" stroke-linecap="round"/>
+<path d="M96 80V432M128 80V432" stroke-linecap="round"/>
+<path d="M190 146C162 146 160 110 184 96C222 74 282 96 290 144C301 207 230 239 160 256C230 273 301 305 290 368C282 416 222 438 184 416C160 402 162 366 190 366" stroke-linecap="round"/>
+</svg>

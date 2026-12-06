@@ -1,0 +1,23 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="rays">
+<path d="M246 99C240 76 241 46 248 30Q256 18 264 30C271 46 272 76 266 99Q256 108 246 99Z"/>
+<path transform="rotate(15 256 184)" d="M248 131C244 113 245 92 250 82Q256 73 262 82C267 92 268 113 264 131Z"/>
+</g>
+</defs>
+<path d="M246 356H266V478Q266 488 256 488Q246 488 246 478ZM234 413C184 414 138 389 112 351Q107 342 118 343C174 343 216 370 234 413ZM278 452C327 450 374 424 400 384Q406 375 394 376C340 379 295 408 278 452Z"/>
+<use href="#rays"/>
+<use href="#rays" transform="rotate(30 256 184)"/>
+<use href="#rays" transform="rotate(60 256 184)"/>
+<use href="#rays" transform="rotate(90 256 184)"/>
+<use href="#rays" transform="rotate(120 256 184)"/>
+<use href="#rays" transform="rotate(150 256 184)"/>
+<use href="#rays" transform="rotate(180 256 184)"/>
+<use href="#rays" transform="rotate(210 256 184)"/>
+<use href="#rays" transform="rotate(240 256 184)"/>
+<use href="#rays" transform="rotate(270 256 184)"/>
+<use href="#rays" transform="rotate(300 256 184)"/>
+<use href="#rays" transform="rotate(330 256 184)"/>
+<path fill-rule="evenodd" d="M298 184A42 42 0 1 1 214 184A42 42 0 1 1 298 184ZM249 173A6 6 0 1 0 237 173A6 6 0 1 0 249 173ZM275 173A6 6 0 1 0 263 173A6 6 0 1 0 275 173ZM262 195A6 6 0 1 0 250 195A6 6 0 1 0 262 195Z"/>
+</svg>

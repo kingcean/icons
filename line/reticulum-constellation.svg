@@ -1,0 +1,10 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path d="M112 105L225 62M287 62L400 105M400 119L278 154M234 154L112 119"/>
+<path d="M256 22Q260 22 263 31L271 50L290 58Q299 62 290 66L271 74L263 93Q256 107 250 93L242 74L223 66Q214 62 223 58L242 50L250 31Q253 22 256 22Z"/>
+<circle cx="90" cy="112" r="15"/>
+<circle cx="422" cy="112" r="15"/>
+<circle cx="256" cy="160" r="15"/>
+<circle cx="256" cy="338" r="148"/>
+<path d="M132 338H380M256 214V462"/>
+</svg>

@@ -1,0 +1,5 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path d="M316 112H328C424 112 488 172 488 256C488 340 424 400 328 400H316Q304 400 304 388V124Q304 112 316 112Z"/>
+<path d="M24 144H256M24 256H256M24 368H256"/>
+</svg>

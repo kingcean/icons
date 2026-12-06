@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="cosineDark" x1="64" y1="256" x2="480" y2="256" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#80BAFF"/>
+<stop offset="0.5" stop-color="#C4B5FD"/>
+<stop offset="1" stop-color="#F0A6CA"/>
+</linearGradient>
+</defs>
+<path d="M20 40A12 12 0 0 1 44 40V244H480A12 12 0 0 1 480 268H44V472A12 12 0 0 1 20 472Z" fill="#2DD4BF"/>
+<path d="M64 82C112 82 146 166 181 251C214 331 243 402 272 402C301 402 330 331 363 251C398 166 432 82 480 82A14 14 0 0 1 480 110C451 110 422 181 389 261C354 346 320 430 272 430C224 430 190 346 155 261C122 181 93 110 64 110A14 14 0 0 1 64 82Z" fill="url(#cosineDark)"/>
+</svg>
