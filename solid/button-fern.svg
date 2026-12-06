@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="buttons">
+<ellipse cx="-29" cy="-70" rx="18" ry="16"/>
+<ellipse cx="23" cy="-70" rx="18" ry="16"/>
+<ellipse cx="-26" cy="-130" rx="18" ry="16"/>
+<ellipse cx="26" cy="-130" rx="18" ry="16"/>
+<ellipse cx="-18" cy="-190" rx="18" ry="16"/>
+<ellipse cx="34" cy="-190" rx="18" ry="16"/>
+<ellipse cx="-4" cy="-250" rx="18" ry="16"/>
+<ellipse cx="48" cy="-250" rx="18" ry="16"/>
+<ellipse cx="15" cy="-310" rx="17" ry="15"/>
+<ellipse cx="65" cy="-310" rx="17" ry="15"/>
+<ellipse cx="62" cy="-370" rx="17" ry="19" transform="rotate(22 62 -370)"/>
+</g>
+<g id="frond">
+<path class="rachis" d="M-4 0C-14 -110 0 -257 50 -346Q54 -350 58 -343C8 -254 -6 -110 4 0Q0 6 -4 0Z"/>
+<use href="#buttons"/>
+</g>
+</defs>
+<use href="#frond" transform="translate(239 456) rotate(-55) scale(.75)"/>
+<use href="#frond" transform="translate(273 456) rotate(55) scale(-.75 .75)"/>
+<use href="#frond" transform="translate(250 418)"/>
+<path class="crown" d="M237 472L246 468Q249 477 255 481L246 433L256 431L263 479Q267 474 266 469L276 471Q273 484 260 492Q256 495 252 492Q241 484 237 472Z"/>
+</svg>

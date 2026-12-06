@@ -1,16 +1,12 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
 <defs>
-<linearGradient id="find-replace-light" x1="32" y1="32" x2="320" y2="320" gradientUnits="userSpaceOnUse">
-<stop offset="0" stop-color="#0D9488"/>
-<stop offset="1" stop-color="#2563EB"/>
-</linearGradient>
-<linearGradient id="replace-arrows-light" x1="104" y1="112" x2="248" y2="240" gradientUnits="userSpaceOnUse">
+<linearGradient id="replace-light" x1="136" y1="144" x2="280" y2="272" gradientUnits="userSpaceOnUse">
 <stop offset="0" stop-color="#8B5CF6"/>
 <stop offset="1" stop-color="#4F46E5"/>
 </linearGradient>
 </defs>
-<path fill-rule="evenodd" d="M320 176A144 144 0 1 1 32 176A144 144 0 1 1 320 176ZM280 176A104 104 0 1 0 72 176A104 104 0 1 0 280 176Z" fill="url(#find-replace-light)"/>
-<path d="M286 314Q272 300 286 286Q300 272 314 286L478 450Q492 464 478 478Q464 492 450 478Z" fill="#334155"/>
-<path d="M104 132H216V116Q216 104 225 113L250 138Q256 144 250 150L225 175Q216 184 216 172V156H104Q96 156 96 148V140Q96 132 104 132Z" fill="url(#replace-arrows-light)"/>
-<path d="M248 196H136V180Q136 168 127 177L102 202Q96 208 102 214L127 239Q136 248 136 236V220H248Q256 220 256 212V204Q256 196 248 196Z" fill="url(#find-replace-light)"/>
+<path fill="#2563EB" fill-rule="evenodd" d="M368 208A160 160 0 1 1 48 208A160 160 0 1 1 368 208ZM320 208A112 112 0 1 1 96 208A112 112 0 1 1 320 208Z"/>
+<path fill="#D97706" d="M364 336L482 454Q496 468 482 482Q468 496 454 482L336 364Q322 350 336 336Q350 322 364 336Z"/>
+<path fill="url(#replace-light)" d="M136 164H248V148Q248 136 257 145L282 170Q288 176 282 182L257 207Q248 216 248 204V188H136Q128 188 128 180V172Q128 164 136 164Z"/>
+<path fill="url(#replace-light)" d="M280 228H168V212Q168 200 159 209L134 234Q128 240 134 246L159 271Q168 280 168 268V252H280Q288 252 288 244V236Q288 228 280 228Z"/>
 </svg>

@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="pinna" d="M8 0Q14 -13 25 -16L22 -28Q34 -31 43 -23L43 -37Q55 -38 64 -29L68 -41Q81 -39 91 -30L108 -31Q100 -16 85 -12L80 -2L69 -8Q60 5 49 5L46 -5Q34 9 24 7L23 0Q15 5 8 0Z"/>
+<g id="frond">
+<path class="rachis" d="M-3 0V-340Q0 -347 3 -340V0Q0 6 -3 0Z"/>
+<use href="#pinna" transform="translate(0 -84)"/>
+<use href="#pinna" transform="translate(0 -84) scale(-1 1)"/>
+<use href="#pinna" transform="translate(0 -151) scale(.83 .9)"/>
+<use href="#pinna" transform="translate(0 -151) scale(-.83 .9)"/>
+<use href="#pinna" transform="translate(0 -214) scale(.62 .8)"/>
+<use href="#pinna" transform="translate(0 -214) scale(-.62 .8)"/>
+<use href="#pinna" transform="translate(0 -269) scale(.39 .65)"/>
+<use href="#pinna" transform="translate(0 -269) scale(-.39 .65)"/>
+<path d="M0 -302Q-18 -310 -13 -326L-6 -322Q-10 -344 0 -362Q10 -344 6 -322L13 -326Q18 -310 0 -302Z"/>
+</g>
+</defs>
+<use href="#frond" transform="translate(210 458) rotate(-35) scale(.96)"/>
+<use href="#frond" transform="translate(302 458) rotate(35) scale(.96)"/>
+<use href="#frond" transform="translate(249 390)"/>
+<path class="crown" d="M243 405L250 479Q234 475 222 466L216 474Q233 489 254 492Q262 494 273 488Q286 484 296 474L288 466Q276 477 262 480L255 405Z"/>
+<path class="young-stalk" d="M270 451C280 410 305 376 328 337C351 299 368 253 357 227Q349 211 337 223L329 213Q350 194 367 221C382 252 361 305 338 343C315 382 290 417 282 455Z"/>
+<path class="tassel" d="M325 218Q328 207 341 211Q357 216 353 232L347 232L351 247L344 247L347 260L340 262L342 276Q340 285 332 291Q313 279 312 264L317 260L309 250L316 246L310 237L319 233Q316 224 325 218Z"/>
+<path class="scales" d="M201 411L217 412L221 422L205 418ZM211 433L227 434L230 444L214 440ZM286 431L301 425L305 433L290 439ZM298 407L313 400L317 408L302 415ZM237 419L253 420L258 430L242 427ZM240 443L256 444L261 454L245 451ZM242 466L258 467L263 477L247 474Z"/>
+</svg>

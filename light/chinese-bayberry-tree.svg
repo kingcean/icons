@@ -1,0 +1,29 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="fruit">
+<path fill="#961F39" d="M0-22Q5-27 10-21Q18-23 20-15Q28-13 24-5Q30 1 24 7Q26 15 18 18Q15 26 7 23Q0 30-7 23Q-15 26-18 18Q-26 15-24 7Q-30 1-24-5Q-28-13-20-15Q-18-23-10-21Q-5-27 0-22Z"/>
+<path fill="#C83D51" d="M-10-18Q-3-23 2-17Q10-20 13-12Q20-8 15-1Q19 6 10 9Q7 18 0 13Q-8 18-12 10Q-20 7-15-1Q-21-9-13-12Z"/>
+<path d="M-11-8L-7-11M5-12L9-8M-14 3L-10 6M0-1L3 3M10 5L13 9M-4 12L0 15" fill="none" stroke="#ED8990" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g id="leaf">
+<path fill="#719C53" d="M0 52C-29 25-29-24 0-53L9-37L8-32L16-25L15-19L21-10C25 15 17 36 0 52Z"/>
+<path fill="#91B16D" d="M0 52C-29 25-29-24 0-53Z"/>
+<path d="M0-33V34" fill="none" stroke="#C6D696" stroke-width="5" stroke-linecap="round"/>
+</g>
+</defs>
+<path fill="#80583C" d="M205 486Q230 451 228 409L224 365L181 336L193 320L243 348L246 305H267L272 348L321 320L333 336L290 365L286 409Q284 451 309 486Q257 479 205 486Z"/>
+<path fill="#B18A5C" d="M242 369L254 376V418Q253 454 238 482L221 484Q242 449 241 410ZM268 389L278 381L275 424Q273 456 289 483L277 482Q262 454 265 422Z"/>
+<path fill="#2C6040" d="M79 306Q45 313 37 285Q14 266 31 240Q14 214 38 193Q29 161 61 149Q59 117 95 110Q106 78 142 84Q159 52 193 64Q220 31 252 48Q285 28 313 56Q349 44 369 75Q407 68 421 102Q457 101 464 136Q495 149 479 181Q501 205 482 232Q497 262 470 281Q466 313 432 311Q408 336 378 319Q348 338 318 322Q287 341 256 323Q225 341 195 323Q164 339 134 321Q103 334 79 306Z"/>
+<path fill="#467E49" d="M38 193Q29 161 61 149Q59 117 95 110Q106 78 142 84Q159 52 193 64Q220 31 252 48Q285 28 313 56Q349 44 369 75Q407 68 421 102Q444 101 455 119Q418 108 394 138Q362 123 337 148Q305 132 279 155Q247 139 220 163Q190 147 162 175Q131 160 106 187Q70 174 38 193Z"/>
+<use href="#leaf" transform="translate(113 190) rotate(-38)"/>
+<use href="#leaf" transform="translate(251 126) rotate(12)"/>
+<use href="#leaf" transform="translate(394 190) rotate(38)"/>
+<path d="M155 226L140 264M213 181L204 222M305 182L313 223M358 226L374 264M187 278L176 318M257 259V305M331 280L342 320" fill="none" stroke="#A29458" stroke-width="6" stroke-linecap="round"/>
+<use href="#fruit" transform="translate(140 264)"/>
+<use href="#fruit" transform="translate(204 222)"/>
+<use href="#fruit" transform="translate(313 223)"/>
+<use href="#fruit" transform="translate(374 264)"/>
+<use href="#fruit" transform="translate(176 318)"/>
+<use href="#fruit" transform="translate(257 305)"/>
+<use href="#fruit" transform="translate(342 320)"/>
+</svg>

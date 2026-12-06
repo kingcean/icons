@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="leaf" fill-rule="evenodd" d="M-62 0A62 40 0 1 0 62 0A62 40 0 1 0 -62 0ZM-36 -9Q-38 -14 -33 -16Q-28 -17 -27 -12L-24 1Q-23 6 -28 7Q-33 8 -34 3ZM-7 -9Q-9 -14 -4 -16Q1 -17 2 -12L5 1Q6 6 1 7Q-4 8 -5 3ZM22 -9Q20 -14 25 -16Q30 -17 31 -12L34 1Q35 6 30 7Q25 8 24 3Z"/>
+<g id="pair">
+<use href="#leaf" transform="translate(-15 146) rotate(-24)"/>
+<use href="#leaf" transform="translate(15 239) rotate(-24) scale(1 .9)"/>
+</g>
+<path id="submerged" d="M-5 0H5Q-8 60 5 164Q5 170 0 170Q-5 170 -5 164L-7 147L-19 162L-27 182Q-30 187 -34 183L-27 157L-9 136L-12 94L-33 113L-45 136Q-49 141 -53 135L-41 116L-57 118Q-63 116 -59 110L-39 105L-12 83L-12 64L24 78L47 80Q54 83 49 88L32 87L47 107Q49 113 42 113L23 86L-12 66L-10 43L-31 56L-45 79Q-50 84 -53 78L-40 58L-55 58Q-62 55 -57 50L-37 48L-8 28ZM-5 109L28 133L46 136Q52 140 46 144L33 143L40 156Q40 163 34 161L22 141L-3 122Z"/>
+</defs>
+<path class="water" d="M30 282Q52 271 75 282T115 282Q122 287 116 291Q96 300 72 290Q51 281 33 291Q25 291 30 282ZM396 282Q418 271 441 282T480 282Q488 286 482 291Q462 300 438 290Q417 281 399 291Q391 291 396 282ZM29 303Q126 328 256 322Q386 328 483 303L485 312Q386 338 256 331Q126 338 27 312Z"/>
+<use href="#submerged" transform="translate(116 342) scale(1 .72)"/>
+<use href="#submerged" transform="translate(266 342) scale(1 .8)"/>
+<use href="#submerged" transform="translate(416 342) scale(.9 .68)"/>
+<path class="stem" d="M49 193Q250 178 462 193Q468 198 462 203Q250 188 49 203Q43 198 49 193ZM111 282H121V310H111ZM261 282H271V310H261ZM411 282H421V310H411Z"/>
+<use href="#pair" transform="translate(106 0)"/>
+<use href="#pair" transform="translate(256 0)"/>
+<use href="#pair" transform="translate(406 0)"/>
+</svg>

@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<style>@import url('style.css');</style>
+<defs>
+<path id="leaf" fill-rule="evenodd" d="M0-24C-18-49-49-42-53-19Q-66-15-61 1L-48 12L-51 29Q-25 34 0 61Q25 34 51 29L48 12Q69-4 53-19C49-42 18-49 0-24ZM-5-12H5V40L0 47L-5 40Z"/>
+<path id="flower" fill-rule="evenodd" d="M-8 31L-14 5Q-29 5-27-9Q-25-20-14-16Q-10-30 0-25Q11-30 15-16Q28-20 29-8Q31 5 15 6L8 31ZM-15-8L-14 0Q0 10 15 0L16-8Q0 1-15-8Z"/>
+</defs>
+<path d="M211 486Q234 454 233 408L230 322L192 290L203 276L244 305L246 207H266L270 304L310 275L322 289L283 323L280 409Q279 453 302 486Q257 480 211 486Z"/>
+<path d="M112 291Q106 349 112 396Q117 416 122 396L129 293Q121 295 112 291ZM382 289L388 398Q393 419 399 398Q405 346 399 290Q390 294 382 289ZM322 346L325 446Q330 466 336 445L339 346Z"/>
+<use href="#leaf" transform="translate(100 231) rotate(26)"/>
+<use href="#leaf" transform="translate(157 140) rotate(18)"/>
+<use href="#leaf" transform="translate(255 99)"/>
+<use href="#leaf" transform="translate(355 141) rotate(-18)"/>
+<use href="#leaf" transform="translate(412 231) rotate(-26)"/>
+<use href="#leaf" transform="translate(185 272) rotate(22) scale(.88)"/>
+<use href="#leaf" transform="translate(326 271) rotate(-22) scale(.88)"/>
+<path d="M239 240L220 211L227 206L246 235ZM263 233L282 206L289 211L270 238ZM101 163L87 134L95 130L109 159ZM401 160L416 130L424 134L409 164Z"/>
+<use href="#flower" transform="translate(215 181) scale(.8)"/>
+<use href="#flower" transform="translate(294 181) scale(.8)"/>
+<use href="#flower" transform="translate(80 102) scale(.8)"/>
+<use href="#flower" transform="translate(430 102) scale(.8)"/>
+</svg>

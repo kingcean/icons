@@ -1,0 +1,30 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="leaf" d="M0 0Q-25 -3 -29 -18L-23 -19L-29 -27L-21 -27L-24 -35Q-5 -31 0 0Z"/>
+<g id="frond">
+<path fill="none" stroke="#E1EDAF" stroke-width="6" stroke-linecap="round" d="M0 8V-91"/>
+<use href="#leaf" transform="translate(0 -5)"/>
+<use href="#leaf" transform="translate(0 -5) scale(-1 1)"/>
+<use href="#leaf" transform="translate(0 -33) scale(.9)"/>
+<use href="#leaf" transform="translate(0 -33) scale(-.9 .9)"/>
+<use href="#leaf" transform="translate(0 -59) scale(.75)"/>
+<use href="#leaf" transform="translate(0 -59) scale(-.75 .75)"/>
+<path d="M0 -87Q-18 -102 0 -120Q18 -102 0 -87Z"/>
+</g>
+<g id="fruits">
+<path fill="none" stroke="#B7BD7B" stroke-width="6" stroke-linecap="round" d="M0 0V162"/>
+<path fill="#CFD88A" d="M0 40Q-30 43 -29 22Q-10 18 0 40Q10 18 29 22Q30 43 0 40ZM0 80Q-30 83 -29 62Q-10 58 0 80Q10 58 29 62Q30 83 0 80ZM0 120Q-30 123 -29 102Q-10 98 0 120Q10 98 29 102Q30 123 0 120ZM0 160Q-30 163 -29 142Q-10 138 0 160Q10 138 29 142Q30 163 0 160Z"/>
+</g>
+</defs>
+<path fill="#C0936C" d="M216 488Q237 410 234 316L198 262L217 230L255 282L294 230L314 262L276 316Q272 411 296 488Z"/>
+<path fill="#59A56D" d="M65 218C35 221 18 199 28 175C16 148 35 123 63 121C57 91 83 68 112 76C125 46 158 37 184 54C207 25 239 24 260 46C286 23 322 32 337 58C368 43 400 57 408 85C439 81 464 105 455 134C483 141 496 167 481 190C487 218 459 239 433 229C411 249 381 245 361 230C337 248 305 245 282 231C257 250 224 247 202 232C179 249 148 245 129 230C106 242 81 237 65 218Z"/>
+<g fill="#C2E394">
+<use href="#frond" transform="translate(115 196) rotate(38)"/>
+<use href="#frond" transform="translate(256 200)"/>
+<use href="#frond" transform="translate(397 196) rotate(-38)"/>
+</g>
+<use href="#fruits" transform="translate(73 222) scale(1 1.15)"/>
+<use href="#fruits" transform="translate(162 235) scale(1 1.27)"/>
+<use href="#fruits" transform="translate(350 235) scale(1 1.27)"/>
+<use href="#fruits" transform="translate(439 222) scale(1 1.15)"/>
+</svg>

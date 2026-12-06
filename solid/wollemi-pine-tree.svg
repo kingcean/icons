@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="sprig" d="M0 0L24 -10L17 -47Q16 -54 23 -55Q29 -56 31 -49L38 -15L56 -22L50 -62Q49 -69 56 -70Q62 -71 64 -64L70 -27L89 -34L85 -76Q84 -83 91 -84Q97 -85 99 -78L103 -39L121 -46L120 -85Q120 -92 127 -92Q134 -92 134 -85L135 -51L158 -60Q166 -63 168 -56Q170 -50 162 -47L140 -38L158 -14Q162 -8 157 -4Q151 0 147 -6L126 -33L108 -26L124 1Q128 7 122 11Q116 14 112 8L94 -21L76 -14L89 15Q92 22 86 24Q79 27 76 20L62 -9L44 -2L53 26Q55 33 48 35Q42 37 40 30L30 3L5 12Q-3 14 -5 8Q-7 2 0 0Z"/>
+</defs>
+<path class="trunk" fill-rule="evenodd" d="M248 43Q256 29 264 43L270 364Q271 434 288 488H224Q241 434 242 364ZM250 389Q258 380 264 391Q267 402 256 403Q246 403 250 389ZM246 434Q253 424 260 433Q266 445 255 447Q244 449 246 434ZM262 463Q268 453 274 463Q279 474 268 476Q258 476 262 463Z"/>
+<g class="branches">
+<use href="#sprig" transform="translate(278 156) scale(.65)"/>
+<use href="#sprig" transform="translate(234 156) scale(-.65 .65)"/>
+<use href="#sprig" transform="translate(280 254) scale(.95)"/>
+<use href="#sprig" transform="translate(232 254) scale(-.95 .95)"/>
+<use href="#sprig" transform="translate(282 362) scale(1.2)"/>
+<use href="#sprig" transform="translate(230 362) scale(-1.2 1.2)"/>
+</g>
+<path class="cones" fill-rule="evenodd" d="M365 118C347 110 348 77 360 61Q366 53 372 61C385 79 383 111 365 118ZM356 79L354 87L375 95L378 87ZM67 287C49 279 50 246 62 230Q68 222 74 230C87 248 85 280 67 287ZM56 248L54 256L76 265L79 257Z"/>
+</svg>

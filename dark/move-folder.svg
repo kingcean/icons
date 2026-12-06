@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="move-folder-dark" x1="104" y1="64" x2="488" y2="376" gradientUnits="userSpaceOnUse">
+<stop stop-color="#67E8F9"/>
+<stop offset="1" stop-color="#60A5FA"/>
+</linearGradient>
+</defs>
+<path d="M104 152V88Q104 64 128 64H230Q240 64 248 72L272 96H464Q488 96 488 120V352Q488 376 464 376H448" fill="none" stroke="url(#move-folder-dark)" stroke-width="16" stroke-dasharray="28 22" stroke-linecap="round"/>
+<g transform="translate(3.36 107.2) scale(.86)">
+<path d="M48 80H174Q184 80 192 88L224 120H464Q488 120 488 144V408Q488 432 464 432H48Q24 432 24 408V104Q24 80 48 80Z" fill="#D79A35"/>
+<path d="M48 152H464Q488 152 488 176V408Q488 432 464 432H48Q24 432 24 408V176Q24 152 48 152Z" fill="#F5C65F"/>
+</g>
+</svg>

@@ -1,0 +1,15 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<path id="flower" d="M-6-10C-28-52 28-52 6-10C32-47 60-1 12 0C60 1 32 47 6 10C28 52-28 52-6 10C-32 47-60 1-12 0C-60-1-32-47-6-10Z"/>
+</defs>
+<path d="M249 477V242Q175 218 124 201L128 191Q184 208 241 226L173 132L182 126L250 219V109H262V219L330 126L339 132L271 226Q328 208 384 191L388 201Q337 218 263 242V477ZM247 234L208 205L215 197L254 226ZM258 226L297 197L304 205L265 234Z"/>
+<path d="M244 488Q135 452 24 335Q153 370 244 488ZM248 469Q150 362 112 272Q211 325 248 469ZM268 488Q377 452 488 335Q359 370 268 488ZM264 469Q362 362 400 272Q301 325 264 469Z"/>
+<use href="#flower" transform="translate(256 62)"/>
+<use href="#flower" transform="translate(169 85) rotate(-20)"/>
+<use href="#flower" transform="translate(343 85) rotate(20)"/>
+<use href="#flower" transform="translate(116 157) rotate(-25)"/>
+<use href="#flower" transform="translate(211 155) rotate(-10)"/>
+<use href="#flower" transform="translate(301 155) rotate(10)"/>
+<use href="#flower" transform="translate(396 157) rotate(25)"/>
+</svg>

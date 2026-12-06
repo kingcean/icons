@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="spikelet">
+<path fill="#96713F" d="M0 0C-12 12-35 28-35 53C-35 79-15 98 0 108C15 98 35 79 35 53C35 28 12 12 0 0Z"/>
+<path fill="#A9AC62" d="M0 7Q-13 20-25 32L0 48L25 32Q13 20 0 7Z"/>
+<path fill="#C5B477" d="M-29 41L0 59L29 41Q33 49 30 58L0 76L-30 58Q-33 49-29 41Z"/>
+<path fill="#CDA06A" d="M-27 68L0 85L27 68Q20 89 0 102Q-20 89-27 68Z"/>
+<path fill="#E2CD91" d="M-3 18H3V96L0 100L-3 96Z"/>
+</g>
+</defs>
+<path fill="#567442" d="M248 480V140Q246 36 282 22L287 33Q261 44 264 140V480Q264 488 256 488Q248 488 248 480ZM235 475Q203 221 141 117Q112 94 118 139L106 142Q99 75 149 106Q216 218 249 473ZM263 472Q317 210 378 106Q424 76 416 141L404 138Q410 97 386 117Q331 215 277 476Z"/>
+<path fill="#4C8A4D" d="M240 450Q155 352 50 357Q162 309 240 424ZM241 365Q167 284 91 273Q183 253 241 339Z"/>
+<path fill="#82A85C" d="M273 410Q354 304 463 290Q356 281 273 383ZM272 317Q319 226 380 208Q307 205 272 287Z"/>
+<use href="#spikelet" transform="translate(284 42) rotate(-12)"/>
+<use href="#spikelet" transform="translate(112 135) rotate(18)"/>
+<use href="#spikelet" transform="translate(410 135) rotate(-18)"/>
+</svg>

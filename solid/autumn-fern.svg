@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="pinna" d="M0 0Q12 -17 24 -18L19 -32Q29 -37 40 -28L38 -43Q51 -45 60 -35L62 -48Q74 -47 80 -39Q94 -41 109 -32Q100 -18 86 -15Q83 -3 70 -1L65 -11Q57 4 44 6L41 -5Q28 11 17 9L17 0Q7 6 0 0Z"/>
+<g id="upper">
+<path class="rachis" d="M-4 0V-362Q0 -369 4 -362V0Q0 6 -4 0Z"/>
+<use href="#pinna" transform="translate(0 -67) scale(-1 1)"/>
+<use href="#pinna" transform="translate(0 -140) scale(.82 .95)"/>
+<use href="#pinna" transform="translate(0 -140) scale(-.82 .95)"/>
+<use href="#pinna" transform="translate(0 -208) scale(.63 .85)"/>
+<use href="#pinna" transform="translate(0 -208) scale(-.63 .85)"/>
+<use href="#pinna" transform="translate(0 -267) scale(.43 .7)"/>
+<use href="#pinna" transform="translate(0 -267) scale(-.43 .7)"/>
+<path d="M0 -301Q-21 -313 -15 -329L-7 -326Q-13 -347 0 -369Q13 -347 7 -326L15 -329Q21 -313 0 -301Z"/>
+</g>
+<g id="frond">
+<use href="#upper"/>
+<use href="#pinna" transform="translate(0 -67)"/>
+</g>
+</defs>
+<use href="#frond" transform="translate(204 454) rotate(-35) scale(.96)"/>
+<g transform="translate(308 454) rotate(35) scale(.96)">
+<use href="#upper"/>
+<path fill-rule="evenodd" d="M0 -67Q12 -84 24 -85L19 -99Q29 -104 40 -95L38 -110Q51 -112 60 -102L62 -115Q74 -114 80 -106Q94 -108 109 -99Q100 -85 86 -82Q83 -70 70 -68L65 -78Q57 -63 44 -61L41 -72Q28 -56 17 -58L17 -67Q7 -61 0 -67ZM24 -75a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM46 -87a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM68 -96a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z"/>
+</g>
+<use href="#frond" transform="translate(256 390) scale(.94)"/>
+<path class="stems" d="M250 407H262V486Q256 495 250 486ZM211 472L217 464Q230 476 245 479L243 489Q224 485 211 472ZM295 464L301 472Q288 485 269 489L267 479Q282 476 295 464Z"/>
+</svg>

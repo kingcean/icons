@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="move-file-dark" x1="186" y1="24" x2="468" y2="414" gradientUnits="userSpaceOnUse">
+<stop stop-color="#67E8F9"/>
+<stop offset="1" stop-color="#60A5FA"/>
+</linearGradient>
+</defs>
+<path d="M186 74V44Q186 24 206 24H357Q365 24 372 31L461 120Q468 127 468 137V394Q468 414 448 414H340" fill="none" stroke="url(#move-file-dark)" stroke-width="16" stroke-dasharray="28 22" stroke-linecap="round"/>
+<g transform="translate(-40 78) scale(.84)">
+<path d="M112 24H292L424 156V464Q424 488 400 488H112Q88 488 88 464V48Q88 24 112 24Z" fill="#333" stroke="#999" stroke-width="8" stroke-linejoin="round"/>
+<path d="M292 24L424 156H324Q292 156 292 124Z" fill="#999"/>
+</g>
+</svg>

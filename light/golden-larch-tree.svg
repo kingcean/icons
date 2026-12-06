@@ -1,0 +1,28 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="needles">
+<path fill="#D49A20" d="M-5 22L-5-34Q0-42 5-34V5L12-30Q17-37 21-29L12 8L26-21Q33-27 36-18L18 14L36-5Q44-8 45 0L24 21L38 12Q47 12 43 21L8 36Q0 40-8 36L-43 21Q-47 12-38 12L-24 21L-45 0Q-44-8-36-5L-18 14L-36-18Q-33-27-26-21L-12 8L-21-29Q-17-37-12-30Z"/>
+<path d="M0 26V-32M0 26L-16-28M0 26L16-28M0 26L-30-17M0 26L30-17M0 26L-38-1M0 26L38-1" fill="none" stroke="#F4C94D" stroke-width="6" stroke-linecap="round"/>
+<circle cx="0" cy="27" r="7" fill="#B47929"/>
+</g>
+<g id="cone">
+<path fill="#8C623B" d="M-3 19H3V36H-3Z"/>
+<path fill="#AA7844" d="M0-25C-18-16-19 10-9 22Q0 29 9 22C19 10 18-16 0-25Z"/>
+<path fill="#D7AF70" d="M0-21Q-10-12-10-4L0 2L10-4Q10-12 0-21ZM-12 3L0 10L12 3L10 13L0 20L-10 13Z"/>
+</g>
+</defs>
+<path fill="#805B3B" d="M229 486Q244 459 243 418L242 369L73 380L71 364L243 346V279L123 292L121 276L244 257V186L185 201L179 186L245 165L248 84H264L267 165L333 186L327 201L268 186V257L391 276L389 292L269 279V346L441 364L439 380L270 369L269 418Q268 459 283 486Q256 480 229 486Z"/>
+<path fill="#B38A57" d="M251 118H257V419Q257 458 247 482L237 484Q251 453 250 418Z"/>
+<use href="#needles" transform="translate(256 67)"/>
+<use href="#needles" transform="translate(179 151)"/>
+<use href="#needles" transform="translate(333 151)"/>
+<use href="#needles" transform="translate(115 245)"/>
+<use href="#needles" transform="translate(256 226) scale(.85)"/>
+<use href="#needles" transform="translate(397 245)"/>
+<use href="#needles" transform="translate(65 337)"/>
+<use href="#needles" transform="translate(175 320)"/>
+<use href="#needles" transform="translate(337 320)"/>
+<use href="#needles" transform="translate(447 337)"/>
+<use href="#cone" transform="translate(221 119)"/>
+<use href="#cone" transform="translate(357 211)"/>
+</svg>

@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<style>@import url('style.css');</style>
+<defs>
+<g id="head">
+<path d="M-10 76V-48Q-10-65-2-76Q6-70 8-55L20-52Q26-50 23-44L8-35L24-30Q30-27 25-21L8-12L25-7Q31-4 26 2L8 11L25 16Q31 19 26 25L8 34L23 39Q29 42 24 48L8 57L17 62Q22 66 16 71L0 80Z"/>
+<path d="M-1-43L8-35M-1-20L8-12M-1 3L8 11M-1 26L8 34M-1 49L8 57"/>
+</g>
+</defs>
+<path d="M256 488L262 202M243 474Q204 348 157 262M270 474Q326 332 358 240"/>
+<path d="M236 480Q168 364 69 311Q174 337 249 467M251 439Q216 319 203 259Q247 324 264 429M271 481Q341 365 443 318Q347 389 286 482M280 433Q315 331 328 280Q333 361 293 438"/>
+<use href="#head" transform="translate(262 104)"/>
+<use href="#head" transform="translate(142 183) rotate(-12) scale(.85)"/>
+<use href="#head" transform="translate(376 161) rotate(13) scale(.85)"/>
+</svg>

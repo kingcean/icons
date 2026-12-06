@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<style>@import url('style.css');</style>
+<defs>
+<path id="spikelet" fill-rule="evenodd" d="M0 0C-12 12-35 28-35 53C-35 79-15 98 0 108C15 98 35 79 35 53C35 28 12 12 0 0ZM-19 27L0 40L19 27L23 36L0 52L-23 36ZM-27 48L0 63L27 48L28 59L0 75L-28 59ZM-21 73L0 86L21 73L16 88L0 98L-16 88Z"/>
+</defs>
+<path d="M248 480V140Q246 36 282 22L287 33Q261 44 264 140V480Q264 488 256 488Q248 488 248 480ZM235 475Q203 221 141 117Q118 98 118 121H106Q104 77 149 106Q216 218 249 473ZM263 472Q317 210 378 106Q416 78 416 121H404Q405 103 386 117Q331 215 277 476Z"/>
+<path d="M240 450Q155 352 50 357Q162 309 240 424ZM241 365Q167 284 91 273Q183 253 241 339ZM273 410Q354 304 463 290Q356 281 273 383ZM272 317Q319 226 380 208Q307 205 272 287Z"/>
+<use href="#spikelet" transform="translate(284 42) rotate(-12)"/>
+<use href="#spikelet" transform="translate(112 135) rotate(18)"/>
+<use href="#spikelet" transform="translate(410 135) rotate(-18)"/>
+</svg>

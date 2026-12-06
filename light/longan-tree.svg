@@ -1,0 +1,30 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="leaves">
+<path d="M0-48V56" fill="none" stroke="#B2B879" stroke-width="6" stroke-linecap="round"/>
+<path fill="#7DA15C" d="M-6-29Q-33-58-53-35Q-44-8-6-17ZM6-29Q33-58 53-35Q44-8 6-17ZM-6 10Q-33-19-53 4Q-44 31-6 22ZM6 10Q33-19 53 4Q44 31 6 22Z"/>
+<path d="M-40-34L-17-25M17-25L40-34M-40 5L-17 14M17 14L40 5" fill="none" stroke="#BED18B" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g id="fruit">
+<circle r="20" fill="#96703D"/>
+<path fill="#CBA365" d="M-3-18C-23-16-23 12-6 16C9 19 19 5 13-8Q8-19-3-18Z"/>
+<path d="M-9-8L-6-10M4-11L7-9M-12 2L-9 3M1 1L4 3M-5 10L-2 11M10 6L12 8" fill="none" stroke="#E8CA91" stroke-width="3" stroke-linecap="round"/>
+</g>
+</defs>
+<path fill="#79553B" d="M202 486Q228 451 225 408L221 354L181 326L193 310L242 338L246 290H267L272 338L321 310L333 326L293 355L289 408Q286 451 312 486Q256 479 202 486Z"/>
+<path fill="#AF885B" d="M238 365L251 373L252 416Q252 452 237 482L219 484Q240 449 238 411ZM267 387L279 378L276 424Q274 456 290 483L277 482Q263 455 265 423Z"/>
+<path fill="#2D603F" d="M78 291Q44 299 37 273Q14 256 31 231Q14 205 38 185Q29 154 62 143Q60 111 96 105Q108 75 143 82Q160 51 194 63Q220 31 252 48Q285 29 313 56Q349 44 370 74Q407 67 421 100Q458 100 465 134Q495 147 480 178Q500 201 482 226Q496 255 470 272Q466 301 433 298Q409 321 379 306Q349 324 319 309Q287 329 256 310Q225 329 195 310Q164 326 134 307Q103 319 78 291Z"/>
+<path fill="#477D49" d="M38 185Q29 154 62 143Q60 111 96 105Q108 75 143 82Q160 51 194 63Q220 31 252 48Q285 29 313 56Q349 44 370 74Q407 67 421 100Q443 100 455 117Q419 108 394 136Q362 121 338 146Q306 131 279 154Q248 139 221 160Q190 146 163 172Q132 157 107 184Q72 172 38 185Z"/>
+<use href="#leaves" transform="translate(118 192) rotate(-25) scale(.83)"/>
+<use href="#leaves" transform="translate(256 136) rotate(8)"/>
+<use href="#leaves" transform="translate(393 192) rotate(25) scale(.83)"/>
+<path d="M120 286V307L93 329M120 307L139 331M120 307L110 373M120 307L155 376M392 286V307L419 329M392 307L373 331M392 307L402 373M392 307L357 376" fill="none" stroke="#AE9458" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#fruit" transform="translate(93 329)"/>
+<use href="#fruit" transform="translate(139 331)"/>
+<use href="#fruit" transform="translate(110 373)"/>
+<use href="#fruit" transform="translate(155 376)"/>
+<use href="#fruit" transform="translate(419 329)"/>
+<use href="#fruit" transform="translate(373 331)"/>
+<use href="#fruit" transform="translate(402 373)"/>
+<use href="#fruit" transform="translate(357 376)"/>
+</svg>

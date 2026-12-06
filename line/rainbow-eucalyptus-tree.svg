@@ -1,0 +1,18 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="leaf" d="M0-48C-25-20-24 20 0 48C24 20 25-20 0-48Z"/>
+</defs>
+<path d="M211 488Q230 397 231 278L181 227L116 190M293 488Q273 396 274 278L324 231L401 211M211 488Q252 478 293 488M231 278L226 185L196 130L165 111M274 278L283 185L317 136L361 116M246 224L247 139L240 121M263 224L268 139L291 113"/>
+<path d="M230 461Q244 415 239 371Q236 342 244 314M260 473Q251 436 260 395Q270 361 260 328M275 454Q264 416 272 382"/>
+<g>
+<use href="#leaf" transform="translate(82 151) rotate(-43)"/>
+<use href="#leaf" transform="translate(140 75) rotate(-32)"/>
+<use href="#leaf" transform="translate(232 72) rotate(-9)"/>
+<use href="#leaf" transform="translate(319 73) rotate(35)"/>
+<use href="#leaf" transform="translate(394 94) rotate(56)"/>
+<use href="#leaf" transform="translate(439 193) rotate(65)"/>
+<use href="#leaf" transform="translate(344 218) rotate(32)"/>
+<use href="#leaf" transform="translate(169 236) rotate(-43)"/>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<path d="M206 24H357Q365 24 372 31L461 120Q468 127 468 137V394Q468 414 448 414H340V210Q340 198 330 188L226 84Q216 74 204 74H186V44Q186 24 206 24Z"/>
+<g transform="translate(-40 78) scale(.84)">
+<path d="M112 24H280V124Q280 168 324 168H424V464Q424 488 400 488H112Q88 488 88 464V48Q88 24 112 24Z"/>
+<path d="M304 36L412 144H324Q304 144 304 124Z"/>
+</g>
+</svg>

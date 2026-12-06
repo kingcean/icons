@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<style>@import url('style.css');</style>
+<defs>
+<path id="needles" d="M-5 22L-5-34Q0-42 5-34V5L12-30Q17-37 21-29L12 8L26-21Q33-27 36-18L18 14L36-5Q44-8 45 0L24 21L38 12Q47 12 43 21L8 36Q0 40-8 36L-43 21Q-47 12-38 12L-24 21L-45 0Q-44-8-36-5L-18 14L-36-18Q-33-27-26-21L-12 8L-21-29Q-17-37-12-30Z"/>
+<path id="cone" fill-rule="evenodd" d="M0-25C-18-16-19 10-9 22Q0 29 9 22C19 10 18-16 0-25ZM-10-12L0-6L10-12V-4L0 3L-10-4ZM-12 3L0 9L12 3V11L0 18L-12 11Z"/>
+</defs>
+<path d="M229 486Q244 459 243 418L242 375L106 384L104 368L243 352V285L158 296L156 280L244 263V192L219 201L214 186L245 172L248 114H264L267 172L298 186L293 201L268 192V263L356 280L354 296L269 285V352L408 368L406 384L270 375L269 418Q268 459 283 486Q256 480 229 486Z"/>
+<use href="#needles" transform="translate(256 67)"/>
+<use href="#needles" transform="translate(179 151)"/>
+<use href="#needles" transform="translate(333 151)"/>
+<use href="#needles" transform="translate(115 245)"/>
+<use href="#needles" transform="translate(256 226) scale(.85)"/>
+<use href="#needles" transform="translate(397 245)"/>
+<use href="#needles" transform="translate(65 337)"/>
+<use href="#needles" transform="translate(175 320)"/>
+<use href="#needles" transform="translate(337 320)"/>
+<use href="#needles" transform="translate(447 337)"/>
+<use href="#cone" transform="translate(221 119)"/>
+<use href="#cone" transform="translate(357 211)"/>
+</svg>

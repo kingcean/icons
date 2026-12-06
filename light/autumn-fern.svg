@@ -1,0 +1,30 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="pinna" d="M0 0Q12 -17 24 -18L19 -32Q29 -37 40 -28L38 -43Q51 -45 60 -35L62 -48Q74 -47 80 -39Q94 -41 109 -32Q100 -18 86 -15Q83 -3 70 -1L65 -11Q57 4 44 6L41 -5Q28 11 17 9L17 0Q7 6 0 0Z"/>
+<g id="frond">
+<path fill="none" stroke="#856343" stroke-width="8" stroke-linecap="round" d="M0 0V-362"/>
+<use href="#pinna" transform="translate(0 -67)"/>
+<use href="#pinna" transform="translate(0 -67) scale(-1 1)"/>
+<use href="#pinna" transform="translate(0 -140) scale(.82 .95)"/>
+<use href="#pinna" transform="translate(0 -140) scale(-.82 .95)"/>
+<use href="#pinna" transform="translate(0 -208) scale(.63 .85)"/>
+<use href="#pinna" transform="translate(0 -208) scale(-.63 .85)"/>
+<use href="#pinna" transform="translate(0 -267) scale(.43 .7)"/>
+<use href="#pinna" transform="translate(0 -267) scale(-.43 .7)"/>
+<path d="M0 -301Q-21 -313 -15 -329L-7 -326Q-13 -347 0 -369Q13 -347 7 -326L15 -329Q21 -313 0 -301Z"/>
+</g>
+</defs>
+<path fill="none" stroke="#856343" stroke-width="11" stroke-linecap="round" d="M204 454Q222 479 256 487Q290 479 308 454M256 390V487"/>
+<use href="#frond" fill="#287449" transform="translate(204 454) rotate(-35) scale(.96)"/>
+<use href="#frond" fill="#489052" transform="translate(308 454) rotate(35) scale(.96)"/>
+<g transform="translate(308 454) rotate(35) scale(.96)">
+<use href="#pinna" fill="#9EAF62" transform="translate(0 -67)"/>
+<g fill="#B2483D">
+<circle cx="30" cy="-75" r="6"/>
+<circle cx="52" cy="-87" r="6"/>
+<circle cx="74" cy="-96" r="6"/>
+</g>
+</g>
+<use href="#frond" fill="#C56B43" transform="translate(256 390) scale(.94)"/>
+<path fill="none" stroke="#EDAC70" stroke-width="5" stroke-linecap="round" d="M256 315V96M268 252L317 233M244 252L195 233M266 188L299 174M246 188L213 174"/>
+</svg>

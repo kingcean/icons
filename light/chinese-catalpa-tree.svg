@@ -1,0 +1,31 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="leaf">
+<path fill="#39824C" d="M0-24C-18-49-49-42-53-19Q-66-15-61 1L-48 12L-51 29Q-25 34 0 61Q25 34 51 29L48 12Q69-4 53-19C49-42 18-49 0-24Z"/>
+<path fill="#76A85A" d="M0-24C-18-49-49-42-53-19Q-66-15-61 1L-48 12L-51 29Q-25 34 0 61Z"/>
+<path d="M0-13V43M0 9L-29-8M0 26L29 9" fill="none" stroke="#B9D08A" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g id="flower">
+<path fill="#D4B250" d="M-8 31L-14 5Q-29 5-27-9Q-25-20-14-16Q-10-30 0-25Q11-30 15-16Q28-20 29-8Q31 5 15 6L8 31Z"/>
+<path fill="#F7E6A3" d="M-14 5Q-29 5-27-9Q-25-20-14-16Q-10-30 0-25Q11-30 15-16Q28-20 29-8Q31 5 15 6Q0 16-14 5Z"/>
+<ellipse fill="#A47B44" cx="0" cy="0" rx="12" ry="6"/>
+<path d="M-10-9L-7-6M8-10L11-7M-3 7L0 10M7 5L10 8" fill="none" stroke="#8D5698" stroke-width="5" stroke-linecap="round"/>
+</g>
+</defs>
+<path fill="#876241" d="M211 486Q234 454 233 408L230 322L176 278L187 262L244 298L246 159H266L270 297L325 260L337 276L283 323L280 409Q279 453 302 486Q257 480 211 486Z"/>
+<path fill="#B58B59" d="M246 327H258L255 423Q254 459 240 482L225 484Q245 449 244 410Z"/>
+<path fill="#947342" d="M112 275Q106 349 112 396Q117 416 122 396L129 276ZM382 274L388 398Q393 419 399 398Q405 346 399 275ZM322 321L325 446Q330 466 336 445L339 321Z"/>
+<path d="M118 302L117 390M391 301L394 392M330 350V438" fill="none" stroke="#C1A16A" stroke-width="4" stroke-linecap="round"/>
+<use href="#leaf" transform="translate(100 231) rotate(26)"/>
+<use href="#leaf" transform="translate(157 140) rotate(18)"/>
+<use href="#leaf" transform="translate(255 99)"/>
+<use href="#leaf" transform="translate(355 141) rotate(-18)"/>
+<use href="#leaf" transform="translate(412 231) rotate(-26)"/>
+<use href="#leaf" transform="translate(185 272) rotate(22) scale(.88)"/>
+<use href="#leaf" transform="translate(326 271) rotate(-22) scale(.88)"/>
+<path d="M243 237L215 190M266 232L294 190M105 161L80 111M405 162L430 111" fill="none" stroke="#7E8C4A" stroke-width="8" stroke-linecap="round"/>
+<use href="#flower" transform="translate(215 181) scale(.8)"/>
+<use href="#flower" transform="translate(294 181) scale(.8)"/>
+<use href="#flower" transform="translate(80 102) scale(.8)"/>
+<use href="#flower" transform="translate(430 102) scale(.8)"/>
+</svg>

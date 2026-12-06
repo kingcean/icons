@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="flower">
+<path d="M-7-7C-24-41 24-41 7-7C41-24 41 24 7 7C24 41-24 41-7 7C-41 24-41-24-7-7Z" fill="#F4FAF3" stroke="#C4D8CF" stroke-width="5" stroke-linejoin="round"/>
+<circle r="6" fill="#E8BF51"/>
+</g>
+<g id="cluster">
+<use href="#flower" transform="translate(-40 0)"/>
+<use href="#flower" transform="translate(0 -40)"/>
+<use href="#flower" transform="translate(40 0)"/>
+<use href="#flower" transform="translate(0 40)"/>
+</g>
+<path id="leaves" d="M243 433Q120 423 42 326Q162 363 243 433ZM239 395Q159 366 137 293Q207 324 239 395ZM246 465Q151 482 85 436Q167 422 246 465Z"/>
+</defs>
+<path d="M256 476V209M256 454Q170 377 104 269M256 454Q342 377 408 269M256 408L220 373M256 408L292 373" fill="none" stroke="#ACC08C" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#leaves" fill="#91B4A5"/>
+<use href="#leaves" fill="#B0CCB5" transform="translate(512 0) scale(-1 1)"/>
+<path d="M104 270V211L64 208M104 211L144 208M104 211V168M256 218V157L216 156M256 157L296 156M256 157V116M408 270V211L368 208M408 211L448 208M408 211V168" fill="none" stroke="#AFC59A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#cluster" transform="translate(104 208)"/>
+<use href="#cluster" transform="translate(256 156)"/>
+<use href="#cluster" transform="translate(408 208)"/>
+</svg>

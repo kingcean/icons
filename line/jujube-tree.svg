@@ -1,0 +1,30 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<g class="tree-structure">
+<path d="M226 488Q240 411 244 334L231 287M286 488Q269 411 268 334L287 283M226 488H286"/>
+<path d="M252 338L197 282L178 225L119 195L96 151M193 270L133 281L92 250M178 225L188 167L159 119M258 325L265 239L238 191L246 121L225 86M265 239L303 187L312 129L345 91M274 319L328 272L345 216L400 185L416 143M328 272L391 277L432 244M345 216L338 164M119 195L105 180M126 199L126 181M303 187L286 175M307 180L322 178M391 277L392 258M400 274L411 285"/>
+</g>
+<g class="leaves">
+<ellipse cx="78" cy="116" rx="23" ry="39" transform="rotate(-35 78 116)"/>
+<ellipse cx="67" cy="223" rx="23" ry="38" transform="rotate(-57 67 223)"/>
+<ellipse cx="122" cy="317" rx="22" ry="36" transform="rotate(35 122 317)"/>
+<ellipse cx="148" cy="81" rx="22" ry="38" transform="rotate(-24 148 81)"/>
+<ellipse cx="205" cy="137" rx="22" ry="36" transform="rotate(28 205 137)"/>
+<ellipse cx="216" cy="61" rx="22" ry="36" transform="rotate(-20 216 61)"/>
+<ellipse cx="275" cy="94" rx="22" ry="37" transform="rotate(40 275 94)"/>
+<ellipse cx="357" cy="61" rx="22" ry="36" transform="rotate(26 357 61)"/>
+<ellipse cx="334" cy="131" rx="22" ry="35" transform="rotate(-23 334 131)"/>
+<ellipse cx="433" cy="109" rx="23" ry="39" transform="rotate(33 433 109)"/>
+<ellipse cx="447" cy="213" rx="23" ry="38" transform="rotate(48 447 213)"/>
+<ellipse cx="397" cy="315" rx="23" ry="37" transform="rotate(-22 397 315)"/>
+<path d="M62 144L94 89M62 144Q57 115 85 93M62 144Q89 130 94 102M204 94L228 30M204 94Q195 65 219 34M204 94Q230 73 232 43M412 142L453 78M412 142Q411 110 444 82M412 142Q443 128 456 91"/>
+</g>
+<g class="fruits">
+<path d="M143 214L145 231M230 221L226 238M293 132L290 145M370 194L372 211M354 289L350 308"/>
+<ellipse cx="145" cy="254" rx="18" ry="25" transform="rotate(-10 145 254)"/>
+<ellipse cx="224" cy="261" rx="18" ry="25" transform="rotate(14 224 261)"/>
+<ellipse cx="288" cy="168" rx="18" ry="25" transform="rotate(12 288 168)"/>
+<ellipse cx="374" cy="234" rx="18" ry="25" transform="rotate(-12 374 234)"/>
+<ellipse cx="348" cy="332" rx="18" ry="25" transform="rotate(14 348 332)"/>
+</g>
+</svg>

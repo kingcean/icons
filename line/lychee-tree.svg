@@ -1,0 +1,25 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<style>@import url('style.css');</style>
+<defs>
+<g id="leaves">
+<path d="M0-42V51M-5-23Q-37-53-51-27Q-38-3-5-13ZM5-23Q37-53 51-27Q38-3 5-13ZM-5 15Q-37-15-51 11Q-38 35-5 25ZM5 15Q37-15 51 11Q38 35 5 25Z"/>
+</g>
+<g id="fruit">
+<path d="M0-20Q6-25 11-18Q20-19 20-10Q27-5 22 2Q25 11 17 15Q15 24 6 22Q0 28-6 22Q-15 24-17 15Q-25 11-22 2Q-27-5-20-10Q-20-19-11-18Q-6-25 0-20Z"/>
+<path d="M-10-6L-6-9M5-9L9-5M-9 7L-5 10M7 7L10 10"/>
+</g>
+</defs>
+<path d="M203 486Q228 453 225 409L221 365L177 337L189 321L242 348L246 321H267L272 348L325 321L337 337L293 365L289 409Q286 453 311 486Z"/>
+<path d="M80 313Q45 320 37 290Q12 273 30 245Q12 217 37 195Q28 161 62 149Q59 116 95 109Q105 76 141 83Q159 50 193 62Q220 29 252 47Q286 26 313 55Q348 43 370 74Q407 67 421 101Q458 99 465 135Q496 149 480 181Q502 205 482 233Q498 264 471 283Q467 316 433 313Q409 338 379 321Q349 341 319 325Q287 344 256 325Q225 344 195 326Q165 342 135 323Q104 338 80 313Z"/>
+<use href="#leaves" transform="translate(119 195) rotate(-25) scale(.82)"/>
+<use href="#leaves" transform="translate(256 131) rotate(8)"/>
+<use href="#leaves" transform="translate(391 195) rotate(25) scale(.82)"/>
+<path d="M166 102Q140 79 140 50Q173 53 178 87Q190 64 214 66Q211 95 181 106M167 240L151 262M167 240L184 278M336 239L322 262M336 239L356 279M253 233L239 259M253 233L273 279"/>
+<use href="#fruit" transform="translate(145 280)"/>
+<use href="#fruit" transform="translate(189 299)"/>
+<use href="#fruit" transform="translate(234 279)"/>
+<use href="#fruit" transform="translate(278 300)"/>
+<use href="#fruit" transform="translate(316 280)"/>
+<use href="#fruit" transform="translate(361 300)"/>
+<path d="M247 393L248 451M271 415L268 464"/>
+</svg>

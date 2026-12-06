@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="fruits" d="M-3 0H3V164H-3ZM-7 40Q-30 43 -29 22Q-10 18 -7 40ZM7 40Q30 43 29 22Q10 18 7 40ZM-7 80Q-30 83 -29 62Q-10 58 -7 80ZM7 80Q30 83 29 62Q10 58 7 80ZM-7 120Q-30 123 -29 102Q-10 98 -7 120ZM7 120Q30 123 29 102Q10 98 7 120ZM-7 160Q-30 163 -29 142Q-10 138 -7 160ZM7 160Q30 163 29 142Q10 138 7 160Z"/>
+</defs>
+<path class="canopy" d="M65 218C35 221 18 199 28 175C16 148 35 123 63 121C57 91 83 68 112 76C125 46 158 37 184 54C207 25 239 24 260 46C286 23 322 32 337 58C368 43 400 57 408 85C439 81 464 105 455 134C483 141 496 167 481 190C487 218 459 239 433 229C411 249 381 245 361 230C337 248 305 245 282 231C257 250 224 247 202 232C179 249 148 245 129 230C106 242 81 237 65 218Z"/>
+<path class="trunk" d="M216 488Q237 410 234 316L204 269L220 255L255 294L290 255L307 269L276 316Q272 411 296 488Z"/>
+<g class="fruit-strings">
+<use href="#fruits" transform="translate(73 247)"/>
+<use href="#fruits" transform="translate(162 258) scale(1 1.13)"/>
+<use href="#fruits" transform="translate(350 258) scale(1 1.13)"/>
+<use href="#fruits" transform="translate(439 247)"/>
+</g>
+</svg>

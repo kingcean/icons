@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<style>@import url('style.css');</style>
+<defs>
+<g id="spikelet">
+<path d="M0 0C-12 12-35 28-35 53C-35 79-15 98 0 108C15 98 35 79 35 53C35 28 12 12 0 0Z"/>
+<path d="M0 18V91M-20 29L0 45L20 29M-28 49L0 66L28 49M-24 72L0 87L24 72"/>
+</g>
+</defs>
+<path d="M256 488V140Q254 38 284 28M242 474Q210 220 145 111Q111 88 112 121M270 474Q324 212 382 111Q411 91 410 121"/>
+<path d="M240 450Q155 352 50 357Q162 309 240 424ZM241 365Q167 284 91 273Q183 253 241 339ZM273 410Q354 304 463 290Q356 281 273 383ZM272 317Q319 226 380 208Q307 205 272 287"/>
+<use href="#spikelet" transform="translate(284 42) rotate(-12)"/>
+<use href="#spikelet" transform="translate(112 135) rotate(18)"/>
+<use href="#spikelet" transform="translate(410 135) rotate(-18)"/>
+</svg>

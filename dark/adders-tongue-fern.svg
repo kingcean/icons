@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path fill="none" stroke="#D1B186" stroke-width="10" stroke-linecap="round" d="M256 446V488M256 449Q225 453 209 480M256 449Q287 455 303 481"/>
+<path fill="none" stroke="#A5C579" stroke-width="12" stroke-linecap="round" d="M232 344Q250 413 256 446M256 446Q277 343 327 268V234"/>
+<path fill="#79BB7E" d="M234 350C174 357 111 315 105 252C99 201 126 150 159 125C199 132 246 168 260 217C277 273 258 321 234 350Z"/>
+<path fill="none" stroke="#C9E3A1" stroke-width="6" stroke-linecap="round" d="M232 330Q211 232 164 152"/>
+<path fill="#9BB96B" d="M327 24C310 24 300 39 300 57V226Q300 250 327 250Q354 250 354 226V57C354 39 344 24 327 24Z"/>
+<g fill="#F4D88C">
+<circle cx="314" cy="61" r="9"/>
+<circle cx="340" cy="61" r="9"/>
+<circle cx="314" cy="93" r="9"/>
+<circle cx="340" cy="93" r="9"/>
+<circle cx="314" cy="125" r="9"/>
+<circle cx="340" cy="125" r="9"/>
+<circle cx="314" cy="157" r="9"/>
+<circle cx="340" cy="157" r="9"/>
+<circle cx="314" cy="189" r="9"/>
+<circle cx="340" cy="189" r="9"/>
+<circle cx="314" cy="221" r="9"/>
+<circle cx="340" cy="221" r="9"/>
+</g>
+</svg>

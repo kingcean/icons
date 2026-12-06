@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="pinna" d="M8 0Q17 -12 27 -13L25 -23Q36 -26 43 -19L44 -29Q55 -30 62 -23L66 -32Q81 -31 94 -35Q86 -16 72 -12L67 -3L57 -7Q49 4 39 5L36 -2Q22 9 8 0Z"/>
+<g id="section">
+<path d="M0 12V-174"/>
+<use href="#pinna" transform="translate(0 -16)"/>
+<use href="#pinna" transform="translate(0 -16) scale(-1 1)"/>
+<use href="#pinna" transform="translate(0 -62) scale(.75 .85)"/>
+<use href="#pinna" transform="translate(0 -62) scale(-.75 .85)"/>
+<use href="#pinna" transform="translate(0 -104) scale(.5 .7)"/>
+<use href="#pinna" transform="translate(0 -104) scale(-.5 .7)"/>
+<path d="M0 -137Q-18 -148 0 -181Q18 -148 0 -137Z"/>
+</g>
+</defs>
+<use href="#section" transform="translate(248 290) scale(1.05 1.45)"/>
+<use href="#section" transform="translate(235 322) rotate(-58) scale(1.1)"/>
+<use href="#section" transform="translate(261 322) rotate(58) scale(1.1)"/>
+<path class="stalk" d="M248 317V442"/>
+<path class="emerging-frond" d="M355 442C355 399 390 369 390 332C390 302 374 283 353 284C329 284 316 302 319 322C321 339 336 347 348 342C360 338 363 326 357 319Q349 311 342 319"/>
+<path class="rhizome" d="M142 449Q202 433 257 447Q312 460 378 443Q396 439 400 454Q403 469 385 474Q315 492 254 478Q202 464 151 480Q132 486 128 471Q124 456 142 449Z"/>
+<path class="scales" d="M163 453L174 466M209 450L220 464M255 457L266 472M303 462L314 476M351 455L362 469"/>
+</svg>

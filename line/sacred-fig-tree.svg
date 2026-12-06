@@ -1,0 +1,31 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="leaf" d="M0-22C-20-47-43-29-35-5C-29 13-9 24 0 54C9 24 29 13 35-5C43-29 20-47 0-22Z"/>
+</defs>
+<g class="tree-structure">
+<path d="M218 488Q239 418 237 345L191 299L111 259M294 488Q274 418 275 345L324 298L407 267M218 488H294M237 345L226 260L187 204L174 145M275 345L284 260L324 207L347 135"/>
+<path d="M244 298L251 182L233 125M266 299L267 197L293 132M187 204L130 176L99 142M174 145L151 67M233 125L222 28M293 132L313 35M347 135L385 84M324 207L390 198L435 185M111 259L82 225M111 259L107 296M407 267L444 262M324 298L348 318"/>
+</g>
+<g class="leaves">
+<use href="#leaf" transform="translate(65 180) rotate(28)"/>
+<use href="#leaf" transform="translate(125 100) rotate(-30)"/>
+<use href="#leaf" transform="translate(205 65) rotate(-14)"/>
+<use href="#leaf" transform="translate(298 70) rotate(14)"/>
+<use href="#leaf" transform="translate(398 126) rotate(-24)"/>
+<use href="#leaf" transform="translate(453 225) rotate(-20)"/>
+<use href="#leaf" transform="translate(343 262) rotate(-18)"/>
+<use href="#leaf" transform="translate(247 204) rotate(8)"/>
+<use href="#leaf" transform="translate(151 254) rotate(22)"/>
+<use href="#leaf" transform="translate(72 308) rotate(24)"/>
+<path d="M205 49V97M247 188V236M398 110V158"/>
+</g>
+<g class="figs">
+<circle cx="185" cy="158" r="10"/>
+<circle cx="209" cy="164" r="10"/>
+<circle cx="325" cy="164" r="10"/>
+<circle cx="349" cy="170" r="10"/>
+<circle cx="385" cy="292" r="10"/>
+<circle cx="409" cy="298" r="10"/>
+</g>
+</svg>

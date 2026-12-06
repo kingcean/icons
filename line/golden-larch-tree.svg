@@ -1,0 +1,25 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<style>@import url('style.css');</style>
+<defs>
+<g id="needles">
+<path d="M0 26V-35M0 26L-16-31M0 26L16-31M0 26L-30-19M0 26L30-19M0 26L-39-2M0 26L39-2M0 26L-39 16M0 26L39 16"/>
+</g>
+<g id="cone">
+<path d="M0-25C-18-16-19 10-9 22Q0 29 9 22C19 10 18-16 0-25Z"/>
+<path d="M-10-9L0-2L10-9M-12 5L0 12L12 5M0 25V35"/>
+</g>
+</defs>
+<path d="M229 486Q244 459 243 418L242 369L92 379L90 363L243 346V279L145 290L143 274L244 257V186L206 197L200 182L245 165L248 111H264L267 165L312 182L306 197L268 186V257L369 274L367 290L269 279V346L422 363L420 379L270 369L269 418Q268 459 283 486Z"/>
+<use href="#needles" transform="translate(256 67)"/>
+<use href="#needles" transform="translate(179 151)"/>
+<use href="#needles" transform="translate(333 151)"/>
+<use href="#needles" transform="translate(115 245)"/>
+<use href="#needles" transform="translate(256 226) scale(.85)"/>
+<use href="#needles" transform="translate(397 245)"/>
+<use href="#needles" transform="translate(65 337)"/>
+<use href="#needles" transform="translate(175 320)"/>
+<use href="#needles" transform="translate(337 320)"/>
+<use href="#needles" transform="translate(447 337)"/>
+<use href="#cone" transform="translate(221 119)"/>
+<use href="#cone" transform="translate(357 211)"/>
+</svg>

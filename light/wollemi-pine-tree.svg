@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="sprig" d="M0 0L24 -10L17 -47Q16 -54 23 -55Q29 -56 31 -49L38 -15L56 -22L50 -62Q49 -69 56 -70Q62 -71 64 -64L70 -27L89 -34L85 -76Q84 -83 91 -84Q97 -85 99 -78L103 -39L121 -46L120 -85Q120 -92 127 -92Q134 -92 134 -85L135 -51L158 -60Q166 -63 168 -56Q170 -50 162 -47L140 -38L158 -14Q162 -8 157 -4Q151 0 147 -6L126 -33L108 -26L124 1Q128 7 122 11Q116 14 112 8L94 -21L76 -14L89 15Q92 22 86 24Q79 27 76 20L62 -9L44 -2L53 26Q55 33 48 35Q42 37 40 30L30 3L5 12Q-3 14 -5 8Q-7 2 0 0Z"/>
+</defs>
+<path fill="#594134" d="M248 43Q256 29 264 43L270 364Q271 434 288 488H224Q241 434 242 364Z"/>
+<g fill="#4D9553">
+<use href="#sprig" transform="translate(268 156) scale(.71 .65)"/>
+<use href="#sprig" transform="translate(244 156) scale(-.71 .65)"/>
+</g>
+<g fill="#347D49">
+<use href="#sprig" transform="translate(268 254) scale(1.02 .95)"/>
+<use href="#sprig" transform="translate(244 254) scale(-1.02 .95)"/>
+</g>
+<g fill="#246343">
+<use href="#sprig" transform="translate(268 362) scale(1.28 1.2)"/>
+<use href="#sprig" transform="translate(244 362) scale(-1.28 1.2)"/>
+</g>
+<path fill="#A98545" d="M365 118C347 110 348 77 360 61Q366 53 372 61C385 79 383 111 365 118ZM67 287C49 279 50 246 62 230Q68 222 74 230C87 248 85 280 67 287Z"/>
+<path fill="none" stroke="#D9BD79" stroke-width="7" stroke-linecap="round" d="M357 83L375 90M57 252L77 260"/>
+<path fill="#96745A" d="M250 389Q258 380 264 391Q267 402 256 403Q246 403 250 389ZM246 434Q253 424 260 433Q266 445 255 447Q244 449 246 434ZM262 463Q268 453 274 463Q279 474 268 476Q258 476 262 463ZM249 351Q255 343 260 351Q264 361 255 363Q247 362 249 351Z"/>
+</svg>

@@ -1,0 +1,31 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="flower" d="M-7-7C-24-41 24-41 7-7C41-24 41 24 7 7C24 41-24 41-7 7C-41 24-41-24-7-7Z"/>
+<g id="cluster">
+<use href="#flower" transform="translate(-40 0)"/>
+<use href="#flower" transform="translate(0 -40)"/>
+<use href="#flower" transform="translate(40 0)"/>
+<use href="#flower" transform="translate(0 40)"/>
+</g>
+<path id="leaves" d="M233 426Q120 423 42 326Q162 363 233 426ZM228 385Q159 366 137 293Q207 324 228 385ZM235 462Q151 482 85 436Q167 422 235 462Z"/>
+</defs>
+<path d="M256 476V252M244 451Q170 377 104 287M268 451Q342 377 408 287M244 399L220 373M268 399L292 373"/>
+<use href="#leaves"/>
+<use href="#leaves" transform="translate(512 0) scale(-1 1)"/>
+<use href="#cluster" transform="translate(104 208)"/>
+<use href="#cluster" transform="translate(256 156)"/>
+<use href="#cluster" transform="translate(408 208)"/>
+<circle cx="64" cy="208" r="5"/>
+<circle cx="104" cy="168" r="5"/>
+<circle cx="144" cy="208" r="5"/>
+<circle cx="104" cy="248" r="5"/>
+<circle cx="216" cy="156" r="5"/>
+<circle cx="256" cy="116" r="5"/>
+<circle cx="296" cy="156" r="5"/>
+<circle cx="256" cy="196" r="5"/>
+<circle cx="368" cy="208" r="5"/>
+<circle cx="408" cy="168" r="5"/>
+<circle cx="448" cy="208" r="5"/>
+<circle cx="408" cy="248" r="5"/>
+</svg>

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="pair">
+<path d="M0 194L-16 175M0 194L15 215"/>
+<ellipse cx="-15" cy="146" rx="62" ry="40" transform="rotate(-24 -15 146)"/>
+<ellipse cx="15" cy="239" rx="62" ry="36" transform="rotate(-24 15 239)"/>
+<path d="M-47 146L-43 134M-18 139L-14 127M11 133L15 121M-14 241L-10 229M15 233L19 221M44 226L48 214"/>
+</g>
+<path id="submerged" d="M0 0Q-13 60 0 164M-4 31L-35 52L-49 77M-35 52L-55 53M-7 58L27 82L43 109M27 82L49 84M-6 87L-36 109L-49 134M-36 109L-58 113M-4 116L25 137L36 158M25 137L45 140M-1 141L-23 159L-31 181"/>
+</defs>
+<path class="water" d="M31 286Q52 276 73 286T115 286M397 286Q418 276 439 286T481 286M29 307Q126 333 256 326Q386 333 483 307"/>
+<use href="#submerged" transform="translate(116 292)"/>
+<use href="#submerged" transform="translate(266 292) scale(1 1.08)"/>
+<use href="#submerged" transform="translate(416 292) scale(.9 .9)"/>
+<path class="stem" d="M49 198Q250 183 462 198M116 208V278M266 208V278M416 208V278"/>
+<use href="#pair" transform="translate(106 0)"/>
+<use href="#pair" transform="translate(256 0)"/>
+<use href="#pair" transform="translate(406 0)"/>
+</svg>

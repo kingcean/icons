@@ -1,0 +1,25 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<path d="M229 488Q239 414 244 336L190 285L134 288L90 255L96 246L137 275L185 270L171 231L115 203L91 155L101 149L126 191L174 215L181 168L154 122L163 116L195 165L186 224L204 276L249 316L257 241L230 193L238 123L220 89L230 84L251 120L246 190L267 226L295 184L305 126L341 88L350 96L319 133L311 190L273 243L267 317L321 267L338 211L395 179L411 140L422 146L405 190L352 222L339 267L389 270L428 240L436 249L394 284L332 280L274 337Q276 415 287 488Q258 480 229 488ZM113 198L102 178L120 186L127 177L132 207ZM299 190L284 173L302 179L322 174L314 189ZM386 279L391 257L399 270L414 287L396 281Z"/>
+<g>
+<ellipse cx="78" cy="116" rx="23" ry="39" transform="rotate(-35 78 116)"/>
+<ellipse cx="67" cy="223" rx="23" ry="38" transform="rotate(-57 67 223)"/>
+<ellipse cx="122" cy="317" rx="22" ry="36" transform="rotate(35 122 317)"/>
+<ellipse cx="148" cy="81" rx="22" ry="38" transform="rotate(-24 148 81)"/>
+<ellipse cx="205" cy="137" rx="22" ry="36" transform="rotate(28 205 137)"/>
+<ellipse cx="216" cy="61" rx="22" ry="36" transform="rotate(-20 216 61)"/>
+<ellipse cx="275" cy="94" rx="22" ry="37" transform="rotate(40 275 94)"/>
+<ellipse cx="357" cy="61" rx="22" ry="36" transform="rotate(26 357 61)"/>
+<ellipse cx="334" cy="131" rx="22" ry="35" transform="rotate(-23 334 131)"/>
+<ellipse cx="433" cy="109" rx="23" ry="39" transform="rotate(33 433 109)"/>
+<ellipse cx="447" cy="213" rx="23" ry="38" transform="rotate(48 447 213)"/>
+<ellipse cx="397" cy="315" rx="23" ry="37" transform="rotate(-22 397 315)"/>
+</g>
+<g>
+<ellipse cx="145" cy="254" rx="18" ry="25" transform="rotate(-10 145 254)"/>
+<ellipse cx="224" cy="261" rx="18" ry="25" transform="rotate(14 224 261)"/>
+<ellipse cx="288" cy="168" rx="18" ry="25" transform="rotate(12 288 168)"/>
+<ellipse cx="374" cy="234" rx="18" ry="25" transform="rotate(-12 374 234)"/>
+<ellipse cx="348" cy="332" rx="18" ry="25" transform="rotate(14 348 332)"/>
+</g>
+</svg>

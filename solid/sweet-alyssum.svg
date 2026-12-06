@@ -1,0 +1,19 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="flower" fill-rule="evenodd" d="M-7-7C-24-41 24-41 7-7C41-24 41 24 7 7C24 41-24 41-7 7C-41 24-41-24-7-7ZM6 0A6 6 0 1 0-6 0A6 6 0 1 0 6 0Z"/>
+<g id="cluster">
+<use href="#flower" transform="translate(-40 0)"/>
+<use href="#flower" transform="translate(0 -40)"/>
+<use href="#flower" transform="translate(40 0)"/>
+<use href="#flower" transform="translate(0 40)"/>
+</g>
+<path id="leaves" d="M233 426Q120 423 42 326Q162 363 233 426ZM228 385Q159 366 137 293Q207 324 228 385ZM235 462Q151 482 85 436Q167 422 235 462Z"/>
+</defs>
+<path d="M248 476V252H264V434Q337 359 402 283Q407 277 413 282Q419 287 414 293Q339 381 264 457V476Q264 484 256 484Q248 484 248 476ZM248 457Q173 381 98 293Q93 287 99 282Q105 277 110 283Q175 359 248 434ZM248 411L216 379L226 367L248 389ZM264 411V389L286 367L296 379Z"/>
+<use href="#leaves"/>
+<use href="#leaves" transform="translate(512 0) scale(-1 1)"/>
+<use href="#cluster" transform="translate(104 208)"/>
+<use href="#cluster" transform="translate(256 156)"/>
+<use href="#cluster" transform="translate(408 208)"/>
+</svg>

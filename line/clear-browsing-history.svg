@@ -1,13 +1,16 @@
 ﻿<?xml-stylesheet type="text/css" href="style.css"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<defs>
+<clipPath id="clock-clip">
+<path clip-rule="evenodd" d="M0 0H512V512H0ZM512 384A128 128 0 1 0 256 384A128 128 0 1 0 512 384Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clock-clip)" stroke-linecap="round">
+<circle cx="216" cy="216" r="176"/>
+<path d="M216 112V216L280 252"/>
+</g>
 <g stroke-linecap="round">
-<rect x="24" y="40" width="208" height="432" rx="24"/>
-<rect x="60" y="132" width="28" height="28" rx="6"/>
-<rect x="60" y="236" width="28" height="28" rx="6"/>
-<rect x="60" y="340" width="28" height="28" rx="6"/>
-<path d="M116 146H196M116 250H196M116 354H180"/>
-<circle cx="374" cy="174" r="56"/>
-<path d="M374 142V174L398 190M288 124A100 100 0 1 1 288 224M288 82V124H330"/>
-<path d="M318 324H482M374 324V308Q374 296 386 296H414Q426 296 426 308V324M336 344L344 452Q346 472 366 472H434Q454 472 456 452L464 344M382 370V438M418 370V438"/>
+<path d="M304 320H480M360 320V300Q360 288 372 288H412Q424 288 424 300V320"/>
+<path d="M320 344L330 456Q332 480 356 480H428Q452 480 454 456L464 344M368 368V440M416 368V440"/>
 </g>
 </svg>

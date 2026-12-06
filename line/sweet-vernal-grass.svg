@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<style>@import url('style.css');</style>
+<defs>
+<g id="panicle">
+<path d="M0-66C-8-58-12-47-14-36L-20-25L-18-14L-24-3L-20 9L-22 21L-15 32L-14 43Q-10 56 0 62Q10 56 14 43L15 32L22 21L20 9L24-3L18-14L20-25L14-36C12-47 8-58 0-66Z"/>
+<path d="M-9-30L0-22L9-30M-13-7L0 3L13-7M-12 18L0 28L12 18M-7 40L0 46L7 40"/>
+</g>
+</defs>
+<path d="M256 478L262 170M242 463Q202 345 163 249M270 463Q323 326 354 237"/>
+<path d="M235 476Q171 365 76 300Q177 334 247 459M251 447Q209 294 196 240Q241 304 261 431M267 476Q327 356 438 293Q341 383 282 478M275 432Q307 321 319 274Q322 365 289 433"/>
+<path d="M230 425L217 420M225 412L213 406M280 398L292 393M284 385L295 379M258 337L246 330M259 323L248 316"/>
+<use href="#panicle" transform="translate(262 94)"/>
+<use href="#panicle" transform="translate(149 185) rotate(-12) scale(.85)"/>
+<use href="#panicle" transform="translate(366 174) rotate(12) scale(.85)"/>
+</svg>

@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="rich-paste-dark" x1="64" y1="64" x2="448" y2="488" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#5EEAD4"/>
+<stop offset="1" stop-color="#60A5FA"/>
+</linearGradient>
+</defs>
+<path d="M96 64H152V104Q152 128 176 128H336Q360 128 360 104V64H416Q448 64 448 96V456Q448 488 416 488H96Q64 488 64 456V96Q64 64 96 64Z" fill="url(#rich-paste-dark)"/>
+<rect x="176" y="24" width="160" height="80" rx="20" fill="#CBD5E1"/>
+<path d="M136 200Q124 200 124 212V244Q124 256 136 256Q148 256 148 244V232H172V376H160Q144 376 144 392Q144 408 160 408H224Q240 408 240 392Q240 376 224 376H212V232H236V244Q236 256 248 256Q260 256 260 244V212Q260 200 248 200Z" fill="#713F12"/>
+<path d="M296 232H368M296 312H368M296 392H344" fill="none" stroke="#164E63" stroke-width="32" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,34 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<g id="leaf">
+<path fill="#40884D" d="M0-27C-27-62-66-39-60-7C-55 24-21 48 0 65C21 48 55 24 60-7C66-39 27-62 0-27Z"/>
+<path fill="#72AA5D" d="M0-27C-27-62-66-39-60-7C-55 24-21 48 0 65Z"/>
+<path d="M0-17V46M0 8L-29-9M0 26L28 8" fill="none" stroke="#B4CD83" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g id="flower">
+<path fill="#9A79C7" d="M-9 35L-15 5Q-30 2-27-10Q-23-20-13-15Q-9-30 1-25Q11-29 15-15Q27-20 30-8Q32 3 16 7L9 35Z"/>
+<path fill="#D8C4EE" d="M-15 5Q-30 2-27-10Q-23-20-13-15Q-9-30 1-25Q11-29 15-15Q27-20 30-8Q32 3 16 7Q1 15-15 5Z"/>
+<ellipse fill="#8056B0" cx="1" cy="-1" rx="13" ry="6"/>
+<path fill="#F2D184" d="M-3 1H5V12H-3Z"/>
+</g>
+</defs>
+<path fill="#88633F" d="M210 486Q235 450 232 403L228 316L173 268L182 251L243 291L246 180H266L270 290L333 247L344 263L285 318L280 401Q278 450 302 486Q257 478 210 486Z"/>
+<path fill="#B48A58" d="M246 318H258L256 424Q255 458 240 481L224 483Q245 450 244 409Z"/>
+<use href="#leaf" transform="translate(101 224) rotate(28)"/>
+<use href="#leaf" transform="translate(179 152) rotate(16)"/>
+<use href="#leaf" transform="translate(335 149) rotate(-16)"/>
+<use href="#leaf" transform="translate(413 221) rotate(-28)"/>
+<use href="#leaf" transform="translate(176 302) rotate(24)"/>
+<use href="#leaf" transform="translate(337 300) rotate(-24)"/>
+<path d="M256 153V55M244 112L219 88M268 112L294 88M108 169V111M400 165V107M149 100L160 126M365 94L354 122M305 37L294 58" fill="none" stroke="#718447" stroke-width="8" stroke-linecap="round"/>
+<use href="#flower" transform="translate(256 50) scale(.8)"/>
+<use href="#flower" transform="translate(217 91) scale(.72)"/>
+<use href="#flower" transform="translate(295 91) scale(.72)"/>
+<use href="#flower" transform="translate(108 104) scale(.78)"/>
+<use href="#flower" transform="translate(400 100) scale(.78)"/>
+<g fill="#94704C" stroke="#BA9874" stroke-width="4" stroke-dasharray="2 5">
+<ellipse cx="143" cy="88" rx="11" ry="17" transform="rotate(-24 143 88)"/>
+<ellipse cx="371" cy="82" rx="11" ry="17" transform="rotate(24 371 82)"/>
+<ellipse cx="310" cy="28" rx="9" ry="13" transform="rotate(24 310 28)"/>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="pinna" d="M8 0Q17 -12 27 -13L25 -23Q36 -26 43 -19L44 -29Q55 -30 62 -23L66 -32Q81 -31 94 -35Q86 -16 72 -12L67 -3L57 -7Q49 4 39 5L36 -2Q22 9 8 0Z"/>
+<g id="section">
+<path d="M-4 12V-166Q0 -174 4 -166V12Q0 18 -4 12Z"/>
+<use href="#pinna" transform="translate(0 -16)"/>
+<use href="#pinna" transform="translate(0 -16) scale(-1 1)"/>
+<use href="#pinna" transform="translate(0 -62) scale(.75 .85)"/>
+<use href="#pinna" transform="translate(0 -62) scale(-.75 .85)"/>
+<use href="#pinna" transform="translate(0 -104) scale(.5 .7)"/>
+<use href="#pinna" transform="translate(0 -104) scale(-.5 .7)"/>
+<path d="M0 -137Q-18 -148 0 -181Q18 -148 0 -137Z"/>
+</g>
+</defs>
+<use href="#section" transform="translate(248 290) scale(1.05 1.45)"/>
+<use href="#section" transform="translate(235 322) rotate(-58) scale(1.1)"/>
+<use href="#section" transform="translate(261 322) rotate(58) scale(1.1)"/>
+<path class="stalk" d="M242 317H254V438H242Z"/>
+<path class="emerging-frond" d="M348 438C350 397 383 367 383 332C383 307 371 291 353 291C334 291 323 305 326 321C328 334 338 339 346 335Q355 331 351 324Q348 321 345 325Q338 329 336 321C337 310 351 306 360 314C372 326 365 344 351 349C334 355 314 345 312 323C308 299 325 277 353 277C379 276 397 301 397 332C397 372 363 402 362 438Z"/>
+<path class="rhizome" fill-rule="evenodd" d="M142 449Q202 433 257 447Q312 460 378 443Q396 439 400 454Q403 469 385 474Q315 492 254 478Q202 464 151 480Q132 486 128 471Q124 456 142 449ZM159 453L171 470L178 465L166 448ZM205 450L217 468L224 463L212 445ZM251 457L263 476L270 471L258 452ZM299 462L311 480L318 475L306 457ZM347 455L359 473L366 468L354 450Z"/>
+</svg>

@@ -1,0 +1,23 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<style>@import url('style.css');</style>
+<defs>
+<path id="leaf" fill-rule="evenodd" d="M0-27C-27-62-66-39-60-7C-55 24-21 48 0 65C21 48 55 24 60-7C66-39 27-62 0-27ZM-5-16H5V42L0 48L-5 42Z"/>
+<path id="flower" fill-rule="evenodd" d="M-9 35L-15 5Q-30 2-27-10Q-23-20-13-15Q-9-30 1-25Q11-29 15-15Q27-20 30-8Q32 3 16 7L9 35ZM-14-7Q1 2 16-7L14 2Q1 10-12 2Z"/>
+</defs>
+<path d="M210 486Q235 450 232 403L228 316L190 282L201 268L243 297L246 187H266L270 296L312 267L324 281L285 318L280 401Q278 450 302 486Q257 478 210 486Z"/>
+<use href="#leaf" transform="translate(101 224) rotate(28)"/>
+<use href="#leaf" transform="translate(179 152) rotate(16)"/>
+<use href="#leaf" transform="translate(335 149) rotate(-16)"/>
+<use href="#leaf" transform="translate(413 221) rotate(-28)"/>
+<use href="#leaf" transform="translate(176 302) rotate(24)"/>
+<use href="#leaf" transform="translate(337 300) rotate(-24)"/>
+<path d="M251 142V85H261V142ZM241 112L226 97L232 90L248 105ZM265 105L281 90L288 97L272 112ZM103 165V139H113V165ZM395 161V135H405V161ZM148 106L157 102L167 123L158 127ZM359 101L368 105L359 124L350 120ZM296 48L304 52L298 63L290 59Z"/>
+<use href="#flower" transform="translate(256 50) scale(.8)"/>
+<use href="#flower" transform="translate(217 91) scale(.72)"/>
+<use href="#flower" transform="translate(295 91) scale(.72)"/>
+<use href="#flower" transform="translate(108 104) scale(.78)"/>
+<use href="#flower" transform="translate(400 100) scale(.78)"/>
+<ellipse cx="143" cy="88" rx="11" ry="17" transform="rotate(-24 143 88)"/>
+<ellipse cx="371" cy="82" rx="11" ry="17" transform="rotate(24 371 82)"/>
+<ellipse cx="310" cy="28" rx="9" ry="13" transform="rotate(24 310 28)"/>
+</svg>

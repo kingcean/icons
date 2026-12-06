@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path class="blade" d="M234 350C174 357 111 315 105 252C99 201 126 150 159 125C199 132 246 168 260 217C277 273 258 321 234 350Z"/>
+<path class="stalk" d="M232 369Q250 413 256 446M256 446Q277 343 327 268M327 268V258"/>
+<path class="spike" d="M327 24C310 24 300 39 300 57V226Q300 250 327 250Q354 250 354 226V57C354 39 344 24 327 24Z"/>
+<path class="sporangia" d="M327 43V229"/>
+<g class="sporangia">
+<circle cx="314" cy="61" r="8"/>
+<circle cx="340" cy="61" r="8"/>
+<circle cx="314" cy="93" r="8"/>
+<circle cx="340" cy="93" r="8"/>
+<circle cx="314" cy="125" r="8"/>
+<circle cx="340" cy="125" r="8"/>
+<circle cx="314" cy="157" r="8"/>
+<circle cx="340" cy="157" r="8"/>
+<circle cx="314" cy="189" r="8"/>
+<circle cx="340" cy="189" r="8"/>
+<circle cx="314" cy="221" r="8"/>
+<circle cx="340" cy="221" r="8"/>
+</g>
+<path class="roots" d="M256 458V488M242 456Q221 461 209 480M270 456Q293 462 303 481"/>
+</svg>
