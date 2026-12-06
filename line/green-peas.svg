@@ -1,0 +1,13 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M286 24C318 154 204 398 68 450C34 314 142 76 286 24Z"/>
+<circle cx="244" cy="108" r="25"/>
+<circle cx="218" cy="172" r="26"/>
+<circle cx="186" cy="238" r="26"/>
+<circle cx="150" cy="302" r="26"/>
+<circle cx="110" cy="364" r="24"/>
+<path d="M358 94C493 198 474 365 306 446C368 330 304 212 358 94Z"/>
+<path d="M364 132C416 226 404 330 338 404" stroke-linecap="round"/>
+<circle cx="216" cy="450" r="30"/>
+<circle cx="446" cy="450" r="30"/>
+</svg>

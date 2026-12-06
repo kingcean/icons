@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<clipPath id="plot">
+<rect x="32" y="32" width="448" height="448"/>
+</clipPath>
+<linearGradient id="curve" x1="32" y1="480" x2="480" y2="32" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#2563EB"/>
+<stop offset="0.5" stop-color="#7C3AED"/>
+<stop offset="1" stop-color="#DB2777"/>
+</linearGradient>
+</defs>
+<path d="M32 248H461L451 238Q445 232 451 226Q457 220 463 226L485 248Q493 256 485 264L463 286Q457 292 451 286Q445 280 451 274L461 264H264V480A8 8 0 0 1 248 480V264H32A8 8 0 0 1 32 248ZM248 248V51L238 61Q232 67 226 61Q220 55 226 49L248 27Q256 19 264 27L286 49Q292 55 286 61Q280 67 274 61L264 51V248Z" fill="#0D9488"/>
+<g clip-path="url(#plot)">
+<path d="M16.929 480.929L480.929 16.929L495.071 31.071L31.071 495.071Z" fill="url(#curve)"/>
+</g>
+</svg>

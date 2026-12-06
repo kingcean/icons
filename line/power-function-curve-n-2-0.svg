@@ -1,0 +1,13 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<defs>
+<clipPath id="plot">
+<rect x="32" y="32" width="448" height="448"/>
+</clipPath>
+</defs>
+<path d="M32 256H480M256 480V32M458 234L480 256L458 278M234 54L256 32L278 54" stroke-linecap="round"/>
+<g clip-path="url(#plot)">
+<path id="branch" d="M335.196 32C340.797 63.686 346.399 85.765 352 103.556C357.333 120.494 362.667 133.333 368 144C378.667 165.333 389.333 178.210 400 188.247C410.667 198.285 421.333 205.148 432 210.645C448 218.891 464 224 480 228"/>
+<use href="#branch" transform="translate(512 0) scale(-1 1)"/>
+</g>
+</svg>

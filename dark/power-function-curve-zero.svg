@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="curve" x1="32" y1="144" x2="480" y2="144" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#80BAFF"/>
+<stop offset="0.5" stop-color="#C4B5FD"/>
+<stop offset="1" stop-color="#F0A6CA"/>
+</linearGradient>
+</defs>
+<path d="M32 248H461L451 238Q445 232 451 226Q457 220 463 226L485 248Q493 256 485 264L463 286Q457 292 451 286Q445 280 451 274L461 264H264V480A8 8 0 0 1 248 480V264H32A8 8 0 0 1 32 248ZM248 248V184A8 8 0 0 1 264 184V248ZM248 104V51L238 61Q232 67 226 61Q220 55 226 49L248 27Q256 19 264 27L286 49Q292 55 286 61Q280 67 274 61L264 51V104A8 8 0 0 1 248 104Z" fill="#2DD4BF"/>
+<path d="M32 136H218A8 8 0 0 1 218 152H32A8 8 0 0 1 32 136ZM294 136H480A8 8 0 0 1 480 152H294A8 8 0 0 1 294 136Z" fill="url(#curve)"/>
+<path d="M280 144A24 24 0 1 1 232 144A24 24 0 1 1 280 144ZM270 144A14 14 0 1 0 242 144A14 14 0 1 0 270 144Z" fill="#C4B5FD" fill-rule="evenodd"/>
+</svg>
