@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect x="24" y="64" width="464" height="384" rx="32"/>
+<path d="M24 144H488"/>
+<path d="M208 268C208 242 228 224 256 224C284 224 304 242 304 268C304 290 292 302 274 312Q256 322 256 346"/>
+<circle cx="256" cy="390" r="12"/>
+</svg>

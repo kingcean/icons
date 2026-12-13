@@ -1,11 +1,7 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
 <rect x="24" y="64" width="464" height="384" rx="32" fill="#344660"/>
 <path d="M56 64H456Q488 64 488 96V144H24V96Q24 64 56 64Z" fill="#33AADD"/>
-<path d="M120 192Q140 212 160 192L192 216L172 244L160 236V280Q160 288 152 288H128Q120 288 120 280V236L108 244L88 216Z" fill="#BAE6FD"/>
-<rect x="280" y="200" width="144" height="88" rx="12" fill="#C4B5FD"/>
-<path d="M280 224H424V240H280ZM304 252H336V268H304Z" fill="#70509A"/>
-<path d="M88 328H112L132 384H256L276 340H132" fill="none" stroke="#FDE68A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="152" cy="408" r="10" fill="#DBEAFE"/>
-<circle cx="240" cy="408" r="10" fill="#DBEAFE"/>
-<path d="M336 352L360 376L408 328" fill="none" stroke="#6EE7D0" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M144 212H176L216 340H344L376 244H186" fill="none" stroke="#FDE68A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="232" cy="378" r="14" fill="#DBEAFE"/>
+<circle cx="328" cy="378" r="14" fill="#DBEAFE"/>
 </svg>

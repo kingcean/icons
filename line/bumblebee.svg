@@ -1,0 +1,6 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path d="M228 178C133 154 117 42 176 40c56-1 74 77 68 132M284 178C379 154 395 42 336 40c-56-1-74 77-68 132M184 191l-26-42m170 42 26-42M143 282l-49-25m48 87-48 27m275-89 49-25m-48 87 48 27"/>
+<ellipse cx="256" cy="314" rx="116" ry="140"/>
+<path d="M151 265h210M143 329h226M165 393h182"/>
+</svg>

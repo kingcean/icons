@@ -1,0 +1,6 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<rect x="128" y="40" width="96" height="256" rx="48"/>
+<rect x="288" y="40" width="96" height="256" rx="48"/>
+<path d="M88 216V248C88 297 127 336 176 336C225 336 256 297 256 248V216M256 248C256 297 287 336 336 336C385 336 424 297 424 248V216M176 352V384H336V352M256 400V456M208 456H304"/>
+</svg>

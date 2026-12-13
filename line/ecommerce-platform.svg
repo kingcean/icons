@@ -2,10 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
 <rect x="24" y="64" width="464" height="384" rx="32"/>
 <path d="M40 144H472"/>
-<path d="M120 192Q140 212 160 192L192 216L172 244L160 236V288H120V236L108 244L88 216Z"/>
-<rect x="280" y="200" width="144" height="88" rx="12"/>
-<path d="M280 228H424M304 260H336M88 328H112L132 384H256L276 340H132" stroke-linecap="round"/>
-<circle cx="152" cy="408" r="10"/>
-<circle cx="240" cy="408" r="10"/>
-<path d="M336 352L360 376L408 328" stroke-linecap="round"/>
+<path d="M144 212H176L216 340H344L376 244H186" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="232" cy="378" r="14"/>
+<circle cx="328" cy="378" r="14"/>
 </svg>

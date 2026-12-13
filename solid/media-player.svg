@@ -1,0 +1,12 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<defs>
+<clipPath id="play-clip">
+<path d="M24 144H488V416Q488 448 456 448H56Q24 448 24 416Z"/>
+</clipPath>
+</defs>
+<path fill-rule="evenodd" d="M56 64H456Q488 64 488 96V416Q488 448 456 448H56Q24 448 24 416V96Q24 64 56 64ZM64 160Q56 160 56 168V408Q56 416 64 416H448Q456 416 456 408V168Q456 160 448 160Z"/>
+<g clip-path="url(#play-clip)">
+<path fill-rule="evenodd" d="M376 344A120 120 0 1 1 136 344A120 120 0 1 1 376 344ZM232 290Q232 282 240 287L312 338Q320 344 312 350L240 401Q232 406 232 398Z"/>
+</g>
+</svg>

@@ -1,8 +1,8 @@
 ﻿<?xml-stylesheet type="text/css" href="style.css"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-<rect x="32" y="32" width="448" height="280" rx="32"/>
-<path d="M216 110Q216 102 224 107L310 165Q320 172 310 179L224 237Q216 242 216 234Z"/>
-<g>
+<rect x="32" y="48" width="448" height="416" rx="40"/>
+<path d="M80 88H112V120H80ZM144 88H176V120H144ZM208 88H240V120H208ZM272 88H304V120H272ZM336 88H368V120H336ZM400 88H432V120H400ZM80 392H112V424H80ZM144 392H176V424H144ZM208 392H240V424H208ZM272 392H304V424H272ZM336 392H368V424H336ZM400 392H432V424H400Z"/>
+<g transform="translate(-64 -244) scale(1.25)">
 <circle cx="200" cy="444" r="32"/>
 <circle cx="312" cy="444" r="32"/>
 <path d="M222 421L306 346M290 421L206 346"/>
