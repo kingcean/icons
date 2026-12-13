@@ -874,6 +874,7 @@
     {"key":"smart-thermostat","name#zh":"智能温控器","name":"Smart thermostat","categories":["iot","device"],"prompt":"A wall-mounted round thermostat has a central display containing a thermometer motif, a surrounding adjustment ring, and a small wireless indicator. No numerical temperature, text, entire air conditioner, or background."},
     {"key":"smart-home-control-panel","name#zh":"智能家居控制面板","name":"Smart home control panel","categories":["iot","interface"],"prompt":"A wall-mounted touchscreen panel displays four simple control tiles for lighting, curtains, temperature, and door security. Keep the panel dominant and the symbols clearly separated. No text, logos, or room background."},
     {"key":"rfid-tag","name#zh":"RFID 标签","name":"RFID tag","categories":["iot","hardware"],"prompt":"A thin rectangular RFID label reveals an elongated folded antenna pattern and a tiny chip, attached to the corner of a simple parcel. Show one passive identification tag, without a QR code, powered screen, text, or background."},
+    {"key":"blank-app-window","name#zh":"空白应用程序窗口","name":"Blank application window","categories":["development","computing","app-window"]},
     {"key":"terminal","name#zh":"终端","name":"Terminal","categories":["development","computing","file","app-window"]},
     {"key":"command-line-script","name#zh":"命令行脚本","name":"Command-line script","categories":["development","file"]},
     {"key":"api","name#zh":"API 接口","name":"API interface","categories":["development"]},
