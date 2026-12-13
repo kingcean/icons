@@ -1,7 +1,7 @@
 ﻿<?xml-stylesheet type="text/css" href="style.css"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-<path d="M112 64H56Q32 64 32 88V464Q32 488 56 488H456Q480 488 480 464V88Q480 64 456 64H400M176 64H336M32 152H480"/>
-<rect x="124" y="16" width="40" height="112" rx="20"/>
-<rect x="348" y="16" width="40" height="112" rx="20"/>
-<path d="M96 248L124 276L176 224M96 376L124 404L176 352M232 256H400M232 384H400" stroke-linecap="round"/>
+<path d="M112 64H56Q32 64 32 88V424Q32 448 56 448H456Q480 448 480 424V88Q480 64 456 64H400M176 64H336M32 144H480"/>
+<rect x="124" y="16" width="40" height="104" rx="20"/>
+<rect x="348" y="16" width="40" height="104" rx="20"/>
+<path d="M96 224L124 252L176 200M96 352L124 380L176 328M232 232H400M232 360H400" stroke-linecap="round"/>
 </svg>

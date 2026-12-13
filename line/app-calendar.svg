@@ -2,7 +2,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
 <rect x="24" y="64" width="464" height="384" rx="32"/>
 <path d="M40 144H472"/>
-<rect x="140" y="200" width="232" height="200" rx="20"/>
-<path d="M140 256H372M196 184V216M316 184V216" stroke-linecap="round"/>
-<path d="M196 292H212M248 292H264M300 292H316M196 348H212M248 348H264M300 348H316" stroke-linecap="round"/>
+<rect x="119.429" y="181" width="52" height="52" rx="8"/>
+<rect x="193.143" y="181" width="52" height="52" rx="8"/>
+<rect x="266.857" y="181" width="52" height="52" rx="8"/>
+<rect x="340.571" y="181" width="52" height="52" rx="8"/>
+<rect x="414.286" y="181" width="52" height="52" rx="8"/>
+<rect x="45.714" y="270" width="52" height="52" rx="8"/>
+<rect x="119.429" y="270" width="52" height="52" rx="8"/>
+<rect x="193.143" y="270" width="52" height="52" rx="8"/>
+<path d="M206 296L216 306L233 287" stroke-linecap="round"/>
+<rect x="266.857" y="270" width="52" height="52" rx="8"/>
+<rect x="340.571" y="270" width="52" height="52" rx="8"/>
+<rect x="414.286" y="270" width="52" height="52" rx="8"/>
+<rect x="45.714" y="359" width="52" height="52" rx="8"/>
+<rect x="119.429" y="359" width="52" height="52" rx="8"/>
+<rect x="193.143" y="359" width="52" height="52" rx="8"/>
+<rect x="266.857" y="359" width="52" height="52" rx="8"/>
+<rect x="340.571" y="359" width="52" height="52" rx="8"/>
 </svg>

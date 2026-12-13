@@ -1,13 +1,8 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-<path fill="#247FB9" fill-rule="evenodd" d="M72 64H128V100Q128 124 152 124Q176 124 176 100V64H336V100Q336 124 360 124Q384 124 384 100V64H440Q472 64 472 96V456Q472 488 440 488H72Q40 488 40 456V96Q40 64 72 64ZM88 168Q72 168 72 184V440Q72 456 88 456H424Q440 456 440 440V184Q440 168 424 168Z"/>
-<rect x="140" y="24" width="24" height="88" rx="12" fill="#45B6A9"/>
-<rect x="348" y="24" width="24" height="88" rx="12" fill="#45B6A9"/>
-<g fill="#247FB9">
-<rect x="144" y="236" width="48" height="48" rx="6"/>
-<rect x="232" y="236" width="48" height="48" rx="6"/>
-<rect x="320" y="236" width="48" height="48" rx="6"/>
-<rect x="144" y="340" width="48" height="48" rx="6"/>
-<rect x="232" y="340" width="48" height="48" rx="6"/>
-</g>
-<rect x="320" y="340" width="48" height="48" rx="6" fill="#E58B35"/>
+<rect x="32" y="64" width="448" height="384" rx="24" fill="#E8EEF8"/>
+<path d="M56 64H456Q480 64 480 88V144H32V88Q32 64 56 64Z" fill="#4764B5"/>
+<rect x="124" y="16" width="40" height="104" rx="20" fill="#E88A19"/>
+<rect x="348" y="16" width="40" height="104" rx="20" fill="#E88A19"/>
+<path d="M118.4 144H134.4V440H118.4ZM204.8 144H220.8V440H204.8ZM291.2 144H307.2V440H291.2ZM377.6 144H393.6V440H377.6ZM40 210H472V226H40ZM40 284H472V300H40ZM40 358H472V374H40Z" fill="#96A9BC"/>
+<path d="M32 144V424Q32 448 56 448H456Q480 448 480 424V144H472V424Q472 440 456 440H56Q40 440 40 424V144Z" fill="#96A9BC"/>
 </svg>

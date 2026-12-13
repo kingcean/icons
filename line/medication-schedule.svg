@@ -1,10 +1,10 @@
 ﻿<?xml-stylesheet type="text/css" href="style.css"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-<path d="M112 64H56Q32 64 32 88V464Q32 488 56 488H456Q480 488 480 464V88Q480 64 456 64H400M176 64H336M32 152H480"/>
-<rect x="124" y="16" width="40" height="112" rx="20"/>
-<rect x="348" y="16" width="40" height="112" rx="20"/>
-<g transform="rotate(40 256 318)">
-<rect x="208" y="222" width="96" height="192" rx="48"/>
-<path d="M208 318H304"/>
+<path d="M112 64H56Q32 64 32 88V424Q32 448 56 448H456Q480 448 480 424V88Q480 64 456 64H400M176 64H336M32 144H480"/>
+<rect x="124" y="16" width="40" height="104" rx="20"/>
+<rect x="348" y="16" width="40" height="104" rx="20"/>
+<g transform="translate(0 -20) rotate(40 256 314)">
+<rect x="208" y="218" width="96" height="192" rx="48"/>
+<path d="M208 314H304"/>
 </g>
 </svg>
