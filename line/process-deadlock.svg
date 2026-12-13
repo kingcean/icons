@@ -2,10 +2,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
 <rect x="24" y="64" width="464" height="384" rx="32"/>
 <path d="M40 144H472"/>
-<rect x="80" y="216" width="112" height="160" rx="16"/>
-<rect x="320" y="216" width="112" height="160" rx="16"/>
-<path d="M116 280V264A20 20 0 0 1 156 264V280M356 280V264A20 20 0 0 1 396 264V280"/>
-<rect x="104" y="280" width="64" height="56" rx="12"/>
-<rect x="344" y="280" width="64" height="56" rx="12"/>
+<path d="M104 280V248A32 32 0 0 1 168 248V280M352 280V248A32 32 0 0 1 416 248V280"/>
+<rect x="80" y="280" width="112" height="80" rx="16"/>
+<rect x="328" y="280" width="112" height="80" rx="16"/>
 <path d="M216 248H296M272 224L296 248L272 272M296 344H216M240 320L216 344L240 368" stroke-linecap="round"/>
 </svg>

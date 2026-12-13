@@ -1,10 +1,9 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-<rect x="24" y="64" width="464" height="384" rx="32" fill="#17243B"/>
-<path d="M56 64H456Q488 64 488 96V144H24V96Q24 64 56 64Z" fill="#2563EB"/>
-<rect x="96" y="176" width="320" height="96" rx="24" fill="#2563EB"/>
-<rect x="198" y="214" width="116" height="20" rx="10" fill="#DBEAFE"/>
-<path fill-rule="evenodd" d="M168 368A56 56 0 1 0 56 368A56 56 0 1 0 168 368ZM152 368A40 40 0 1 0 72 368A40 40 0 1 0 152 368Z" fill="#2563EB"/>
-<circle cx="112" cy="368" r="28" fill="#2563EB"/>
-<circle cx="256" cy="368" r="32" fill="#0D9488"/>
-<circle cx="400" cy="368" r="32" fill="#DB2777"/>
+<rect x="24" y="64" width="464" height="384" rx="32" fill="#F0F0F0"/>
+<path d="M24 144V416Q24 448 56 448H456Q488 448 488 416V144H480V416Q480 440 456 440H56Q32 440 32 416V144Z" fill="#96A9BC"/>
+<path d="M56 64H456Q488 64 488 96V144H24V96Q24 64 56 64Z" fill="#33AADD"/>
+<rect x="96" y="192" width="320" height="96" rx="24" fill="#2563EB"/>
+<circle cx="128" cy="360" r="32" fill="#2563EB"/>
+<circle cx="256" cy="360" r="32" fill="#0D9488"/>
+<circle cx="384" cy="360" r="32" fill="#DB2777"/>
 </svg>

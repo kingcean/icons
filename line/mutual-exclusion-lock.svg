@@ -2,11 +2,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
 <rect x="24" y="64" width="464" height="384" rx="32"/>
 <path d="M40 144H472"/>
-<rect x="80" y="208" width="112" height="80" rx="16"/>
-<rect x="80" y="320" width="112" height="80" rx="16"/>
-<path d="M112 248H160M124 344V376M148 344V376" stroke-linecap="round"/>
-<rect x="320" y="208" width="112" height="192" rx="20"/>
-<path d="M356 288V272A20 20 0 0 1 396 272V288"/>
-<rect x="344" y="288" width="64" height="56" rx="12"/>
-<path d="M216 248H296M272 224L296 248L272 272M216 360H264M288 340V380" stroke-linecap="round"/>
+<rect x="80" y="208" width="96" height="72" rx="16"/>
+<rect x="80" y="328" width="96" height="72" rx="16"/>
+<path d="M116 348V380M140 348V380M208 244H280M256 220L280 244L256 268M208 364H256M284 344V384" stroke-linecap="round"/>
+<path d="M344 280V252A32 32 0 0 1 408 252V280"/>
+<rect x="328" y="296" width="96" height="80" rx="16"/>
 </svg>
