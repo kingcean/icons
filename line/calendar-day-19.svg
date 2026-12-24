@@ -3,8 +3,5 @@
 <path d="M112 64H56Q32 64 32 88V424Q32 448 56 448H456Q480 448 480 424V88Q480 64 456 64H400M176 64H336M32 144H480"/>
 <rect x="124" y="16" width="40" height="104" rx="20"/>
 <rect x="348" y="16" width="40" height="104" rx="20"/>
-<g transform="translate(256 296) scale(1.1) translate(-256 -296)">
-<path vector-effect="non-scaling-stroke" d="M146 254C166 246 184 228 196 208V384"/>
-<path transform="translate(64 0)" vector-effect="non-scaling-stroke" d="M207 354C212 373 227 384 248 384C287 384 308 349 308 293C308 237 290 208 255 208C224 208 204 230 204 262C204 293 224 314 253 314C277 314 296 301 307 279"/>
-</g>
+<g transform="translate(256 296) scale(1.1) translate(-256 -296)"><path d="M146 254C166 246 184 228 196 208V384"/><path d="M271 354C276 373 291 384 312 384C351 384 372 349 372 293C372 237 354 208 319 208C288 208 268 230 268 262C268 293 288 314 317 314C341 314 360 301 371 279"/></g>
 </svg>

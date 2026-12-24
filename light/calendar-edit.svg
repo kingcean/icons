@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>日历编辑</title>
+<rect x="32" y="64" width="448" height="384" rx="24" fill="#E8EEF8"/>
+<path d="M32 144V424Q32 448 56 448H456Q480 448 480 424V144H472V424Q472 440 456 440H56Q40 440 40 424V144Z" fill="#96A9BC"/>
+<path d="M56 64H456Q480 64 480 88V144H32V88Q32 64 56 64Z" fill="#4764B5"/>
+<rect x="124" y="16" width="40" height="104" rx="20" fill="#E88A19"/>
+<rect x="348" y="16" width="40" height="104" rx="20" fill="#E88A19"/>
+<g transform="translate(146.184 188.728) scale(.424)">
+<path d="M80 344L344 80Q348 76 352 80L432 160Q436 164 432 168L168 432Q164 436 160 432L80 352Q76 348 80 344Z" fill="#E58B35"/>
+<path d="M356 68L380 44Q412 12 444 44L468 68Q500 100 468 132L444 156Z" fill="#F97316"/>
+<path d="M68 368L144 444L40 476Q32 480 36 468Z" fill="#334155"/>
+</g>
+</svg>

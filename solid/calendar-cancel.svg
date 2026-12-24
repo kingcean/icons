@@ -1,0 +1,8 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<title>取消日历</title>
+<path d="M56 64H112V112Q112 132 132 132H156Q176 132 176 112V64H336V112Q336 132 356 132H380Q400 132 400 112V64H456Q480 64 480 88V424Q480 448 456 448H56Q32 448 32 424V88Q32 64 56 64ZM56 160V412Q56 424 68 424H444Q456 424 456 412V160Z" fill-rule="evenodd"/>
+<rect x="124" y="16" width="40" height="104" rx="20"/>
+<rect x="348" y="16" width="40" height="104" rx="20"/>
+<path d="M180 185Q168 173 156 185Q144 197 156 209L232 285L156 361Q144 373 156 385Q168 397 180 385L256 309L332 385Q344 397 356 385Q368 373 356 361L280 285L356 209Q368 197 356 185Q344 173 332 185L256 261Z" transform="translate(25.6 39.5) scale(.9)"/>
+</svg>

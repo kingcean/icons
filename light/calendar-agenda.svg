@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>日历日程视图</title>
+<rect x="32" y="64" width="448" height="384" rx="24" fill="#E8EEF8"/>
+<path d="M32 144V424Q32 448 56 448H456Q480 448 480 424V144H472V424Q472 440 456 440H56Q40 440 40 424V144Z" fill="#96A9BC"/>
+<path d="M56 64H456Q480 64 480 88V144H32V88Q32 64 56 64Z" fill="#4764B5"/>
+<rect x="124" y="16" width="40" height="104" rx="20" fill="#E88A19"/>
+<rect x="348" y="16" width="40" height="104" rx="20" fill="#E88A19"/>
+<g>
+<rect x="148" y="212" width="44" height="24" rx="12" fill="#0D9488"/>
+<rect x="216" y="212" width="148" height="24" rx="12" fill="#203F79"/>
+<rect x="148" y="284" width="44" height="24" rx="12" fill="#0D9488"/>
+<rect x="216" y="284" width="116" height="24" rx="12" fill="#203F79"/>
+<rect x="148" y="356" width="44" height="24" rx="12" fill="#0D9488"/>
+<rect x="216" y="356" width="148" height="24" rx="12" fill="#203F79"/>
+</g>
+</svg>

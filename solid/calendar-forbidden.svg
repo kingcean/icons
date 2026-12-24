@@ -1,0 +1,8 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<title>禁用日历</title>
+<path d="M56 64H112V112Q112 132 132 132H156Q176 132 176 112V64H336V112Q336 132 356 132H380Q400 132 400 112V64H456Q480 64 480 88V424Q480 448 456 448H56Q32 448 32 424V88Q32 64 56 64ZM56 160V412Q56 424 68 424H444Q456 424 456 412V160Z" fill-rule="evenodd"/>
+<rect x="124" y="16" width="40" height="104" rx="20"/>
+<rect x="348" y="16" width="40" height="104" rx="20"/>
+<path transform="translate(132.571429 172.571429) scale(.482142857)" fill-rule="evenodd" d="M480 256A224 224 0 1 1 32 256A224 224 0 1 1 480 256ZM140.805 112.521A184 184 0 0 1 399.479 371.195ZM371.195 399.479A184 184 0 0 1 112.521 140.805Z"/>
+</svg>

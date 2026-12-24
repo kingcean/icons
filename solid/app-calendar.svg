@@ -1,20 +1,13 @@
 ﻿<?xml-stylesheet type="text/css" href="style.css"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
 <path fill-rule="evenodd" d="M56 64H456Q488 64 488 96V416Q488 448 456 448H56Q24 448 24 416V96Q24 64 56 64ZM64 160Q56 160 56 168V408Q56 416 64 416H448Q456 416 456 408V168Q456 160 448 160Z"/>
-<rect x="119.429" y="181" width="52" height="52" rx="8"/>
-<rect x="193.143" y="181" width="52" height="52" rx="8"/>
-<rect x="266.857" y="181" width="52" height="52" rx="8"/>
-<rect x="340.571" y="181" width="52" height="52" rx="8"/>
-<rect x="414.286" y="181" width="52" height="52" rx="8"/>
-<rect x="45.714" y="270" width="52" height="52" rx="8"/>
-<rect x="119.429" y="270" width="52" height="52" rx="8"/>
-<path fill-rule="evenodd" d="M201.143 270H237.143Q245.143 270 245.143 278V314Q245.143 322 237.143 322H201.143Q193.143 322 193.143 314V278Q193.143 270 201.143 270ZM206.143 283V309H232.143V283Z"/>
-<rect x="266.857" y="270" width="52" height="52" rx="8"/>
-<rect x="340.571" y="270" width="52" height="52" rx="8"/>
-<rect x="414.286" y="270" width="52" height="52" rx="8"/>
-<rect x="45.714" y="359" width="52" height="52" rx="8"/>
-<rect x="119.429" y="359" width="52" height="52" rx="8"/>
-<rect x="193.143" y="359" width="52" height="52" rx="8"/>
-<rect x="266.857" y="359" width="52" height="52" rx="8"/>
-<rect x="340.571" y="359" width="52" height="52" rx="8"/>
+<rect x="151" y="210" width="52" height="52" rx="8"/>
+<rect x="230" y="210" width="52" height="52" rx="8"/>
+<rect x="309" y="210" width="52" height="52" rx="8"/>
+<rect x="388" y="210" width="52" height="52" rx="8"/>
+<rect x="72" y="314" width="52" height="52" rx="8"/>
+<rect x="151" y="314" width="52" height="52" rx="8"/>
+<path fill-rule="evenodd" d="M238 314H274Q282 314 282 322V358Q282 366 274 366H238Q230 366 230 358V322Q230 314 238 314ZM243 327V353H269V327Z"/>
+<rect x="309" y="314" width="52" height="52" rx="8"/>
+<rect x="388" y="314" width="52" height="52" rx="8"/>
 </svg>

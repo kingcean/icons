@@ -1,11 +1,1 @@
-﻿<?xml-stylesheet type="text/css" href="style.css"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
-<path fill-rule="evenodd" d="M56 64H456Q488 64 488 96V416Q488 448 456 448H56Q24 448 24 416V96Q24 64 56 64ZM64 160Q56 160 56 168V408Q56 416 64 416H448Q456 416 456 408V168Q456 160 448 160Z"/>
-<path fill-rule="evenodd" d="M88 200H288Q304 200 304 216V384Q304 400 288 400H88Q72 400 72 384V216Q72 200 88 200ZM88 248V384H288V248ZM124 184V216H140V184ZM236 184V216H252V184Z"/>
-<path d="M124 176H140V192H124ZM236 176H252V192H236ZM180 248H196V384H180ZM88 316H288V332H88Z"/>
-<rect x="104" y="272" width="56" height="28" rx="8"/>
-<rect x="212" y="348" width="56" height="28" rx="8"/>
-<circle cx="384" cy="240" r="24"/>
-<path d="M340 328V312Q340 280 384 280Q428 280 428 312V328Z"/>
-<path d="M352 364H397L390 357L401 346L426 372L401 398L390 387L397 380H352Z"/>
-</svg>
+﻿<?xml-stylesheet type="text/css" href="style.css"?><svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon"><path fill-rule="evenodd" d="M56 64H456Q488 64 488 96V416Q488 448 456 448H56Q24 448 24 416V96Q24 64 56 64ZM64 160Q56 160 56 168V408Q56 416 64 416H448Q456 416 456 408V168Q456 160 448 160Z"/><rect x="151" y="210" width="52" height="52" rx="8"/><rect x="230" y="210" width="52" height="52" rx="8"/><rect x="72" y="314" width="52" height="52" rx="8"/><rect x="151" y="314" width="52" height="52" rx="8"/><path fill-rule="evenodd" d="M238 314H274Q282 314 282 322V358Q282 366 274 366H238Q230 366 230 358V322Q230 314 238 314ZM243 327V353H269V327Z"/><circle cx="384" cy="248" r="32"/><path d="M332 376V344Q332 296 384 296Q436 296 436 344V376Z"/></svg>
