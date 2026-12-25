@@ -1,8 +1,14 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-<path d="M52 40H436Q464 40 464 68V300Q464 328 436 328H192L112 408Q100 420 100 404V328H52Q24 328 24 300V68Q24 40 52 40Z" fill="#DDEAF4"/>
-<path d="M436 40Q464 40 464 68V300Q464 328 436 328H412Q440 328 440 300V68Q440 40 412 40Z" fill="#B8D0E4"/>
-<rect x="88" y="108" width="300" height="24" rx="12" fill="#28577C"/>
-<rect x="88" y="166" width="244" height="20" rx="10" fill="#6B8DA9"/>
-<rect x="88" y="222" width="184" height="20" rx="10" fill="#6B8DA9"/>
-<path d="M418 350H430Q438 350 438 358V400H480Q488 400 488 408V420Q488 428 480 428H438V470Q438 478 430 478H418Q410 478 410 470V428H368Q360 428 360 420V408Q360 400 368 400H410V358Q410 350 418 350Z" fill="#278A85"/>
+<defs>
+<linearGradient id="addCommentBubbleLight" x1="32" y1="56" x2="480" y2="454" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#ADDDF7"/>
+<stop offset="1" stop-color="#7DBBE3"/>
+</linearGradient>
+<linearGradient id="addCommentPlusLight" x1="168" y1="136" x2="344" y2="312" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#2E8FD1"/>
+<stop offset="1" stop-color="#6B4FC3"/>
+</linearGradient>
+</defs>
+<path d="M80 56H432Q480 56 480 104V344Q480 392 432 392H308L264 454Q256 466 248 454L204 392H80Q32 392 32 344V104Q32 56 80 56Z" fill="url(#addCommentBubbleLight)"/>
+<path d="M240 152Q240 136 256 136Q272 136 272 152V208H328Q344 208 344 224Q344 240 328 240H272V296Q272 312 256 312Q240 312 240 296V240H184Q168 240 168 224Q168 208 184 208H240Z" fill="url(#addCommentPlusLight)"/>
 </svg>
