@@ -1,0 +1,7 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path transform="translate(128 128) scale(2.7) translate(-88.4277 34.66795)" d="M94.4336 -69.3359V-9.2773H109.9609V0H66.8945V-9.2773H84.2773V-59.2773L67.8711 -53.6133V-63.4766L84.2773 -69.3359Z"/>
+<path transform="translate(384 128) scale(2.7) translate(-88.4277 34.66795)" d="M94.4336 -69.3359V-9.2773H109.9609V0H66.8945V-9.2773H84.2773V-59.2773L67.8711 -53.6133V-63.4766L84.2773 -69.3359Z"/>
+<path transform="translate(128 384) scale(2.7) translate(-88.4277 34.66795)" d="M94.4336 -69.3359V-9.2773H109.9609V0H66.8945V-9.2773H84.2773V-59.2773L67.8711 -53.6133V-63.4766L84.2773 -69.3359Z"/>
+<path transform="translate(384 384) scale(2.7) translate(-88.4277 34.66795)" d="M94.4336 -69.3359V-9.2773H109.9609V0H66.8945V-9.2773H84.2773V-59.2773L67.8711 -53.6133V-63.4766L84.2773 -69.3359Z"/>
+</svg>

@@ -1,0 +1,10 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="one" d="M-54.18 -65.72L2.51 -81.08V81.08M-58.14 81.08H58.14"/>
+</defs>
+<use href="#one" transform="translate(128 128)"/>
+<use href="#one" transform="translate(384 128)"/>
+<use href="#one" transform="translate(128 384)"/>
+<use href="#one" transform="translate(384 384)"/>
+</svg>

@@ -1,5 +1,5 @@
 ﻿<?xml-stylesheet type="text/css" href="style.css"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
-<path d="M368 72C278 72 198 116 156 198C112 284 126 390 214 424C294 455 384 416 394 330C404 248 350 198 280 198C216 198 172 240 172 302C172 360 214 402 270 402C326 402 362 366 362 316C362 274 336 246 292 238" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M368 72C338 144 320 214 320 292C320 350 302 400 266 440" stroke-linecap="round"/>
+<path d="M356 74C270 74 207 112 169 178C131 244 124 331 154 386C181 436 233 456 285 441C340 425 374 383 374 330C374 276 340 239 291 239C240 239 201 274 201 326C201 376 237 408 283 408C325 408 354 383 354 345" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M356 74C331 134 315 199 315 267C315 341 298 399 264 438" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

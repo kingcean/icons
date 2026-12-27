@@ -1,0 +1,6 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<path fill-rule="evenodd" d="M248 24H264Q292 24 292 52V112Q292 140 264 140H248Q220 140 220 112V52Q220 24 248 24ZM234 52V108H246V52ZM266 52V108H278V52Z"/>
+<rect x="208" y="152" width="96" height="44" rx="12"/>
+<path fill-rule="evenodd" d="M248 208H264Q320 208 320 264V432Q320 488 264 488H248Q192 488 192 432V264Q192 208 248 208ZM256 272Q236 272 236 292V328Q236 348 256 348Q276 348 276 328V292Q276 272 256 272Z"/>
+</svg>

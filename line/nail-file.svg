@@ -1,0 +1,7 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<g transform="rotate(35 256 256)">
+<rect x="208" y="24" width="96" height="464" rx="48"/>
+<path d="M220 348H292M232 108L280 140M232 180L280 212M232 252L280 284"/>
+</g>
+</svg>

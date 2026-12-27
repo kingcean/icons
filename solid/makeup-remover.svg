@@ -1,0 +1,6 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="solid-icon">
+<rect x="192" y="24" width="128" height="88" rx="16"/>
+<path fill-rule="evenodd" d="M200 124H312V152Q368 164 368 212V452Q368 488 332 488H180Q144 488 144 452V212Q144 164 200 152ZM160 242V262H352V242ZM160 390V410H352V390ZM184 326Q256 246 328 326Q256 406 184 326Z"/>
+<circle cx="256" cy="326" r="24"/>
+</svg>

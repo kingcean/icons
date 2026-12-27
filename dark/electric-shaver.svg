@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path fill="#62C9D3" d="M166 238H346L322 436Q316 488 256 488Q196 488 190 436Z"/>
+<path fill="#365569" d="M154 24H358Q408 24 408 80V142Q408 166 386 180L286 240Q256 256 226 240L126 180Q104 166 104 142V80Q104 24 154 24Z"/>
+<g fill="#D5E2E8"><circle cx="184" cy="100" r="44"/><circle cx="328" cy="100" r="44"/><circle cx="256" cy="182" r="36"/></g>
+<circle fill="#FFD16B" cx="256" cy="346" r="24"/>
+</svg>

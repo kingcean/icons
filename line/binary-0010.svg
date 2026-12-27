@@ -1,0 +1,11 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<path id="zero" d="M0 -84.1C-33.14 -84.1 -49.7 -56.07 -49.7 0C-49.7 56.07 -33.14 84.1 0 84.1C33.14 84.1 49.7 56.07 49.7 0C49.7 -56.07 33.14 -84.1 0 -84.1ZM-14.1725 -3.84L14.1725 3.84"/>
+<path id="one" d="M-54.18 -65.72L2.51 -81.08V81.08M-58.14 81.08H58.14"/>
+</defs>
+<use href="#zero" transform="translate(128 128)"/>
+<use href="#zero" transform="translate(384 128)"/>
+<use href="#one" transform="translate(128 384)"/>
+<use href="#zero" transform="translate(384 384)"/>
+</svg>

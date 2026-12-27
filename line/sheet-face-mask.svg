@@ -1,0 +1,8 @@
+﻿<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" class="line-icon">
+<path d="M256 24C136 24 88 100 88 224V280C88 394 180 488 256 488S424 394 424 280V224C424 100 376 24 256 24Z"/>
+<ellipse cx="180" cy="204" rx="40" ry="28"/>
+<ellipse cx="332" cy="204" rx="40" ry="28"/>
+<path d="M232 254L220 300Q256 320 292 300L280 254"/>
+<ellipse cx="256" cy="376" rx="52" ry="24"/>
+</svg>
